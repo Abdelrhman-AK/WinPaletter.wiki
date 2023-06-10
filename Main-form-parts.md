@@ -26,6 +26,8 @@ For example, there is a structure for Windows main colors, a structure for class
 - This red rectangle contains toggles to change the OS (in another way, it will change OS preview to show you how your theme will behave on it)
 # ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/6.png?raw=true)
 
+- This red rectangle contains actions buttons
+# ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/7.png?raw=true)
 
 ***
 
