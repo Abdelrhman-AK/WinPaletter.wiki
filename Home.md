@@ -11,5 +11,3 @@ In this wiki, instruction will be written to help you use this application
 | **Windows XP**                                         | WinPaletter `1.0.7.1` and **Higher** + OneCoreAPI + .NET Framework 4.8 Repacked. You must read its [documentation](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Documentations/LegacyOS/LegacyOS.md)|
 
 > You might need to update .net framework in outdated Windows 10
-
-# Application mechanism of working
