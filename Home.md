@@ -2,6 +2,15 @@
 WinPaletter is a portable application that helps you edit your Windows appearance in an advanced way, starting from Windows XP to Windows 11.
 In this wiki, instruction will be written to help you use this application
 
+# Application mechanism of working
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/illustration.png?raw=true)
+
+- WinPaletter creates multiple structures that contains data in your device's memory, each structure is responsible for a Windows feature.
+- For example, there is a structure for Windows main colors, a structure for classic Windows colors, a structure for metrics and fonts, and so on.
+
+***
+
 # Requirements
 | Operation System                                       | Requirements                                                                             |
 | ------------------------------------------------------ | -----------------------------------------------------------------------------------------|
