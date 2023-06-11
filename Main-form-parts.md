@@ -1,4 +1,7 @@
 # Application mechanism of working
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/illustration.png?raw=true)
+
 - WinPaletter creates multiple structures that contains data in your device's memory, each structure is responsible for a Windows feature.
 - For example, there is a structure for Windows main colors, a structure for classic Windows colors, a structure for metrics and fonts, and so on.
 - Structures data are got from current registry and so the application will show you in preview area the current applied preferences.
