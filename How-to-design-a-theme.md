@@ -38,7 +38,18 @@
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/6.png?raw=true)
 
-11. Edit theme info (Will be discussed later)
+11. Edit theme info from button  ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/toolbar_edit.png?raw=true)(Will be discussed later).
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/2.png?raw=true)
 
+12. `Optional` Press on save or save as button, so that you can re-apply this theme later or even share it
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/2.png?raw=true)
+
+13. Press on Apply button
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/7.png?raw=true)
+
+14. `Optional but recommended` Press on Logoff to apply remaining effects on system
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/7.png?raw=true)
