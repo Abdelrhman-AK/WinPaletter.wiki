@@ -40,7 +40,7 @@ You can restore into default color by a right-click then choosing the default co
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/4.png?raw=true)
 
-- Pressing on this button will import palette from a selected file. It can be from Adobe PhotoShop Color Swatch (*.aco), Adobe Color Table (*.act), Paint.NET (*.txt), GIMP (*.gpl), Deluxe Paint (*.bbm), Deluxe Paint (*.lbm), JASC (*.pal), Raw RGB Triplets (*.pal)
+- Pressing on this button will import palette from a selected file. It can be from Adobe PhotoShop Color Swatch (.aco), Adobe Color Table (.act), Paint.NET (.txt), GIMP (.gpl), Deluxe Paint (.bbm), Deluxe Paint (.lbm), JASC (.pal), Raw RGB Triplets (.pal)
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/5.png?raw=true)
 
