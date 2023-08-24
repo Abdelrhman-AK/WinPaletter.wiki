@@ -56,3 +56,19 @@ Windows Terminal has profiles (for example, a profile for Command Prompt, a prof
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_5_2.png?raw=true)
 
+2. You can change profile name, tab title, tab icon, tab color and acrylic effect on titlebar (for all profiles)
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_6.png?raw=true)
+
+3. Tab icon can be a file path or emoji/symbol from font "Segoe Fluent Icons"
+
+4. Press on `Load`
+
+### 5. Parts
+
+There are 5 parts: colors, theme, fonts, cursor and background
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_7.png?raw=true)
+
+#### 1. Colors
+
