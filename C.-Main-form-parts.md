@@ -34,7 +34,7 @@
 
 ***
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/6.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/11.png?raw=true)
 
 - These are toggles to change the OS (in another way, it will change OS preview to show you how your theme will behave on it)
 
