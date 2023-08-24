@@ -1,1 +1,37 @@
--- TO BE WRITTEN --
+### 1. Choose a Windows Terminal edition
+
+1. Click on this button
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_0.png?raw=true)
+
+2. Select Windows Terminal edition you want to modify
+
+- It can be Stable or Preview
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_1.png?raw=true)
+
+- If the selected Windows Terminal is not installed, you will face this error:
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_2.png?raw=true)
+
+- This error can be bypassed by modifying WinPaletter settings (This will export Windows Terminal preferences in WinPaletter theme file, but won't be applied to your system). This will be explained in Settings wiki.
+
+### 2. Backup Windows Terminal settings
+
+It is very important to do this before you start modification by WinPaletter, to avoid errors in Windows Terminal and avoid its settings data loss
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_3.png?raw=true)
+
+### 3. Enable/Disable lock toggle
+
+Make it checked to make WinPaletter apply changes to Windows Terminal
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_4.png?raw=true)
+
+### 4. Profile selection
+
+Windows Terminal has profiles (for example, a profile for Command Prompt, a profile for PowerShell, ...)
+
+1. Select a profile from this list
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_5_0.png?raw=true)
