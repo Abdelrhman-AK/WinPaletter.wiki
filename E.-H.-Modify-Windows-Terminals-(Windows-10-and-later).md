@@ -165,9 +165,9 @@ There are 5 parts: colors, theme, fonts, cursor and background
 
 1. **Load:** it will load current Windows Terminal preferences into current open WinPaletter theme, and will close this form so you can continue modifying other Windows aspects and finally press on Apply on main form to apply all aspects in the open theme.
 
-2. **Quick apply:** it will apply current console preferences instantly to test their real effects on system.
+2. **Quick apply:** it will apply current Windows Terminal preferences instantly to test their real effects on system.
 
-3. **Cancel:** it will close this form without loading any modification made to cursors
+3. **Cancel:** it will close this form without loading any modification made to Windows Terminal
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_13.png?raw=true)
 
