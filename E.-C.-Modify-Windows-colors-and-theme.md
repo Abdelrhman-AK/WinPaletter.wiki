@@ -3,7 +3,7 @@
 ### 1. Target OS Preview 
 Change it to Windows 11 or 10
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/6.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/11.png?raw=true)
 
 ### 2. Parts
 There are main three areas in which you can customize these aspects
@@ -26,7 +26,7 @@ You can change different Windows colors, and these colors are illustrated by lab
 ### 1. Target OS Preview 
 Change it to Windows 8.1
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/6_b.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/81.png?raw=true)
 
 ### 2. Parts
 There are main two areas in which you can customize these aspects
@@ -62,7 +62,7 @@ It is only for Windows 8 (not 8.1)
 ### 1. Target OS Preview 
 Change it to Windows 7
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/6_c.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/7.png?raw=true)
 
 ### 2. Parts
 There are main three areas in which you can customize these aspects
@@ -90,7 +90,7 @@ You can change Windows theme (Aero, Aero opaque, Basic and Classic)
 ### 1. Target OS Preview 
 Change it to Windows Vista
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/6_d.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/Vista.png?raw=true)
 
 ### 2. Parts
 There are main three areas in which you can customize these aspects
@@ -111,7 +111,7 @@ You can change Windows theme (Aero, Aero opaque, Basic and Classic)
 ### 1. Target OS Preview 
 Change it to Windows XP
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/6_e.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/XP.png?raw=true)
 
 ### 2. Parts
 There are two main areas in which you can customize Windows XP themes
