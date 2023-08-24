@@ -72,7 +72,9 @@ This will convert the image into a small image, so it will speed up the process 
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/7_1.png?raw=true)
 
-##### 7. Press on `Result`, then on `Extract` and when the process ends, press on a color
+##### 7. Start extraction
+
+Press on `Result`, then on `Extract` and when the process ends, press on a color
 
 #### 5. Palette extraction from a Windows theme (*.theme/*.msstyles) or from native Windows presets
 
