@@ -76,7 +76,7 @@ You can modify 4 aspects in consoles: colors, fonts, cursor and tweaks
 
 2. **Quick apply:** it will apply current console preferences instantly to test their real effects on system.
 
-3. **Cancel:** it will close this form without loading any modification made to cursors
+3. **Cancel:** it will close this form without loading any modification made to the console
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/CMD/cmd_9.png?raw=true)
 
