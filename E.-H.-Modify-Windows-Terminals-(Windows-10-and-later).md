@@ -16,13 +16,15 @@
 
 - This error can be bypassed by modifying WinPaletter settings (This will export Windows Terminal preferences in WinPaletter theme file, but won't be applied to your system). This will be explained in Settings wiki.
 
-### 2. Backup Windows Terminal settings
+### 2. Backup/Restore Windows Terminal settings
 
 - It is very important to do this before you start modification by WinPaletter, to avoid errors in Windows Terminal and avoid its settings data loss
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_3.png?raw=true)
 
 - To restore previous settings, open the JSON file you backed-up before in a text editor, copy all contents, press on `Open "Settings.json" in editor`, delete all contents and paste into this file, save this file and open Windows Terminal.
+
+- To reset all settings into default, press on `Open "Settings.json" in editor`, delete all contents, save this file and open Windows Terminal.
 
 ### 3. `Optional` Toolbar buttons
 
@@ -37,13 +39,13 @@ This will copy preferences from Windows Terminal settings file that has `.JSON` 
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_Toolbar.png?raw=true)
 
-### 3. Enable/Disable lock toggle
+### 4. Enable/Disable lock toggle
 
 Make it checked to make WinPaletter apply changes to Windows Terminal
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_4.png?raw=true)
 
-### 4. Profile selection
+### 5. Profile selection
 
 Windows Terminal has profiles (for example, a profile for Command Prompt, a profile for PowerShell, ...)
 
@@ -65,7 +67,7 @@ Windows Terminal has profiles (for example, a profile for Command Prompt, a prof
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_5_4_1.png?raw=true)
 
-### 4. `Optional` Edit profile information
+### 6. `Optional` Edit profile information
 
 1. Select a profile and press on this button:
 
@@ -79,7 +81,7 @@ Windows Terminal has profiles (for example, a profile for Command Prompt, a prof
 
 4. Press on `Load`
 
-### 5. Parts
+### 7. Parts
 
 There are 5 parts: colors, theme, fonts, cursor and background
 
@@ -145,7 +147,7 @@ There are 5 parts: colors, theme, fonts, cursor and background
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_12_2.png?raw=true)
 
-### 6. Actions
+### 7. Actions
 
 1. **Load:** it will load current Windows Terminal preferences into current open WinPaletter theme, and will close this form so you can continue modifying other Windows aspects and finally press on Apply on main form to apply all aspects in the open theme.
 
@@ -155,7 +157,7 @@ There are 5 parts: colors, theme, fonts, cursor and background
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_13.png?raw=true)
 
-### 7. Preview (Testing)
+### 8. Preview (Testing)
 
 If you have pressed on 'Quick apply' or applied the whole theme, this button will open an instance of Windows Terminal so you can see the real effects of modifications you made.
 
