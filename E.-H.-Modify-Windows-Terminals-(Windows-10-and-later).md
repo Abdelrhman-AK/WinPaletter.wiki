@@ -35,3 +35,24 @@ Windows Terminal has profiles (for example, a profile for Command Prompt, a prof
 1. Select a profile from this list
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_5_0.png?raw=true)
+
+2. `Optional` You can create a new profile from this button: 
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_5_1.png?raw=true)
+
+3. `Optional` You can clone the selected profile into a new profile from this button:
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_5_3.png?raw=true)
+
+4. `Optional` You can copycat into the selected profile from another profile this button:
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_5_4.png?raw=true)
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_5_4_1.png?raw=true)
+
+### 4. `Optional` Edit profile information
+
+1. Select a profile and press on this button:
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_5_2.png?raw=true)
+
