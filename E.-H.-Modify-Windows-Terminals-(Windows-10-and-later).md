@@ -22,6 +22,8 @@ It is very important to do this before you start modification by WinPaletter, to
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_3.png?raw=true)
 
+### 3. `Optional` 
+
 ### 3. Enable/Disable lock toggle
 
 Make it checked to make WinPaletter apply changes to Windows Terminal
@@ -129,3 +131,20 @@ There are 5 parts: colors, theme, fonts, cursor and background
 - You can make the window of Windows Terminal in acrylic, with a track bar to control its intensity:
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_12_2.png?raw=true)
+
+### 6. Actions
+
+1. **Load:** it will load current Windows Terminal preferences into current open WinPaletter theme, and will close this form so you can continue modifying other Windows aspects and finally press on Apply on main form to apply all aspects in the open theme.
+
+2. **Quick apply:** it will apply current console preferences instantly to test their real effects on system.
+
+3. **Cancel:** it will close this form without loading any modification made to cursors
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_13.png?raw=true)
+
+### 7. Preview (Testing)
+
+If you have pressed on 'Quick apply' or applied the whole theme, this button will open an instance of Windows Terminal so you can see the real effects of modifications you made.
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_14.png?raw=true)
+
