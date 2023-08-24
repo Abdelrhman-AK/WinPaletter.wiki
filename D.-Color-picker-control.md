@@ -8,7 +8,17 @@ This is the shape of a color control by default
 
 ### 2. Contents of a color control shape
 
--- TO BE WRITTEN --
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/shape.png?raw=true)
+
+#### 1. Item's color visually
+
+#### 2. Color code
+
+It is in HEX by default (it can be controlled in WinPaletter settings)
+
+#### 3. Default color indicator
+
+You can restore into default color by a right-click then choosing the default color
 
 ***
 
