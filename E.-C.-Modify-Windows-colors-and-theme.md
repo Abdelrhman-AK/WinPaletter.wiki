@@ -44,7 +44,7 @@ You can change Windows theme, including two visual styles (Aero, Aero Lite), Sta
 
 You can change Start background from available presets here
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/start_81.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WindowsColors/start_81.png?raw=true)
 
 ##### 2. **LogonUI color** 
 
@@ -52,7 +52,7 @@ It is only for Windows 8 (not 8.1)
 
 - Windows 8 is not supported but this feature is implemented anyway until this OS is supported
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/logonuicolors_8.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WindowsColors/logonuicolors_8.png?raw=true)
 
 
 ***
