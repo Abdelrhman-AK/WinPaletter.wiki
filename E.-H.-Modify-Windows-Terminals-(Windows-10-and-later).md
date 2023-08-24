@@ -72,3 +72,30 @@ There are 5 parts: colors, theme, fonts, cursor and background
 
 #### 1. Colors
 
+- There are profiles for colors, you can select one or create a new one
+
+- You can modify its name, clone it or copycat into it.
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_8_0.png?raw=true)
+
+- A color profile has items: background, foreground, text selection, cursor color and 16 colors tables
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_8_1.png?raw=true)
+
+- These colors are labeled by their names. Each name has two colors, the second one has a lighter tone than the first one. The user who will modify them should respect colors according to their names to give another users correct experience
+
+#### 2. Theme
+
+- There are profiles for themes, you can select one or create a new one
+
+- You can modify its name, clone it or copycat into it.
+
+- A theme profile has items: active titlebar, active tab, inactive titlebar, inactive tab and dark/light mode toggle
+
+- The default profiles (system, dark, light) are not modifiable, if you want to modify one, clone it or create a new theme profile
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_9.png?raw=true)
+
+#### 3. Font
+
+- You can modify terminal font (they are monospaced fonts), weight and size
