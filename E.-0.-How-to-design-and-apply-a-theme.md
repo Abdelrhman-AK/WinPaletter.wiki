@@ -26,17 +26,17 @@ You can copy the preferences from other themes and paste them here in current op
 ### 6. Structure toggle (Unlock/Lock)
 If you want to edit it, make the toggle checked. And if you want to skip it, uncheck the toggle
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/StructureModifications1.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/StructureModification/s1.png?raw=true)
 
 ### 7. `Optional` Quick apply
 If you want to see its effects on system instantly, press on quick apply
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/StructureModifications2.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/StructureModification/s2.png?raw=true)
 
 ### 8. Load into current theme
 Press on Load into current theme. This will load the changed data into its structure into memory
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/StructureModifications2.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/StructureModification/s2.png?raw=true)
 
 ### 9. Repeat the steps from `5` to `8` with the rest of structures
 
