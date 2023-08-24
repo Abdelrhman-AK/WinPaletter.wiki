@@ -18,11 +18,24 @@
 
 ### 2. Backup Windows Terminal settings
 
-It is very important to do this before you start modification by WinPaletter, to avoid errors in Windows Terminal and avoid its settings data loss
+- It is very important to do this before you start modification by WinPaletter, to avoid errors in Windows Terminal and avoid its settings data loss
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_3.png?raw=true)
 
-### 3. `Optional` 
+- To restore previous settings, open the JSON file you backed-up before in a text editor, copy all contents, press on `Open "Settings.json" in editor`, delete all contents and paste into this file, save this file and open Windows Terminal.
+
+### 3. `Optional` Toolbar buttons
+
+#### 1. Open from WinPaletter theme
+This will copy preferences from a WinPaletter theme file into current open theme
+
+#### 2. Open from Current applied one
+This will copy preferences from current Windows Terminal settings into current open theme (looks like an undo)
+
+#### 3. Open from JSON
+This will copy preferences from Windows Terminal settings file that has `.JSON` file extension into current open theme
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_Toolbar.png?raw=true)
 
 ### 3. Enable/Disable lock toggle
 
