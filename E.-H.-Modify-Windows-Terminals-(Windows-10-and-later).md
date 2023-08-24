@@ -99,3 +99,33 @@ There are 5 parts: colors, theme, fonts, cursor and background
 #### 3. Font
 
 - You can modify terminal font (they are monospaced fonts), weight and size
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_10_0.png?raw=true)
+
+- You can force using other fonts by checking this, but the console will render these fonts wrongly
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_10_1.png?raw=true)
+
+#### 4. Cursor
+
+- You can change cursor type and size
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_11_0.png?raw=true)
+
+- These are the types of cursors
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_11_1.png?raw=true)
+
+#### 5. Background
+
+- You can change background, and its source can be from current wallpaper or an image in your device. To make there is no background, keep this box empty.
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_12_0.png?raw=true)
+
+- You can adjust opacity of background image:
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_12_1.png?raw=true)
+
+- You can make the window of Windows Terminal in acrylic, with a track bar to control its intensity:
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_12_2.png?raw=true)
