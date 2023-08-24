@@ -8,7 +8,7 @@ Change it to Windows 11 or 10
 ### 2. Parts
 There are main three areas in which you can customize these aspects
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/mainformparts.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WindowsColors/mainformparts.png?raw=true)
 
 #### 1. **Toggles**
 You can change some aspects by these toggles; including Windows dark/light mode, transparency, apply accent on elements like taskbar and start menu
@@ -31,7 +31,7 @@ Change it to Windows 8.1
 ### 2. Parts
 There are main two areas in which you can customize these aspects
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/mainformparts_81.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WindowsColors/mainformparts_81.png?raw=true)
 
 #### 1. **Colors**
 - You can change Windows main color (for taskbar and titlebars), foreground and background colors (for start, UWP apps, …)
@@ -67,7 +67,7 @@ Change it to Windows 7
 ### 2. Parts
 There are main three areas in which you can customize these aspects
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/mainformparts_7.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WindowsColors/mainformparts_7.png?raw=true)
 
 #### 1. **Main colors**
 - You can change Windows main color (colorization color and after glow color)
@@ -95,7 +95,7 @@ Change it to Windows Vista
 ### 2. Parts
 There are main three areas in which you can customize these aspects
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/mainformparts_vista.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WindowsColors/mainformparts_vista.png?raw=true)
 
 #### 1. **Colorization color (main color)**
 You can change Windows main color (colorization color) with a track bar to control this color intensity
@@ -116,7 +116,7 @@ Change it to Windows XP
 ### 2. Parts
 There are two main areas in which you can customize Windows XP themes
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/mainformparts_xp.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WindowsColors/mainformparts_xp.png?raw=true)
 
 #### 1. **Theme** 
 You can change Windows theme (Luna blue, Luna Green, Luna Silver, external visual styles and Windows classic)
@@ -136,4 +136,4 @@ Theme/Visual styles has values for classic colors, metrics and fonts inside thei
 
 - If `System fonts` is not checked, WinPaletter will apply fonts from the loaded values but not from the loaded Theme/Visual styles, and vice versa.
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/override_xp.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WindowsColors/mainform_override_xp.png?raw=true)
