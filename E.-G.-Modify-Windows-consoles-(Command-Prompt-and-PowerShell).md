@@ -8,11 +8,15 @@
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/CMD/cmd_1.png?raw=true)
 
+***
+
 ### 2. Enable/Disable lock toggle
 
 Make it checked to make WinPaletter apply changes to the console
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/CMD/cmd_2.png?raw=true)
+
+***
 
 ### 3. Parts
 
@@ -70,6 +74,8 @@ You can modify 4 aspects in consoles: colors, fonts, cursor and tweaks
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/CMD/cmd_8.png?raw=true)
 
+***
+
 ### 4. Actions
 
 1. **Load:** it will load current console preferences into current open WinPaletter theme, and will close this form so you can continue modifying other Windows aspects and finally press on Apply on main form to apply all aspects in the open theme.
@@ -80,11 +86,15 @@ You can modify 4 aspects in consoles: colors, fonts, cursor and tweaks
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/CMD/cmd_9.png?raw=true)
 
+***
+
 ### 5. Preview (Testing)
 
 If you have pressed on 'Quick apply' or applied the whole theme, this button will open an instance of console so you can see the real effects of modifications you made.
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/CMD/cmd_10.png?raw=true)
+
+***
 
 ### 6. `Optional` External Terminal
 
