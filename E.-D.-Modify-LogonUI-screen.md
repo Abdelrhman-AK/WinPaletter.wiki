@@ -3,7 +3,7 @@
 ### 1. Target OS Preview 
 Change it to Windows 11 or 10
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/6.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/11.png?raw=true)
 
 ### 2. Contents
 
@@ -24,7 +24,9 @@ There are 3 toggles that will control Windows 11/10 LogonUI screen
 ### 1. Target OS Preview 
 Change it to Windows 8.1 or 7
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/6_b.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/81.png?raw=true)
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/7.png?raw=true)
 
 ### 2. Lock/Unlock toggle
 
@@ -70,7 +72,7 @@ It is not supported (till now)
 ### 1. Target OS Preview 
 Change it to Windows XP
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/6_e.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/XP.png?raw=true)
 
 ### 2. Lock/Unlock toggle
 
