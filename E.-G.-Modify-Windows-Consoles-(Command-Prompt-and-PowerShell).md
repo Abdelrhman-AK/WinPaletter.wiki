@@ -72,7 +72,7 @@ You can modify 4 aspects in consoles: colors, fonts, cursor and tweaks
 
 ### 4. Actions
 
-1. **Load into current theme:** it will load current console preferences into current open WinPaletter theme, and will close this form so you can continue modifying other Windows aspects and finally press on Apply on main form to apply all aspects in the open theme.
+1. **Load:** it will load current console preferences into current open WinPaletter theme, and will close this form so you can continue modifying other Windows aspects and finally press on Apply on main form to apply all aspects in the open theme.
 
 2. **Quick apply:** it will apply current console preferences instantly to test their real effects on system.
 
