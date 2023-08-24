@@ -164,3 +164,11 @@ Pressing on one color from these will select this color
 - It contains colors extracted from current WinPaletter theme or default WinPaletter themes for Windows XP up to 11. Select from this menu and then select a color.
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/14.png?raw=true)
+
+***
+
+### 5. Settings
+
+You can change style of WinPaletter color control in settings
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/settings.png?raw=true)
