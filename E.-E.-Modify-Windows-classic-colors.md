@@ -8,6 +8,8 @@
 - There are remnants (in Windows 8 and later) that you can modify; like `Hilight`, `Hilight text` and other elements.
 - If classic theme is applied by force, you can get use of all colors.
 
+***
+
 ### 2. Elements
 
 Windows elements are grouped in 5 tabs to make modifying them more organized and easier
@@ -53,6 +55,7 @@ Windows elements are grouped in 5 tabs to make modifying them more organized and
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Classic/classic_6.png?raw=true)
 
+***
 
 ### 3. Toolbar
 
@@ -78,10 +81,14 @@ It contains buttons that import colors from themes:
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Classic/classic_toolbar_1.png?raw=true)
 
+***
+
 ### 4. User preference mask
 It contains two toggles controlling gradience for titlebars and flat menus
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Classic/classic_UPM.png?raw=true)
+
+***
 
 ### 5. Actions
 You can do one action from the following:
