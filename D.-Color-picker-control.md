@@ -52,9 +52,13 @@ You can restore into default color by a right-click then choosing the default co
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/7_0.png?raw=true)
 
-##### 1. Select the source, either from current wallpaper or an image on your device
+##### 1. Select the source
 
-##### 2. Open file if you selected `image` as a source
+It is either from current wallpaper or an image on your device
+
+##### 2. Open file 
+
+Do this if you selected `image` as a source
 
 ##### 3. Choose maximum colors number
 
@@ -62,7 +66,9 @@ You can restore into default color by a right-click then choosing the default co
 
 ##### 5. Decide if extraction will ignore white colors or not
 
-##### 6. Check palette extraction acceleration (this will convert the image into a small image, so it will speed up the process but it may lose colors)
+##### 6. Check palette extraction acceleration 
+
+This will convert the image into a small image, so it will speed up the process but it may lose colors
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/7_1.png?raw=true)
 
