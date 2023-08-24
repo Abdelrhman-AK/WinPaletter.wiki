@@ -15,7 +15,7 @@ There are 3 toggles that will control Windows 11/10 LogonUI screen
 
 3. Enable/Disable lock screen
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/logonui_11.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/LogonUI/logonui_11.png?raw=true)
 
 ***
 
@@ -30,13 +30,13 @@ Change it to Windows 8.1 or 7
 
 Make it checked to make WinPaletter can modify LogonUI screen
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/logonui_81_0.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/LogonUI/logonui_81_0.png?raw=true)
 
 ### 3. Contents
 
 There are 2 main parts:
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/logonui_81_1.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/LogonUI/logonui_81_1.png?raw=true)
 
 #### 1. Source
 
@@ -76,11 +76,11 @@ Change it to Windows XP
 
 Make it checked to make WinPaletter can modify LogonUI screen
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/logonui_xp_0.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/LogonUI/logonui_xp_0.png?raw=true)
 
 ### 3. Contents
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/logonui_xp_1.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/LogonUI/logonui_xp_1.png?raw=true)
 
 #### 1. LogonUI screen type
 
