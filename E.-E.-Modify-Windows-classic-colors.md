@@ -24,7 +24,7 @@ Windows elements are grouped in 5 tabs to make modifying them more organized and
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Classic/classic_1.png?raw=true)
 
-- There are two previews for 3D Objects, making it easier to know the look of a selected color on your system
+- There are two previews for 3D Objects, making it easier to know the look of selected colors on your system
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Classic/classic_2.png?raw=true)
 
