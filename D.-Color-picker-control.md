@@ -131,8 +131,6 @@ This is the context menu of a color control
 
 #### 1. Cut, copy and paste
 
-This is the context menu of a color control
-
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/12.png?raw=true)
 
 #### 2. Current color
