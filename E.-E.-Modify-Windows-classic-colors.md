@@ -36,7 +36,7 @@ It contains buttons that import colors from themes:
 
 ***
 
-### 3. Elements
+### 3. Parts
 
 Windows elements are grouped in 5 tabs to make modifying them more organized and easier
 
