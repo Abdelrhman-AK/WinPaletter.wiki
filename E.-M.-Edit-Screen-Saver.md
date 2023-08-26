@@ -41,7 +41,7 @@ This will copy preferences from default Windows theme into current open theme
 
 4. If there a selected screen saver file, it will open its settings
 
-- Important tip: there may be a lag after playing a screen saver file (according to your device resources/performance)
+- **Important tip:** there may be a lag after playing a screen saver file (according to your device resources/performance)
 
 ***
 
