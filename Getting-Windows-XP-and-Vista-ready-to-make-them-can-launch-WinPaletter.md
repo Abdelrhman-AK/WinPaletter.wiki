@@ -1,4 +1,4 @@
-# Getting Windows XP ready to make it can launch WinPaletter
+# 1. Windows XP
 
 1. Download latest release of [Skulltrail192/One-Core-API](https://github.com/Skulltrail192/One-Core-Api).
 
@@ -28,7 +28,7 @@
 
 ---
 
-# Getting Windows Vista ready to run WinPaletter
+# 2. Windows Vista
 
 You won't do too much steps like Windows XP, you will install [.net framework 4.0](https://www.microsoft.com/en-us/download/details.aspx?id=17718) first and restart your Windows then follow the documentation here to [install .Net Framework 4.8 on Windows Vista](https://github.com/Abdelrhman-AK/WinPaletter/tree/master/Documentations/LegacyOS/dotNet.md)
 
