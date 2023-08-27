@@ -22,3 +22,9 @@
 12. [Screen Saver](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Screen-Saver)
 13. [Sounds](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Sounds)
 14. [WinPaletter application theme](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-WinPaletter-application-theme)
+
+### Languages
+
+1. [Change language](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Change-language)
+2. [Create language file](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-creation)
+3. [Upload your language file](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-upload)
