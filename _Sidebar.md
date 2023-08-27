@@ -29,6 +29,7 @@
 2. [Create language file](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-creation)
 3. [Upload your language file](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-upload)
 
-### Theme conversion
+### Important notes/issues
 
 1. [Convert WinPaletter themes between old and new formats](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Convert-WinPaletter-themes-between-old-and-new-formats)
+2. [Antiviruses or browsers download issue](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Antiviruses-or-browsers-download-issue)
