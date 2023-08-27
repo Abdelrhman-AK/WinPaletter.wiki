@@ -26,7 +26,7 @@
 
 ---
 
-2. Open 'Theme Resources Pack:
+2. Open `Theme Resources Pack`:
    
    A. Optional: Check `Make saving this theme as a file exports a resources pack that contains files used in theme` if you are going to design a theme contains sounds and images not included natively inside system directories
    
