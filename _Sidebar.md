@@ -1,3 +1,6 @@
+## Home
+- [Click here](https://github.com/Abdelrhman-AK/WinPaletter/wiki)
+
 ### Introduction
 
 1. [Application mechanism](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Application-mechanism)
