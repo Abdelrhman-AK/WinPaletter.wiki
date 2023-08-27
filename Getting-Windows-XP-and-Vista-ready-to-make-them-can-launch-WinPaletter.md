@@ -6,7 +6,7 @@
 
 3. Restart Windows XP.
 
-4. Follow the documentation here to [install .Net Framework 4.8 on Windows XP](https://github.com/Abdelrhman-AK/WinPaletter/tree/master/Documentations/LegacyOS/dotNet.md)
+4. Follow the documentation here to [install .NET framework 4.8 on Windows XP](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Build-.NET-Framework-4.8-for-legacy-operation-systems-(Windows-XP,-Vista))
 
 5. Restart Windows XP.
 
@@ -30,8 +30,7 @@
 
 # 2. Windows Vista
 
-You won't do too much steps like Windows XP, you will install [.net framework 4.0](https://www.microsoft.com/en-us/download/details.aspx?id=17718) first and restart your Windows then follow the documentation here to [install .Net Framework 4.8 on Windows Vista](https://github.com/Abdelrhman-AK/WinPaletter/tree/master/Documentations/LegacyOS/dotNet.md)
-
+You won't do too much steps like Windows XP, you will install [.net framework 4.0](https://www.microsoft.com/en-us/download/details.aspx?id=17718) first and restart your Windows then follow the documentation here to [install .NET framework 4.8 on Windows Vista](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Build-.NET-Framework-4.8-for-legacy-operation-systems-(Windows-XP,-Vista))
 > Important note for Windows Vista:
 > 
 When you run WinPaletter you might face a `KERNEL32.DLL` error. If so, download a modified `CLR.dll` from either `Framework` or `Framework64` folder from [this link](https://github.com/Abdelrhman-AK/WinPaletter/tree/master/References/NETFX48Fix) and then copy `CLR.dll` to `%windir%\Microsoft.NET\Framework\v4.0.30319\Framework` or `%windir%\Microsoft.NET\Framework\v4.0.30319\Framework64` and replace. If you found both `Framework` and `Framework64`, then you will download two `CLR.dll`s and move them to their corresponding folders, and finally restart the target Windows.
