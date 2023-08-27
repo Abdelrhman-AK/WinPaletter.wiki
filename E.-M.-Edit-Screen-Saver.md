@@ -1,4 +1,4 @@
-### 1. Enable/Disable lock toggle
+# 1. Enable/Disable lock toggle
 
 Make it checked to make WinPaletter apply changes to Screen Saver
 
@@ -6,25 +6,25 @@ Make it checked to make WinPaletter apply changes to Screen Saver
 
 ***
 
-### 2. `Optional` Toolbar buttons
+# 2. `Optional` Toolbar buttons
 
-#### 1. Open from WinPaletter theme
+## 1. Open from WinPaletter theme
 This will copy preferences from a WinPaletter theme file into current open theme
 
-#### 2. Open from Classic .theme file
+## 2. Open from Classic .theme file
 This will copy preferences from current classic Windows theme file (.theme) into current open theme (looks like an undo)
 
-#### 3. Open from Current applied one
+## 3. Open from Current applied one
 This will copy preferences from current Screen Saver settings into current open theme (looks like an undo)
 
-#### 4. Open from Default Windows
+## 4. Open from Default Windows
 This will copy preferences from default Windows theme into current open theme
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ScreenSaver/1.png?raw=true)
 
 ***
 
-### 3. Parts
+# 3. Parts
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ScreenSaver/2.png?raw=true)
 
@@ -48,7 +48,7 @@ This will copy preferences from default Windows theme into current open theme
 
 ***
 
-### 4. Actions
+# 4. Actions
 
 1. **Load into current theme:** it will load current Screen Saver preferences into current open WinPaletter theme, and will close this form so you can continue modifying other Windows aspects and finally press on Apply on main form to apply all aspects in the open theme.
 

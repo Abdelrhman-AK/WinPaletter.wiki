@@ -1,4 +1,4 @@
-### 1. Choose a Windows Terminal edition
+# 1. Choose a Windows Terminal edition
 
 1. Click on this button
 
@@ -18,7 +18,7 @@
 
 ***
 
-### 2. Backup/Restore Windows Terminal settings
+# 2. Backup/Restore Windows Terminal settings
 
 - It is very important to do this before you start modification by WinPaletter, to avoid errors in Windows Terminal and avoid its settings data loss
 
@@ -30,22 +30,22 @@
 
 ***
 
-### 3. `Optional` Toolbar buttons
+# 3. `Optional` Toolbar buttons
 
-#### 1. Open from WinPaletter theme
+## 1. Open from WinPaletter theme
 This will copy preferences from a WinPaletter theme file into current open theme
 
-#### 2. Open from Current applied one
+## 2. Open from Current applied one
 This will copy preferences from current Windows Terminal settings into current open theme (looks like an undo)
 
-#### 3. Open from JSON
+## 3. Open from JSON
 This will copy preferences from Windows Terminal settings file that has `.JSON` file extension into current open theme
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_Toolbar.png?raw=true)
 
 ***
 
-### 4. Enable/Disable lock toggle
+# 4. Enable/Disable lock toggle
 
 Make it checked to make WinPaletter apply changes to Windows Terminal
 
@@ -53,7 +53,7 @@ Make it checked to make WinPaletter apply changes to Windows Terminal
 
 ***
 
-### 5. Profile selection
+# 5. Profile selection
 
 Windows Terminal has profiles (for example, a profile for Command Prompt, a profile for PowerShell, ...)
 
@@ -77,7 +77,7 @@ Windows Terminal has profiles (for example, a profile for Command Prompt, a prof
 
 ***
 
-### 6. `Optional` Edit profile information
+# 6. `Optional` Edit profile information
 
 1. Select a profile and press on this button:
 
@@ -93,13 +93,13 @@ Windows Terminal has profiles (for example, a profile for Command Prompt, a prof
 
 ***
 
-### 7. Parts
+# 7. Parts
 
 There are 5 parts: colors, theme, fonts, cursor and background
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_7.png?raw=true)
 
-#### 1. Colors
+## 1. Colors
 
 - There are profiles for colors, you can select one or create a new one
 
@@ -113,7 +113,7 @@ There are 5 parts: colors, theme, fonts, cursor and background
 
 - These colors are labeled by their names. Each name has two colors, the second one has a lighter tone than the first one. The user who will modify them should respect colors according to their names to give another users correct experience
 
-#### 2. Theme
+## 2. Theme
 
 - There are profiles for themes, you can select one or create a new one
 
@@ -125,7 +125,7 @@ There are 5 parts: colors, theme, fonts, cursor and background
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_9.png?raw=true)
 
-#### 3. Font
+## 3. Font
 
 - You can modify terminal font (they are monospaced fonts), weight and size
 
@@ -135,7 +135,7 @@ There are 5 parts: colors, theme, fonts, cursor and background
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_10_1.png?raw=true)
 
-#### 4. Cursor
+## 4. Cursor
 
 - You can change cursor type and size
 
@@ -145,7 +145,7 @@ There are 5 parts: colors, theme, fonts, cursor and background
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WinTerminal/WT_11_1.png?raw=true)
 
-#### 5. Background
+## 5. Background
 
 - You can change background, and its source can be from current wallpaper or an image in your device. To make there is no background, keep this box empty.
 
@@ -161,7 +161,7 @@ There are 5 parts: colors, theme, fonts, cursor and background
 
 ***
 
-### 7. Actions
+# 7. Actions
 
 1. **Load:** it will load current Windows Terminal preferences into current open WinPaletter theme, and will close this form so you can continue modifying other Windows aspects and finally press on Apply on main form to apply all aspects in the open theme.
 
@@ -173,7 +173,7 @@ There are 5 parts: colors, theme, fonts, cursor and background
 
 ***
 
-### 8. Preview (Testing)
+# 8. Preview (Testing)
 
 If you have pressed on 'Quick apply' or applied the whole theme, this button will open an instance of Windows Terminal so you can see the real effects of modifications you made.
 

@@ -1,4 +1,4 @@
-### 1. Info
+# 1. Info
 
 - WinPaletter application accent and background can be changed to to make the application suits the taste of your theme
 
@@ -8,7 +8,7 @@
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WPTheme/setting.png?raw=true)
 
-### 2. Enable/Disable lock toggle
+# 2. Enable/Disable lock toggle
 
 Make it checked to make WinPaletter apply theme to itself
 
@@ -16,22 +16,22 @@ Make it checked to make WinPaletter apply theme to itself
 
 ***
 
-### 3. `Optional` Toolbar buttons
+# 3. `Optional` Toolbar buttons
 
-#### 1. Open from WinPaletter theme
+## 1. Open from WinPaletter theme
 This will copy preferences from a WinPaletter theme file into current open theme
 
-#### 2. Open from Current applied one
+## 2. Open from Current applied one
 This will copy preferences from current WinPaletter application theme settings into current open theme (looks like an undo)
 
-#### 3. Open from Default Windows
+## 3. Open from Default Windows
 This will copy preferences from default Windows theme into current open theme
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WPTheme/1.png?raw=true)
 
 ***
 
-### 4. Pre-defined schemes
+# 4. Pre-defined schemes
 
 - There are some schemes you can use from this menu
 
@@ -41,7 +41,7 @@ This will copy preferences from default Windows theme into current open theme
 
 ***
 
-### 5. Parts
+# 5. Parts
 
 1. Dark mode when checked, light mode when not checked
 
@@ -55,7 +55,7 @@ This will copy preferences from default Windows theme into current open theme
 
 ***
 
-### 6. Some screenshots
+# 6. Some screenshots
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WPTheme/4_0.png?raw=true)
 
@@ -66,7 +66,7 @@ This will copy preferences from default Windows theme into current open theme
 
 ***
 
-### 7. Actions
+# 7. Actions
 
 1. **Load into current theme:** it will load current WinPaletter application theme preferences into current open WinPaletter theme, and will close this form so you can continue modifying other Windows aspects and finally press on Apply on main form to apply all aspects in the open theme.
 

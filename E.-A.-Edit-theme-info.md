@@ -2,7 +2,7 @@ Edit info form is composed of 3 main tabs
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ThemeInfo/i0.png?raw=true)
 
-### 1. Main info
+# 1. Main info
 Change theme name, its version and type its description
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ThemeInfo/i1.png?raw=true)
@@ -14,7 +14,7 @@ Author name is your Windows account name by default.
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ThemeInfo/i2.png?raw=true)
 
-### 2. Theme resources pack
+# 2. Theme resources pack
 
 This is useful for creating a pack containing files used in your theme (images, sounds, screensavers, ...) and hence, it will be better for sharing and for WinPaletter Store to download the associated resources
 
@@ -26,7 +26,7 @@ This is useful for creating a pack containing files used in your theme (images, 
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ThemeInfo/i4.png?raw=true)
 
-### 3. `Optional` Store info
+# 3. `Optional` Store info
 
 Open it if you are going to upload this theme to WinPaletter Store
 
@@ -42,7 +42,7 @@ Open it if you are going to upload this theme to WinPaletter Store
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ThemeInfo/i7.png?raw=true)
 
-### 4. Finish
+# 4. Finish
 
 - Press on Load into current theme
 

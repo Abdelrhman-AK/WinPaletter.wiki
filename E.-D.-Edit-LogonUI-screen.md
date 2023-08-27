@@ -1,11 +1,11 @@
 # Windows 11 & 10
 
-### 1. Target OS Preview 
+## 1. Target OS Preview 
 Change it to Windows 11 or 10
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/11.png?raw=true)
 
-### 2. Contents
+## 2. Contents
 
 There are 3 toggles that will control Windows 11/10 LogonUI screen
 
@@ -21,26 +21,26 @@ There are 3 toggles that will control Windows 11/10 LogonUI screen
 
 # Windows 8.1 and Windows 7
 
-### 1. Target OS Preview 
+## 1. Target OS Preview 
 Change it to Windows 8.1 or 7
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/81.png?raw=true)
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/7.png?raw=true)
 
-### 2. Lock/Unlock toggle
+## 2. Lock/Unlock toggle
 
 Make it checked to make WinPaletter can modify LogonUI screen
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/LogonUI/logonui_81_0.png?raw=true)
 
-### 3. Contents
+## 3. Contents
 
 There are 2 main parts:
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/LogonUI/logonui_81_1.png?raw=true)
 
-#### 1. Source
+### 1. Source
 
 You can choose a source from the following:
 
@@ -52,7 +52,7 @@ You can choose a source from the following:
 
 4. **Custom image:** it will make the selected image as a background for LogonUI screen
 
-#### 2. Effects
+### 2. Effects
 
 You can apply effects to the selected source
 
@@ -69,25 +69,25 @@ It is not supported (till now)
 
 # Windows XP
 
-### 1. Target OS Preview 
+## 1. Target OS Preview 
 Change it to Windows XP
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/XP.png?raw=true)
 
-### 2. Lock/Unlock toggle
+## 2. Lock/Unlock toggle
 
 Make it checked to make WinPaletter can modify LogonUI screen
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/LogonUI/logonui_xp_0.png?raw=true)
 
-### 3. Contents
+## 3. Contents
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/LogonUI/logonui_xp_1.png?raw=true)
 
-#### 1. LogonUI screen type
+### 1. LogonUI screen type
 
 It includes Windows XP Welcome screen and Windows 2000 classic window type
 
-#### 2. Tweaks specific for Windows 2000 mode
+### 2. Tweaks specific for Windows 2000 mode
 
 It includes background color and an option to show more options (e.g. shutdown button)

@@ -1,4 +1,4 @@
-### 1. Enable/Disable lock toggle
+# 1. Enable/Disable lock toggle
 
 Make it checked to make WinPaletter apply changes to wallpaper
 
@@ -6,22 +6,22 @@ Make it checked to make WinPaletter apply changes to wallpaper
 
 ***
 
-### 2. `Optional` Toolbar buttons
+# 2. `Optional` Toolbar buttons
 
-#### 1. Open from WinPaletter theme
+## 1. Open from WinPaletter theme
 This will copy preferences from a WinPaletter theme file into current open theme
 
-#### 2. Open from Current applied one
+## 2. Open from Current applied one
 This will copy preferences from current Windows settings into current open theme (looks like an undo)
 
-#### 3. Open from Default Windows
+## 3. Open from Default Windows
 This will copy preferences from default Windows theme into current open theme
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Wallpaper/1.png?raw=true)
 
 ***
 
-### 3. Parts
+# 3. Parts
 
 - You can change wallpaper source, style, wallpaper path, solid color, wallpaper tone and slideshow
 
@@ -35,7 +35,7 @@ This will copy preferences from default Windows theme into current open theme
 
 ***
 
-### 4. Source
+# 4. Source
 
 - Your wallpaper can be from different sources: picture, tone, color and slideshow
 
@@ -47,7 +47,7 @@ This will copy preferences from default Windows theme into current open theme
 
 ***
 
-### 5. Style
+# 5. Style
 
 - You can change wallpaper style. It can be fill, fit, stretch, centered and tile
 
@@ -57,7 +57,7 @@ This will copy preferences from default Windows theme into current open theme
 
 ***
 
-### 6. Wallpaper picture
+# 6. Wallpaper picture
 
 - If `Picture` source is selected, you can do modifications here
 
@@ -71,7 +71,7 @@ This will copy preferences from default Windows theme into current open theme
 
 ***
 
-### 7. Color (solid wallpaper)
+# 7. Color (solid wallpaper)
 
 - If `Color` source is selected, you can do modifications here
 
@@ -81,7 +81,7 @@ This will copy preferences from default Windows theme into current open theme
 
 ***
 
-### 8. Wallpaper tone (By WinPaletter)
+# 8. Wallpaper tone (By WinPaletter)
 
 - If `Tone` source is selected, you can do modifications here
 
@@ -117,7 +117,7 @@ This will copy preferences from default Windows theme into current open theme
 
 ***
 
-### 9. Slideshow
+# 9. Slideshow
 
 - If `Slideshow` source is selected, you can do modifications here
 
@@ -149,7 +149,7 @@ This will copy preferences from default Windows theme into current open theme
 
 ***
 
-### 10. Actions
+# 10. Actions
 
 1. **Load into current theme:** it will load current wallpaper preferences into current open WinPaletter theme, and will close this form so you can continue modifying other Windows aspects and finally press on Apply on main form to apply all aspects in the open theme.
 

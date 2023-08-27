@@ -1,4 +1,4 @@
-### 1. Enable/Disable lock toggle
+# 1. Enable/Disable lock toggle
 
 Make it checked to make WinPaletter apply changes to metrics and fonts
 
@@ -6,33 +6,33 @@ Make it checked to make WinPaletter apply changes to metrics and fonts
 
 ***
 
-### 2. `Optional` Toolbar buttons
+# 2. `Optional` Toolbar buttons
 
-#### 1. Open from WinPaletter theme
+## 1. Open from WinPaletter theme
 This will copy preferences from a WinPaletter theme file into current open theme
 
-#### 2. Open from Visual styles file
+## 2. Open from Visual styles file
 This will copy preferences from a Windows theme file (.theme or .msstyles) into current open theme
 
-#### 3. Open from Current applied one
+## 3. Open from Current applied one
 This will copy preferences from current metrics and fonts settings into current open theme (looks like an undo)
 
-#### 4. Open from Default Windows
+## 4. Open from Default Windows
 This will copy preferences from default Windows theme into current open theme
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MetricsFonts/1.png?raw=true)
 
 ***
 
-### 3. Parts
+# 3. Parts
 
 You can modify 5 aspects in metrics and fonts: titlebars, icons, menus, fonts substitution and miscellaneous
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MetricsFonts/2.png?raw=true)
 
-#### 1. Titlebars
+## 1. Titlebars
 
-##### 1. Fonts
+### 1. Fonts
 
 - You can change fonts of window and tool window
 
@@ -42,65 +42,65 @@ You can modify 5 aspects in metrics and fonts: titlebars, icons, menus, fonts su
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MetricsFonts/3_0.png?raw=true)
 
-##### 2. Titlebars Metrics
+### 2. Titlebars Metrics
 
 - You can change titlebar height, borders, padding and classic buttons width
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MetricsFonts/3_1.png?raw=true)
 
-##### 3. Tool window titlebars Metrics
+### 3. Tool window titlebars Metrics
 
 - You can change titlebar height and classic buttons width only
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MetricsFonts/3_2.png?raw=true)
 
-#### 2. Icons
+## 2. Icons
 
-##### 1. Font
+### 1. Font
 
 You can change icons labels font
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MetricsFonts/4_0.png?raw=true)
 
-##### 2. Spacing
+### 2. Spacing
 
 You can change desktop icons spacing (horizontal and vertical coordinates)
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MetricsFonts/4_1.png?raw=true)
 
-##### 3. Sizes
+### 3. Sizes
 
 You can change desktop icons size
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MetricsFonts/4_2.png?raw=true)
 
-##### 4. Shell icons sizes (for Windows XP)
+### 4. Shell icons sizes (for Windows XP)
 
 You can change shell icons size and small shell icons size (you can see its effects in Windows open/save dialogs and explorer with small icons)
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MetricsFonts/4_3.png?raw=true)
 
-##### 5. Note
+### 5. Note
 
 - Showing effects of previous values requires Explorer Restart
 
-#### 3. Menus
+## 3. Menus
 
-##### 1. Font
+### 1. Font
 
 You can change menus font here
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MetricsFonts/5_0.png?raw=true)
 
-##### 2. Metrics
+### 2. Metrics
 
 You can change menus height and width here
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MetricsFonts/5_1.png?raw=true)
 
-#### 4. Miscellaneous
+## 4. Miscellaneous
 
-##### 1. Fonts
+### 1. Fonts
 
 - You can change message box and status bar fonts here
 
@@ -108,13 +108,13 @@ You can change menus height and width here
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MetricsFonts/6_0.png?raw=true)
 
-##### 2. Scrollbar metrics
+### 2. Scrollbar metrics
 
 You can change scrollbar width and height here
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MetricsFonts/6_1.png?raw=true)
 
-##### 3. Others
+### 3. Others
 
 - It contains a check box to control "Single bit per pixel font"
 
@@ -124,7 +124,7 @@ You can change scrollbar width and height here
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MetricsFonts/6_3.png?raw=true)
 
-#### 5. Fonts substitutes
+## 5. Fonts substitutes
 
 - Some applications & control Panel applets use •MS Shell Dlg" font. There is a registry trick that substitutes these fonts by other fonts. They are originally substituted by "Microsoft Sans Serif" and "Tahoma".
 
@@ -140,7 +140,7 @@ You can change scrollbar width and height here
 
 ***
 
-### 4. Actions
+# 4. Actions
 
 1. **Load into current theme:** it will load current metrics and fonts preferences into current open WinPaletter theme, and will close this form so you can continue modifying other Windows aspects and finally press on Apply on main form to apply all aspects in the open theme.
 
@@ -152,6 +152,6 @@ You can change scrollbar width and height here
 
 ***
 
-### 5. Notes
+# 5. Notes
 
 1. Please Logoff and Logon after setting Metrics and Fonts with a high DPI

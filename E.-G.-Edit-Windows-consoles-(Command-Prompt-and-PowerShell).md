@@ -1,4 +1,4 @@
-### 1. Choose a console
+# 1. Choose a console
 
 1. Click on this button
 
@@ -10,7 +10,7 @@
 
 ***
 
-### 2. Enable/Disable lock toggle
+# 2. Enable/Disable lock toggle
 
 Make it checked to make WinPaletter apply changes to the console
 
@@ -18,13 +18,13 @@ Make it checked to make WinPaletter apply changes to the console
 
 ***
 
-### 3. Parts
+# 3. Parts
 
 You can modify 4 aspects in consoles: colors, fonts, cursor and tweaks
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/CMD/cmd_3.png?raw=true)
 
-#### 1. Colors
+## 1. Colors
 
 - There are 16 colors sorted in tables from `0` to `15`
 
@@ -36,7 +36,7 @@ You can modify 4 aspects in consoles: colors, fonts, cursor and tweaks
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/CMD/cmd_4.png?raw=true)
 
-#### 2. Fonts
+## 2. Fonts
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/CMD/cmd_5.png?raw=true)
 
@@ -54,7 +54,7 @@ You can modify 4 aspects in consoles: colors, fonts, cursor and tweaks
 
 - Raster font toggle is a toggle to enable the classic pixelated (retro) font in console. Selecting it will ignore the selected font and weight, and font size will be replaced by a list of dimensions: `4×6`, `6×8`, `6×9`, `8×8`, `8×9`, `16×8`, `5×12`, `7×12`, `8×12`, `16×12`, `12×16` and `10×18`
 
-#### 3. Cursors
+## 3. Cursors
 
 - You can change cursor size in all versions of Windows
 
@@ -66,7 +66,7 @@ You can modify 4 aspects in consoles: colors, fonts, cursor and tweaks
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/CMD/cmd_7_1.png?raw=true)
 
-#### 4. Tweaks
+## 4. Tweaks
 
 - You can get use of tweaks if you are using Windows 10 1909 and later
 
@@ -76,7 +76,7 @@ You can modify 4 aspects in consoles: colors, fonts, cursor and tweaks
 
 ***
 
-### 4. Actions
+# 4. Actions
 
 1. **Load:** it will load current console preferences into current open WinPaletter theme, and will close this form so you can continue modifying other Windows aspects and finally press on Apply on main form to apply all aspects in the open theme.
 
@@ -88,7 +88,7 @@ You can modify 4 aspects in consoles: colors, fonts, cursor and tweaks
 
 ***
 
-### 5. Preview (Testing)
+# 5. Preview (Testing)
 
 If you have pressed on 'Quick apply' or applied the whole theme, this button will open an instance of console so you can see the real effects of modifications you made.
 
@@ -96,7 +96,7 @@ If you have pressed on 'Quick apply' or applied the whole theme, this button wil
 
 ***
 
-### 6. `Optional` External Terminal
+# 6. `Optional` External Terminal
 
 Its modification is exactly the same as previous steps, except for terminal selection and applying
 
