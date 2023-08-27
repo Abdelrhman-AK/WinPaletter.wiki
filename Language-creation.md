@@ -64,9 +64,9 @@
    
    - When you finish, press on `Save As ...` and close the form
    
-- Load your language file as [explained here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Change-language) to test it.
-
      ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Lang/2.png?raw=true)
+
+- Load your language file as [explained here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Change-language) to test it.
 
 - [Upload Your Language File to GitHub](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-creation)
 
@@ -98,8 +98,8 @@
    
    > Never forget to check for "Information"'s section as it will be overwritten by other values everytime you do a language file update
 
+     ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Lang/4.png?raw=true)
+
 - Load your language file as [explained here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Change-language) to test it.
 
 - [Upload Your Language File to GitHub](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-creation)
-   
-     ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Lang/4.png?raw=true)
