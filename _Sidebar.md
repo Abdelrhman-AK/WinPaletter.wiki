@@ -23,6 +23,13 @@
 13. [Sounds](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Sounds)
 14. [WinPaletter application theme](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-WinPaletter-application-theme)
 
+### WinPaletter Store
+
+1. [How to design themes to be uploaded to servers\GitHub repositories](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Designing-themes-rules)
+2. [How to upload themes to WinPaletter Store repository to be public to everyone](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Upload-themes-to-WinPaletter-Store-repository)
+3. `Optional` [Create your own server\GitHub repository for hosting themes](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Create-an-online-WinPaletter-Store-source-(server%5CGitHub-repository)-for-hosting-WinPaletter-themes)
+4. `Optional` [Add new themes sources to your current WinPaletter setup](https://github.com/Abdelrhman-AK/WinPaletter/wiki/WinPaletter-Sources-extension)
+
 ### Languages
 
 1. [Change language](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Change-language)
