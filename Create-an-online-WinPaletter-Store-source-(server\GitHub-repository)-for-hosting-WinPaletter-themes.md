@@ -1,18 +1,16 @@
-## WinPaletter allows adding sources to the Store, it can be online or offline. In this documentation, you will learn the mechanism of an online store source.
+## 1. Information
+
+- WinPaletter allows adding sources to the Store, it can be online or offline. In this documentation, you will learn the mechanism of an online store source.
+
+- You are responsible for the copyrights of the themes\resources pack in the server\repository you build. WinPaletter developer is not responsible for copyrights violation by other users.**
+
+- Themes that are included online in a server\repository must be made by WinPaletter `1.0.7.7` and higher, otherwise the themes won't be loaded. If you insist on uploading a theme made by an old version of WinPaletter, use WinPaletter `1.0.7.7` or higher to convert this theme into the new format version (You can find convert button in main form in the upper part that has buttons)
+
+- Offline source mode can load themes made by any WinPaletter version
 
 ---
 
-### Important notes:
-
-### **1. You are responsible for the copyrights of the themes\resources pack in the server\repository you build. WinPaletter developer is not responsible for copyrights violation by other users.**
-
-### 2. Themes that are included online in a server\repository must be made by WinPaletter `1.0.7.7` and higher, otherwise the themes won't be loaded. If you insist on uploading a theme made by an old version of WinPaletter, use WinPaletter `1.0.7.7` or higher to convert this theme into the new format version (You can find convert button in main form in the upper part that has buttons)
-
-### 3. Offline source mode can load themes made by any WinPaletter version
-
----
-
-## Build an online source (server\repository):
+## 2. Build an online source (server\repository):
 
 1. You should have your own files server or a files uploading service, and the links you provide in the source must be direct links (that doesn't prompt users to wait before download or click to download or anything else that interrupts direct download process).
 
@@ -93,4 +91,4 @@
 
 ---
 
-### [How to test the source you have built, being dependent on its URL](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Documentations/Store/SourceExtension.md)
+## 3. [How to test the source you have built, being dependent on its URL](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Documentations/Store/SourceExtension.md)
