@@ -28,3 +28,7 @@
 1. [Change language](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Change-language)
 2. [Create language file](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-creation)
 3. [Upload your language file](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-upload)
+
+### Theme conversion
+
+1. [Convert WinPaletter themes between old and new formats](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Convert-WinPaletter-themes-between-old-and-new-formats)
