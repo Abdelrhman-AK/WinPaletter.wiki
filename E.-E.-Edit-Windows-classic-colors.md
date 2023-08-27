@@ -1,4 +1,4 @@
-# 1. Introduction
+## 1. Introduction
 
 - If you don't know what is the meaning of **_"Windows classic colors"_**, these colors are for the classic 3D buttons and other Windows elements that have a retro style, they are illustrated in the following screenshots (Windows 98, XP and 7):
 
@@ -10,9 +10,9 @@
 
 ***
 
-# 2. Toolbar
+## 2. Toolbar
 
-## 1. Upper row
+### 1. Upper row
 It contains buttons that import colors from themes:
 
 1. **WinPaletter theme:** it will import colors from a saved theme (it won't import all theme, it will import classic colors only)
@@ -28,7 +28,7 @@ It contains buttons that import colors from themes:
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Classic/classic_toolbar_0.png?raw=true)
 
-## 2. Lower row
+### 2. Lower row
 - It contains native Windows colors presets from first versions of Windows (Windows 1, 2 and 3.1) till latest version of Windows (Windows 11)
 - Just open this menu and select a preset
 
@@ -36,13 +36,13 @@ It contains buttons that import colors from themes:
 
 ***
 
-# 3. Parts
+## 3. Parts
 
 Windows elements are grouped in 5 tabs to make modifying them more organized and easier
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Classic/classic_0.png?raw=true)
 
-## 1. 3D Objects
+### 1. 3D Objects
 
 - It contains `Face` (i.e. button face), `Dark shadow`, `Shadow`, `Hilight`, `Light`, `Text` and `Frame button`
 - They control the appearance of any 3D element (either everted or inverted) like buttons, panels and windows
@@ -54,12 +54,12 @@ Windows elements are grouped in 5 tabs to make modifying them more organized and
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Classic/classic_2.png?raw=true)
 
-## 2. Classic titlebars
+### 2. Classic titlebars
 - It contains `Active titlebar`, `Inactive titlebar` (both have two colors to control titlebar gradience), `Active titlebar text`, `Inactive titlebar text`, `Active border` and `Inactive border`
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Classic/classic_3.png?raw=true)
 
-## 3. Selection objects
+### 3. Selection objects
 
 - It contains `Menu`, `Menu bar` (only for flat menus mode), `Menu text`, `Selection rectangles and hyperlinks`, `Hilight`, `Menu hilight` and `Hilight text`
 
@@ -69,13 +69,13 @@ Windows elements are grouped in 5 tabs to make modifying them more organized and
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Classic/classic_remnant.png?raw=true)
 
-## 4. Windows objects
+### 4. Windows objects
 
 - It contains `Background` (i.e. Windows desktop color when there is no wallpaper applied), `App workspace`, `Window`, `Window text`, `Disabled text`, `Tooltip background` and `Tooltip text`
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Classic/classic_5.png?raw=true)
 
-## 5. Not used
+### 5. Not used
 
 - It contains items that have no usage (or unknown usage), including `Desktop`, `Scrollbar (used in Win98)` and `Alternate face` (i.e. Alternate button face that should be in 3D objects section).
 
@@ -83,14 +83,14 @@ Windows elements are grouped in 5 tabs to make modifying them more organized and
 
 ***
 
-# 4. User preference mask
+## 4. User preference mask
 It contains two toggles controlling gradience for titlebars and flat menus
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Classic/classic_UPM.png?raw=true)
 
 ***
 
-# 5. Actions
+## 5. Actions
 You can do one action from the following:
 
 1. **Load into current theme:** it will load current colors into current open WinPaletter theme, and will close this form so you can continue modifying other Windows aspects and finally press on Apply on main form to apply all aspects in the open theme.
