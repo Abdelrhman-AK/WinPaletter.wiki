@@ -29,6 +29,11 @@
 2. [Create language file](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-creation)
 3. [Upload your language file](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-upload)
 
+### Backward comptability
+
+1. [Getting Windows XP and Vista ready to make them can launch WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Getting-Windows-XP-and-Vista-ready-to-make-them-can-launch-WinPaletter)
+2. [Build .NET framework 4.8 for legacy operation systems (Windows XP, Vista)](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Build-.NET-Framework-4.8-for-legacy-operation-systems-(Windows-XP,-Vista))
+
 ### Important notes/issues
 
 1. [Convert WinPaletter themes between old and new formats](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Convert-WinPaletter-themes-between-old-and-new-formats)
