@@ -32,9 +32,9 @@
   
   > For example: `There are {0} files` is translated into Arabic like that: `يوجد {0} ملفات`
 
-- Load your language file as explained above in [*Get Languages and applying them*](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Documentations/LangContribution.md#get-languages-and-applying-them) to test it.
+- Load your language file as [explained here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Change-language) to test it.
 
-- [Upload Your Language File to GitHub (Will be explained below)](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Documentations/LangContribution.md#upload-your-language-file-to-github-so-others-can-use-it)
+- [Upload Your Language File to GitHub](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-creation)
 
 ---
 
@@ -64,11 +64,11 @@
    
    - When you finish, press on `Save As ...` and close the form
    
-   - Load your language file as explained above in [*Get Languages and applying them*](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Documentations/LangContribution.md#get-languages-and-applying-them) to test it.
-     
+- Load your language file as [explained here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Change-language) to test it.
+
      ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Lang/2.png?raw=true)
 
-4. [Upload Your Language File to GitHub (Will be explained below)](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Documentations/LangContribution1.0.6.9.md#upload-your-language-file-to-github-so-others-can-use-it)
+- [Upload Your Language File to GitHub](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-creation)
 
 5. Important notes:
    
@@ -98,8 +98,8 @@
    
    > Never forget to check for "Information"'s section as it will be overwritten by other values everytime you do a language file update
 
-7. Load your language file as explained above in *"Get Languages and applying them"* to test it.
+- Load your language file as [explained here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Change-language) to test it.
 
-8. [Upload Your Language File to GitHub (Will be explained)](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Documentations/LangContribution.md#upload-your-language-file-to-github-so-others-can-use-it)
+- [Upload Your Language File to GitHub](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-creation)
    
      ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Lang/4.png?raw=true)
