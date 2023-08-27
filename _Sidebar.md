@@ -5,8 +5,6 @@
 4. [Color picker](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Color-picker-control)
 5. [Skeleton of a feature modification](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Skeleton-of-a-feature-modification)
 
-***
-
 ### Edit Windows aspects
 
 1. [Theme info](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-theme-info)
