@@ -71,4 +71,4 @@
 
 #### 6. `Optional` test your theme (and theme resources pack file if it is created) inside a Virtual Machine using all supported operation systems (from Windows XP to Windows 11) to check if the theme is working as it should
 
-#### 7. Publish theme file (and theme resources pack file if it is created) into server\GitHub repository as explained in [this documentation](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Documentations/Store/Upload_Help.md)
+#### 7. Publish theme file (and theme resources pack file if it is created) into server\GitHub repository as explained in [this documentation](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Upload-themes-to-WinPaletter-Store-repository)
