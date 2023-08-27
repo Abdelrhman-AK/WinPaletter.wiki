@@ -1,9 +1,25 @@
 ### Introduction
-- [Application mechanism](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Application-mechanism)
-- [WinPaletter requirements](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Requirements)
-- [Main form parts](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Main-form-parts)
-- [Color picker](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Color-picker-control)
-- [Skeleton of a feature modification](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Skeleton-of-a-feature-modification)
+1. [Application mechanism](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Application-mechanism)
+2. [WinPaletter requirements](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Requirements)
+3. [Main form parts](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Main-form-parts)
+4. [Color picker](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Color-picker-control)
+5. [Skeleton of a feature modification](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Skeleton-of-a-feature-modification)
 
 ***
 
+### Edit Windows aspects
+
+1. [Theme info](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-theme-info)
+2. [Windows colors and theme](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-colors-and-theme)
+3. [LogonUI screen](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-LogonUI-screen)
+4. [Classic colors](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-classic-colors)
+5. [Cursors](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-cursors)
+6. [Consoles (Command Prompt and PowerShell)](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-consoles-(Command-Prompt-and-PowerShell))
+7. [Windows Terminal](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-Terminals-(Windows-10-and-later))
+8. [Metrics and fonts](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-Metrics-and-Fonts)
+9. [Wallpaper](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Wallpaper)
+10. [Windows Effects](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-Effects)
+11. [Windows switcher (Alt+Tab appearance)](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-switcher-(Alt-Tab-appearance))
+12. [Screen Saver](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Screen-Saver)
+13. [Sounds](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Sounds)
+14. [WinPaletter application theme](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-WinPaletter-application-theme)
