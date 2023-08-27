@@ -1,4 +1,4 @@
-### Steps:
+## 1. Steps:
 
 1. [Read this first: how to design themes to be uploaded to WinPaletter Store repository](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Documentations/Store/DesigningThemesRules.md)
 2. Create a GitHub Account if you don't have an account, or login if you already have one.
@@ -10,7 +10,7 @@
    
    > *** WinPaletter developer is not available all time, once he has free time, he will merge themes pull request
 
-### Notes:
+## 2. Notes:
 
 1. You are responsible for the copyrights of the themes\resources pack you upload. WinPaletter developer is not responsible for copyrights violation by other users.
 
