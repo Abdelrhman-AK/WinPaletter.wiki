@@ -1,5 +1,4 @@
-<details>
-  <summary><b>Introduction</b></summary>
+#### Introduction
 
 1. [Application mechanism](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Application-mechanism)
 2. [WinPaletter requirements](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Requirements)
@@ -7,10 +6,7 @@
 4. [Color picker](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Color-picker-control)
 5. [Skeleton of a feature modification](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Skeleton-of-a-feature-modification)
 
-</details>
-
-<details>
-  <summary><b>Edit Windows aspects</b></summary>
+#### Edit Windows aspects
 
 1. [Theme info](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-theme-info)
 2. [Windows colors and theme](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-colors-and-theme)
@@ -26,5 +22,3 @@
 12. [Screen Saver](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Screen-Saver)
 13. [Sounds](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Sounds)
 14. [WinPaletter application theme](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-WinPaletter-application-theme)
-
-</details>
