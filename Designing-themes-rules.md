@@ -1,10 +1,10 @@
-# A. Summary:
+## 1. Summary:
 
 - Design theme with WinPaletter 1.0.7.7 and higher (not lower) and make this theme included with its theme resources pack (if there are sounds and images not included inside system directories) and edit theme info to make it previewed correctly on the store, and test your theme before publishing.
 
 ---
 
-# B. Steps that are done for one time before designing themes:
+## 2. Steps that are done for one time before designing themes:
 
 1. Use WinPaletter 1.0.7.7 and higher (not lower)
 
@@ -12,7 +12,7 @@
 
 ---
 
-# C. Steps that are done each time you design themes:
+## 3. Steps that are done each time you design themes:
 
 #### 1. Use WinPaletter 1.0.7.7 and higher (not lower)
 
