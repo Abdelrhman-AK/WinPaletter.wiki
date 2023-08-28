@@ -105,6 +105,6 @@ HKEY_USERS\.DEFAULT\Console\%SystemRoot%_SysWOW64_WindowsPowerShell_v1.0_powersh
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/CopyConsoles.png?raw=true)
 
-- You can override a user preference to Command Prompt, just check `Override Command Prompt custom user preferences (Manually edited preferences)`
+- You can override user preferences made to Command Prompt, just check `Override Command Prompt custom user preferences (Manually edited preferences)`
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/OverrideCommandPrompt.png?raw=true)
