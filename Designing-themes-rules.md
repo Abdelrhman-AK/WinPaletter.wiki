@@ -10,6 +10,8 @@
 
 2. Open 'Settings' > 'Theme file type management' and always make `Save theme files compressed` checked
 
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/WPTHCompress.png?raw=true)
+
 ---
 
 ## 3. Steps that are done each time you design themes:
