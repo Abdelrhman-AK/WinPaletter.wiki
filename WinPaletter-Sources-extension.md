@@ -29,6 +29,8 @@
 7. You can change order of the sources or remove the sources you want except the essential two that are made specifically for WinPaletter
 8. Click on `Save` button and open `WinPaletter Store` from the main form
 
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/StoreSource0.png?raw=true)
+
 ---
 
 ## 4. Add offline sources to my WinPaletter setup:
@@ -40,6 +42,8 @@
 5. Press on `+` button and add folder\s in which the themes you saved are located
 6. You can change order of the sources or remove the sources you want
 7. Click on `Save` button and open `WinPaletter Store` from the main form
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/StoreSource1.png?raw=true)
 
 ---
 
