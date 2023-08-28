@@ -1,4 +1,4 @@
-# Create Language File
+## 1. Create Language file
 
 1) Open WinPaletter > Settings > Language > Language Developing Tools > Create\Modify Language Files (Go)
 
@@ -14,7 +14,7 @@
 
 ***
 
-# Modify contents using a code\text editor
+## 2. 1. Modify contents using a code\text editor
 
 > Ignore\Skip this if you can't\won't  use a code\text editor
 > 
@@ -38,7 +38,7 @@
 
 ---
 
-# Modify contents using WinPaletter itself
+## 2. 2. Modify contents using WinPaletter itself
 
 > Ignore this if you prefer a code\text editor
 
@@ -82,7 +82,7 @@
 
 ---
 
-# Update your language file when a new WinPaletter is released
+## 3. Update your language file when a new WinPaletter is released
 
 1. Open WinPaletter > Settings > Language > Language Developing Tools > Update JSON Language File (Go)
 
