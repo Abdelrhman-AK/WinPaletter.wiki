@@ -22,6 +22,8 @@
 
 ## 3. Previews
 
+- Here you are some applied ExplorerPatcher settings being synchronized with WinPaletter Windows 11 preview
+
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/EP0.png?raw=true)
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/EP1.png?raw=true)
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/EP2.png?raw=true)
