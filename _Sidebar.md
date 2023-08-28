@@ -33,8 +33,8 @@
 
 - [Design themes to be uploaded to servers\GitHub repositories](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Designing-themes-rules)
 - [Upload themes to WinPaletter Store repository to be public to everyone](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Upload-themes-to-WinPaletter-Store-repository)
-- `Optional` [Create your own server\GitHub repository for hosting themes](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Create-an-online-WinPaletter-Store-source-(server%5CGitHub-repository)-for-hosting-WinPaletter-themes)
-- `Optional` [Add new themes sources to your current WinPaletter setup](https://github.com/Abdelrhman-AK/WinPaletter/wiki/WinPaletter-Sources-extension)
+- [`Optional` Create your own server\GitHub repository for hosting themes](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Create-an-online-WinPaletter-Store-source-(server%5CGitHub-repository)-for-hosting-WinPaletter-themes)
+- [`Optional` Add new themes sources to your current WinPaletter setup](https://github.com/Abdelrhman-AK/WinPaletter/wiki/WinPaletter-Sources-extension)
 
 ## Important WinPaletter settings
 
