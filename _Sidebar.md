@@ -1,5 +1,4 @@
-## Home
-- [Click here](https://github.com/Abdelrhman-AK/WinPaletter/wiki)
+- [Home](https://github.com/Abdelrhman-AK/WinPaletter/wiki)
 
 ## Introduction
 
