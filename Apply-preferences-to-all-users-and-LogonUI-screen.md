@@ -6,6 +6,8 @@
 
 - Open Settings `>` Theme applying behavior `>` General `>` Check `Include User Preference Mask for all users HKEY_USERS\.DEFAULT\Control Panel\Desktop : UserPreferencesMask)`
 
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/UPM.png?raw=true)
+
 ***
 
 ## 2. Desktop wallpaper
@@ -19,6 +21,8 @@
   2. Don't change
   3. Restore defaults (No wallpaper on LogonUI)
 ```
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/CopyWallpaper.png?raw=true)
 
 ***
 
@@ -42,6 +46,8 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Themes\DefaultColor
   4. Don't change
 ```
 
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/CopyClassicColors.png?raw=true)
+
 ***
 
 ## 4. Metrics and fonts
@@ -56,6 +62,8 @@ HKEY_USERS\.DEFAULT\Control Panel\Desktop\WindowMetrics (For all users & LogonUI
   2. Don't change
 ```
 
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/CopyMetricsFonts.png?raw=true)
+
 ***
 
 ## 5. Cursors
@@ -69,6 +77,8 @@ HKEY_USERS\.DEFAULT\Control Panel\Cursors (For all users & LogonUI): there are 2
   1. Overwrite
   2. Don't change
 ```
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/CopyCursors.png?raw=true)
 
 ## 6. Consoles (Command Prompt and PowerShell)
 
@@ -92,5 +102,7 @@ HKEY_USERS\.DEFAULT\Console\%SystemRoot%_SysWOW64_WindowsPowerShell_v1.0_powersh
   1. Overwrite
   2. Don't change
 ```
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/OverrideCommandPrompt.png?raw=true)
 
 - You can override a user preference to Command Prompt, just check `Override Command Prompt custom user preferences (Manually edited preferences)`
