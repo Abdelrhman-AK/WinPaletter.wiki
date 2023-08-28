@@ -18,7 +18,7 @@
 
 ---
 
-## 3. Add an online source to my WinPaletter setup:
+## 3. Add online sources to my WinPaletter setup:
 
 1. Open WinPaletter
 2. Open `Settings`
@@ -31,7 +31,7 @@
 
 ---
 
-## 4. Add an offline source to my WinPaletter setup:
+## 4. Add offline sources to my WinPaletter setup:
 
 1. Open WinPaletter
 2. Open `Settings`
