@@ -39,7 +39,7 @@
 ## Important WinPaletter settings
 
 - [Disable Explorer restart](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Disable-Explorer-restart)
-- [Patch imageres.dll to change Windows startup sound]()
+- [Patch imageres.dll to change Windows startup sound](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Patch-imageres.dll-to-change-Windows-startup-sound)
 
 ## Languages
 
