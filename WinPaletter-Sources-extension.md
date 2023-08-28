@@ -1,6 +1,6 @@
 ## 1. Information
 
-- You can extend the scope of WinPaletter sources or even [create your own themes hosting server](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Documentations/Store/OnlineStoreSource.md).
+- You can extend the scope of WinPaletter sources or even [create your own themes hosting server](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Create-an-online-WinPaletter-Store-source-(server%5CGitHub-repository)-for-hosting-WinPaletter-themes).
 
 - Source extension is done by links you get from a friend, obtained it online, or even built it.
 
