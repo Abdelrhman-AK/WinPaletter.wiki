@@ -1,8 +1,8 @@
 ## 1. Reason of these issues
 
-- The program is not signed (as I can't afford to buy annual certificates to make WinPaletter's executable file not from unknown publisher).
+- The program is not signed (as I can't afford to buy annual certificates to make WinPaletter's executable file not from unknown publisher)
 
-- So the browser, Windows and antivirus think that the program is from unknown source\organization and may be harmful. 
+- So the browser, Windows and antivirus think that the program is from unknown source\organization and may be harmful.
 
 - And this is a false positive in browsers and antiviruses
 
