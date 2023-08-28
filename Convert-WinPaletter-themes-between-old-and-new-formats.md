@@ -8,7 +8,7 @@
 
 ---
 
-## A. GUI converter
+## 1. GUI converter
 
 1. Open WinPaletter and press on this button (![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Mini-Icons/Converter.png?raw=true))
 
@@ -22,9 +22,11 @@
 
 4. Press on `Export`
 
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/WPTHConvert.png?raw=true)
+
 ---
 
-## B. Command line
+## 2. Command line
 
 1. Open command prompt inside folder containing `WinPaletter.exe`
 
