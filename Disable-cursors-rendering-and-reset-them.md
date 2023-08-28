@@ -8,7 +8,7 @@
 
 ***
 
-## 1. Reset cursors to default
+## 2. Reset cursors to default
 
 - You can use it if you want to reset cursors to default if customizing cursors is disabled in WinPaletter
 
