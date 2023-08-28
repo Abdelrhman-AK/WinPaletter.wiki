@@ -103,6 +103,6 @@ HKEY_USERS\.DEFAULT\Console\%SystemRoot%_SysWOW64_WindowsPowerShell_v1.0_powersh
   2. Don't change
 ```
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/OverrideCommandPrompt.png?raw=true)
-
 - You can override a user preference to Command Prompt, just check `Override Command Prompt custom user preferences (Manually edited preferences)`
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/OverrideCommandPrompt.png?raw=true)
