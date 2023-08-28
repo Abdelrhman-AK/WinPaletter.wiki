@@ -34,7 +34,7 @@
 
 - Load your language file as [explained here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Change-language) to test it.
 
-- [Upload Your Language File to GitHub](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-creation)
+- [Upload Your Language File to GitHub](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-upload)
 
 ---
 
@@ -68,7 +68,7 @@
 
 - Load your language file as [explained here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Change-language) to test it.
 
-- [Upload Your Language File to GitHub](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-creation)
+- [Upload Your Language File to GitHub](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-upload)
 
 5. Important notes:
    
@@ -102,4 +102,4 @@
 
 - Load your language file as [explained here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Change-language) to test it.
 
-- [Upload Your Language File to GitHub](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-creation)
+- [Upload Your Language File to GitHub](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-upload)
