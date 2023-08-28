@@ -43,6 +43,7 @@
 - [Delay applying of Metrics and Fonts](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Delay-applying-of-Metrics-and-Fonts)
 - [Apply preferences to all users and LogonUI screen](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Apply-preferences-to-all-users-and-LogonUI-screen)
 - [Disable cursors rendering or reset them](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Disable-cursors-rendering-or-reset-them)
+- [Use offline folders as sources for themes in WinPaletter Store](https://github.com/Abdelrhman-AK/WinPaletter/wiki/WinPaletter-Sources-extension#4-add-offline-sources-to-my-winpaletter-setup)
 
 ## Languages
 
