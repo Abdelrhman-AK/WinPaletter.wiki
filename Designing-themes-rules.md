@@ -1,10 +1,10 @@
-## 1. Summary:
+## 1. Summary
 
 - Design theme with WinPaletter 1.0.7.7 and higher (not lower) and make this theme included with its theme resources pack (if there are sounds and images not included inside system directories) and edit theme info to make it previewed correctly on the store, and test your theme before publishing.
 
 ---
 
-## 2. Steps that are done for one time before designing themes:
+## 2. Steps that are done for one time before designing themes
 
 1. Use WinPaletter 1.0.7.7 and higher (not lower)
 
@@ -14,7 +14,7 @@
 
 ---
 
-## 3. Steps that are done each time you design themes:
+## 3. Steps that are done each time you design themes
 
 #### 1. Use WinPaletter 1.0.7.7 and higher (not lower)
 
@@ -34,7 +34,7 @@
 
 ---
 
-2. Open `Theme Resources Pack`:
+2. Open `Theme Resources Pack`
    
    A. Optional: Check `Make saving this theme as a file exports a resources pack that contains files used in theme` if you are going to design a theme contains sounds and images not included natively inside system directories
    
@@ -67,7 +67,7 @@
 
 ---
 
-3. Open 'Store item info' tab:
+3. Open 'Store item info' tab
    
    1. Choose two descriptive colors, they should give the user an idea or a figure about your theme
    
