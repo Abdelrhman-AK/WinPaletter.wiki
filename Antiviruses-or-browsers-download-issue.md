@@ -1,5 +1,29 @@
-- If you face in Avast/AVG/BitDefender that the program is infected with `IDP.Generic` (or `SuspiciusBehavior` in BitDefender), then open your antivirus > Updates > Update Definitions and then reopen WinPaletter after restoring it from quarantine. Avast/AVG/BitDefender will re-scan it and it will find that the application is clean. (It was a false positive fixed in last definition updates)
+## 1. Reason of these issues
 
-- Other Antiviruses (Kaspersky, Malwarebytes, SmadAV) found it clean.
+- The program is not signed (as I can't afford to buy annual certificates to make WinPaletter's executable file not from unknown publisher).
 
-- Some browsers like Edge and Firefox will prompt you that the program may harm the computer `(The program is not signed so the browser thinks that the program is from unknown source\organization and may be harmful)`. You can download it anyway.
+- So the browser, Windows and antivirus think that the program is from unknown source\organization and may be harmful. 
+
+- And this is a false positive in browsers and antiviruses
+
+***
+
+## 2. Antivirus issue
+
+| Tested antiviruses | Result                  |
+| ------------------ | ----------------------- |
+| Avast, Avast One   | :white_check_mark: safe |
+| Kaspersky          | :white_check_mark: safe |
+| Malwarebytes       | :white_check_mark: safe |
+| SmadAV             | :white_check_mark: safe |
+| BitDefender        | :white_check_mark: safe |
+
+- Sometimes, you may face that the program is infected with `IDP.Generic`, `SuspiciusBehavior` or something else. If so, open your Antivirus `>` Updates `>` Update Definitions and then reopen WinPaletter after restoring it from quarantine
+
+- If it still infected, create a new issue with descriptions in it and I will send this app for antivirus (that has the problem) developers for a deep analysis
+
+***
+
+## 3. Browsers download issue
+
+- Some browsers like Edge and Firefox will prompt you that the program may harm the computer. It is a false positive and you can download it anyway.
