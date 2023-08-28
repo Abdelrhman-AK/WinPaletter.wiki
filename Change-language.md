@@ -1,4 +1,4 @@
-# Get languages and apply them
+## 1. Get languages and apply them
 
 [Visit this folder in WinPaletter GitHub Repository and download the language you want](https://github.com/Abdelrhman-AK/WinPaletter/tree/master/Languages)
 
@@ -8,7 +8,7 @@ Download Language `>` Open app `>` Settings `>` Languages `>` Activate custom la
 
 ---
 
-# Return to English
+## 2. Return to English
 
 Open app `>` Settings `>` Languages `>` Deactivate custom language and erase the textbox of language file path `>` Save settings and finally restart WinPaletter
 
