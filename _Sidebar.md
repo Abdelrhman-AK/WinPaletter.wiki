@@ -38,7 +38,7 @@
 
 ## Important WinPaletter settings
 
-- WILL BE WRITTEN
+- [Disable Explorer restart](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Disable-Explorer-restart)
 
 ## Languages
 
