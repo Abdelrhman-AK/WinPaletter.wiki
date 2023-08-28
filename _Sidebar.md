@@ -42,6 +42,7 @@
 - [Patch imageres.dll to change Windows startup sound](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Patch-imageres.dll-to-change-Windows-startup-sound)
 - [Delay applying of Metrics and Fonts](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Delay-applying-of-Metrics-and-Fonts)
 - [Apply preferences to all users and LogonUI screen](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Apply-preferences-to-all-users-and-LogonUI-screen)
+- [Disable cursors rendering or reset them](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Disable-cursors-rendering-or-reset-them)
 
 ## Languages
 
