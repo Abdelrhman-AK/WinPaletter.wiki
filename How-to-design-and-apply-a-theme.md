@@ -55,11 +55,16 @@ If you want to design one theme file valid for multiple versions of Windows, cha
 ***
 
 ## 6. Edit theme info 
-Press on button  ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/toolbar_edit.png?raw=true).
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_0.png?raw=true)
+
+Press on this button
+
+| Button                                                                                                         | Function |
+|:--------------------------------------------------------------------------------------------------------------:|----------|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_9.png?raw=true) |[Edit theme info](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-theme-info)|
 
 It is [discussed here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/4.-Edit-theme-info) in details.
-
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2.png?raw=true)
 
 ***
 
