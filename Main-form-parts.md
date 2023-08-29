@@ -1,3 +1,7 @@
+## Appearance of main form of WinPaletter
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/MainForm.png?raw=true)
+
 ## Main Windows colors
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/0.png?raw=true)
