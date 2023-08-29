@@ -25,7 +25,7 @@
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_9.png?raw=true) |[Edit theme info](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-theme-info)|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_10.png?raw=true)|WinPaletter settings|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_11.png?raw=true)|WinPaletter updates|
-|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_12.png?raw=true)|WinPaletter Store for themes|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_12.png?raw=true)|[WinPaletter Store for themes](https://github.com/Abdelrhman-AK/WinPaletter/wiki/WinPaletter-Store-basics)|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_13.png?raw=true)|What's new (in current version)|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_14.png?raw=true)|[Help (Wiki)](https://github.com/Abdelrhman-AK/WinPaletter/wiki)|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_15.png?raw=true)|About WinPaletter|
