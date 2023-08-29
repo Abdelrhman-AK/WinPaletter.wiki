@@ -1,49 +1,67 @@
+## Main Windows colors
+
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/0.png?raw=true)
 
-- This is the structure responsible for main Windows colors, that is shown automatically with application startup
-
 ***
+
+## Other Windows aspects modification
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/1.png?raw=true)
 
-- These are buttons responsible for the rest of Windows aspects (structures)
-
 ***
+
+## Toolbar
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2.png?raw=true)
 
-- This is the toolbar
-
 ***
+
+## Theme name, version and its author
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/3.png?raw=true)
 
-- These are theme name, theme version and its author
-
 ***
+
+## Save preview thumbnail and refresh the preview
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/4.png?raw=true)
 
-- These are buttons to save preview thumbnail and refresh the preview
-
 ***
+
+## Theme preview
+
+It is dependent on all modifications made to main Windows colors and other Windows aspects
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/5.png?raw=true)
 
-- This is the preview, being dependent on all modifications made to most structures
-
 ***
+
+## Target OS Preview
+
+- It will change OS preview to show you how your theme will behave on selected OS
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/11.png?raw=true)
 
-- These are toggles to change the OS (in another way, it will change OS preview to show you how your theme will behave on it)
+***
+
+## Apply theme
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/6_0.png?raw=true)
 
 ***
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/7.png?raw=true)
+## Restart Explorer
 
-- These are actions buttons
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/6_1.png?raw=true)
 
 ***
 
-The previous parts will be explained in their corresponding pages
+## Logoff current Windows account
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/6_2.png?raw=true)
+
+***
+
+## Cancel (Exit WinPaletter)
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/6_3.png?raw=true)
