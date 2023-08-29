@@ -1,8 +1,13 @@
 ## 1. Initiation
 
-If you want to design a theme from init, press on button  ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/toolbar_add.png?raw=true), and if you want to design a theme from the current applied preferences, press on button  ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/toolbar_addreg.png?raw=true).
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_0.png?raw=true)
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2.png?raw=true)
+If you want to design a theme from init, press on one button from these
+
+| Button                                                                                                         | Function |
+|:--------------------------------------------------------------------------------------------------------------:|----------|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_1.png?raw=true) |Create new theme file from current registry preferences|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_2.png?raw=true) |Create new theme file from default Windows preferences|
 
 ***
 
@@ -20,27 +25,36 @@ Change colors and edit the toggles as you want
 
 ***
 
-## 4. Other structures/features
-Open all structures buttons in the lower part of the form
+## 4. Other Windows aspects
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/1.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/1_0.png?raw=true)
+
+Click on buttons you want in the lower part of the form
+
+| Button                                                                                                         | Function |
+|:--------------------------------------------------------------------------------------------------------------:|----------|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/1_1.png?raw=true) |[LogonUI screen](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-LogonUI-screen)|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/1_2.png?raw=true) |[Classic Colors](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-classic-colors)|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/1_3.png?raw=true) |[Cursors](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-cursors)|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/1_4.png?raw=true) |[Consoles](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-consoles-(Command-Prompt-and-PowerShell)) and [Windows Terminal](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-Terminals-(Windows-10-and-later))|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/1_5.png?raw=true) |[Metric and Fonts](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-Metrics-and-Fonts)|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/1_6.png?raw=true) |[Wallpaper](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Wallpaper)|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/1_7.png?raw=true) |[Windows Effects](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-Effects)|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/1_8.png?raw=true) |[Windows Switcher (Alt+Tab appearance)]()|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/1_9.png?raw=true) |[Screen Saver](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Windows-switcher-(Alt-Tab-appearance))|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/1_10.png?raw=true)|[Sounds](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Sounds)|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/1_11.png?raw=true)|[WinPaletter application theme](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-WinPaletter-application-theme)|
 
 ***
 
-## 5. Edit other Windows aspects
-
--- TO BE WRITTEN --
-
-***
-
-## 6. `Optional` For multiple Windows versions
+## 5. `Optional` For multiple Windows versions
 If you want to design one theme file valid for multiple versions of Windows, change the preview and repeat all steps except all structures (The structures that are changed with OS preview change are LogonUI and Wallpaper Tone inside Wallpaper)
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/11.png?raw=true)
 
 ***
 
-## 7. Edit theme info 
+## 6. Edit theme info 
 Press on button  ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/toolbar_edit.png?raw=true).
 
 It is [discussed here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/4.-Edit-theme-info) in details.
@@ -49,20 +63,20 @@ It is [discussed here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/4.-Edit
 
 ***
 
-## 8. `Optional` Save theme file
+## 7. `Optional` Save theme file
 Press on save or save as button, so that you can re-apply this theme later or even share it
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2.png?raw=true)
 
 ***
 
-## 9. Press on Apply button
+## 8. Press on Apply button
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/7.png?raw=true)
 
 ***
 
-## 10. `Optional but recommended` Press on Logoff
+## 9. `Optional but recommended` Press on Logoff
 
 And this is to apply remaining effects on system
 
