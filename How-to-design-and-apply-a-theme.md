@@ -48,7 +48,7 @@ Click on buttons you want in the lower part of the form
 ***
 
 ## 5. `Optional` For multiple Windows versions
-If you want to design one theme file valid for multiple versions of Windows, change the preview and repeat all steps except all structures (The structures that are changed with OS preview change are LogonUI and Wallpaper Tone inside Wallpaper)
+If you want to design one theme file valid for multiple versions of Windows, change the preview and repeat [step 3](https://github.com/Abdelrhman-AK/WinPaletter/wiki/How-to-design-and-apply-a-theme#3-main-windows-colors-structure-editing), [step 4: LogonUI screen](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-LogonUI-screen) and [step 4: wallpaper](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-Wallpaper)
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/10.png?raw=true)
 
