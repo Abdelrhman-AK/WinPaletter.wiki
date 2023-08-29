@@ -67,15 +67,21 @@ Press on this button
 ***
 
 ## 7. `Optional` Save theme file
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_0.png?raw=true)
+
 Press on save or save as button, so that you can re-apply this theme later or even share it
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2.png?raw=true)
+| Button                                                                                                         | Function |
+|:--------------------------------------------------------------------------------------------------------------:|----------|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_4.png?raw=true) |Save current preferences to a WinPaletter theme file|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_5.png?raw=true) |Save current preferences as a WinPaletter theme file (Save as ...)|
 
 ***
 
 ## 8. Press on Apply button
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/7.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/6_0.png?raw=true)
 
 ***
 
@@ -83,4 +89,4 @@ Press on save or save as button, so that you can re-apply this theme later or ev
 
 And this is to apply remaining effects on system
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/7.png?raw=true)
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/6_2.png?raw=true)
