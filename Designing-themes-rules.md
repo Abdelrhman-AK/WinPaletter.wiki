@@ -52,11 +52,16 @@
    
    - For example, files names must be as this format to load the resources pack
      
-     |                                | File extension is visible     | File extension is hidden |
-     | ------------------------------ | ----------------------------- | ------------------------ |
-     | Theme file name                | `MyWinPaletterThemeFile.wpth` | `MyWinPaletterThemeFile` |
-     | Theme resources Pack file name | `MyWinPaletterThemeFile.wptp` | `MyWinPaletterThemeFile` |
-   
+     |                                | File extension is hidden      | File extension is visible     |
+     | ------------------------------ | ----------------------------- | ----------------------------- |
+     | Theme file name                | `MyWinPaletterThemeFile`      | `MyWinPaletterThemeFile.wpth` |
+     | Theme resources Pack file name | `MyWinPaletterThemeFile`      | `MyWinPaletterThemeFile.wptp` |
+     | Screenshot (for demonstration) | ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Store/extscheme0.png?raw=true) |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Store/extscheme1.png?raw=true)|
+
+   - This is wrong, this won't load theme resources pack:
+
+![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Store/extscheme2.png?raw=true) 
+
    - This pack is extracted at `%localappdata%\Abdelrhman-AK\WinPaletter\ThemeResPack_Cache`
    
    ---
