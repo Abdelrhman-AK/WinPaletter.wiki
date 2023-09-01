@@ -117,7 +117,7 @@ Press on `Result`, then on `Extract` and when the process ends, press on a color
 
 ### Tip. Classic color picker
 
-It can be enabled in WinPaletter settings > color item info > Use classic color picker instead of WinPaletter's default one on pressing on a color palette item
+It can be enabled in WinPaletter settings `>` color item info `>` Use classic color picker instead of WinPaletter's default one on pressing on a color palette item
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/classic.png?raw=true)
 
