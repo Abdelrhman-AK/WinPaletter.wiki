@@ -1,6 +1,6 @@
 # 1. Windows XP
 
-1. Download latest release of [Skulltrail192/One-Core-API](https://github.com/Skulltrail192/One-Core-Api).
+1. Download latest release of [Skulltrail192/One-Core-API-Binaries](https://github.com/Skulltrail192/One-Core-API-Binaries).
 
 2. Install it in the target real\virtual machine.
 
