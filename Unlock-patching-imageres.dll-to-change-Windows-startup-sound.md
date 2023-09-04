@@ -1,3 +1,5 @@
+## This is a temporary option, it will be removed in 1.0.8.1 as this issue will be fixed there.
+
 ## ⚠️ Use it at your own risk
 
 - WinPaletter can patch `imageres.dll` to change Windows startup sound
