@@ -19,7 +19,7 @@
 | Malwarebytes                   | :white_check_mark: safe  |
 | SmadAV                         | :white_check_mark: safe  |
 | BitDefender                    | :white_check_mark: safe  |
-| Windows Security               | :white_check_mark: safe  |
+| Windows Security (Defender)    | :white_check_mark: safe  |
 |  [VirusTotal scan](https://www.virustotal.com/gui/file/c300f8055165b6bfc74883f2a3ca155562ef6e17e71ec45ab77029fcab9e64bf?nocache=1) | `2` detections from total `71` antiviruses |
 
 - Your Antivirus should be updated to last definition updates
