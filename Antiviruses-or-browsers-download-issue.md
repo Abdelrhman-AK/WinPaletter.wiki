@@ -4,7 +4,7 @@
 
    2. WinPaletter is editing Windows Registry in an extensive way
 
-- So the browser, Windows and antivirus think that the program is from unknown source\organization and may be harmful
+- So the browser, Windows and antivirus will tell you that the program is from unknown source\organization and may be harmful
 
 - And this is a false positive in browsers and antiviruses
 
