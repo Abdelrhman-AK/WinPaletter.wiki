@@ -22,8 +22,6 @@
 
 - Sometimes, you may face that the program is infected with `IDP.Generic`, `SuspiciusBehavior` or something else. If so, open your Antivirus `>` Updates `>` Update Definitions and then reopen WinPaletter after restoring it from quarantine
 
-- If it still infected, create a new issue with descriptions in it and I will send this app for antivirus (that has the problem) developers for a deep analysis
-
 - In Windows Security (formerly Windows Defender), you may need to do extra steps:
 
    1. Run Command Prompt as administrator and enter the following lines
@@ -35,6 +33,8 @@
    ```
 
    2. Update your Windows from Settings
+
+- If it still infected, create a new issue with descriptions in it and I will send this app for antivirus (that has the problem) developers for a deep analysis
 
 ***
 
