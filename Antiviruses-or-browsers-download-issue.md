@@ -19,6 +19,13 @@
 | Malwarebytes       | :white_check_mark: safe |
 | SmadAV             | :white_check_mark: safe |
 | BitDefender        | :white_check_mark: safe |
+| Windows Security   | :x: Win32/Execution.A!ml|
+
+- Cause of Windows Security detection: Registry key modification: `HKCU@S-1-5-21-957280099-1924274324-3775045331-1001\SOFTWARE\MICROSOFT\WINDOWS\CURRENTVERSION\UNINSTALL\WinPaletter`
+
+- [Microsoft deep analysis](https://www.microsoft.com/en-us/wdsi/submission/90ed38b7-6df9-44fa-aa9f-387b2eb1b7c0) found it clean
+  - Submission ID: 90ed38b7-6df9-44fa-aa9f-387b2eb1b7c0
+  - Analyst comments: At this time, the submitted files do not meet our criteria for malware or potentially unwanted applications. The detection has been removed. Please follow the steps below to clear cached detections and obtain the latest malware definitions.
 
 - Sometimes, you may face that the program is infected with `IDP.Generic`, `SuspiciusBehavior` or something else. If so, open your Antivirus `>` Updates `>` Update Definitions and then reopen WinPaletter after restoring it from quarantine
 
