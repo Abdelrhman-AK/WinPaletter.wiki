@@ -1,6 +1,7 @@
 ## Introduction
 
 - [Home page](https://github.com/Abdelrhman-AK/WinPaletter/wiki)
+- [Get WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Get-WinPaletter)
 - [Application mechanism](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Application-mechanism)
 - [WinPaletter requirements](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Requirements)
 
