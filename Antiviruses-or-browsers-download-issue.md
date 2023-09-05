@@ -24,6 +24,18 @@
 
 - If it still infected, create a new issue with descriptions in it and I will send this app for antivirus (that has the problem) developers for a deep analysis
 
+- In Windows Security (formerly Windows Defender), you may need to do extra steps:
+
+   1. Run Command Prompt as administrator and enter the following lines
+
+   ```
+   CD C:\Program Files\Windows Defender
+   MpCmdRun.exe -removedefinitions -dynamicsignatures
+   MpCmdRun.exe -SignatureUpdate
+   ```
+
+   2. Update your Windows from Settings
+
 ***
 
 ## 3. Browsers download issue
