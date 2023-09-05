@@ -41,7 +41,7 @@
   - Analyst comments: At this time, the submitted files do not meet our criteria for malware or potentially unwanted applications. The detection has been removed.
 - Even if Windows Security found WinPaletter clean, a `Win32/Execution.A!ml` detection will popup when you patch `imageres.dll` to change startup sound
 
-- In Windows Security, you may need to do extra steps:
+- You may need to do extra steps to remove this suspicion:
 
    1. Run Command Prompt as administrator and enter the following lines
 
