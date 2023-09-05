@@ -4,7 +4,7 @@
 
 - WinPaletter can patch `imageres.dll` to change Windows startup sound
 
-- Due to a bug in Windows occurs after patching this file, Windows Explorer icons may be blank with labels only. 
+- Due to a bug, Windows Explorer icons may be blank with labels only. 
 
 > **Note**
 >
