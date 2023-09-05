@@ -38,7 +38,7 @@
   
 3. Patching `imageres.dll` to change startup sound is considered as a malware action for Windows Security
 
-4. Creating tasks in Task Scheduler by Command Prompt (unofficial method), to create sounds events for logoff, logon and shutdown
+4. Creating tasks in Task Scheduler by Command Prompt (unofficial method), to create sounds events for logoff, logon and shutdown for Windows 8.1 and higher
 
 - [Microsoft deep analysis](https://www.microsoft.com/en-us/wdsi/submission/90ed38b7-6df9-44fa-aa9f-387b2eb1b7c0) found it clean
   - Submission ID: 90ed38b7-6df9-44fa-aa9f-387b2eb1b7c0
