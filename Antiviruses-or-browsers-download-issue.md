@@ -10,26 +10,38 @@
 
 ***
 
-## 2. Antivirus issue
+## 2. Scan attempts
 
-| Tested antiviruses | Result                  |
-| ------------------ | ----------------------- |
-| Avast, Avast One   | :white_check_mark: safe |
-| Kaspersky          | :white_check_mark: safe |
-| Malwarebytes       | :white_check_mark: safe |
-| SmadAV             | :white_check_mark: safe |
-| BitDefender        | :white_check_mark: safe |
-| Windows Security   | :x: Win32/Execution.A!ml|
-
-- Cause of Windows Security detection: Registry key modification: `HKCU@S-1-5-21-957280099-1924274324-3775045331-1001\SOFTWARE\MICROSOFT\WINDOWS\CURRENTVERSION\UNINSTALL\WinPaletter`
-
-- [Microsoft deep analysis](https://www.microsoft.com/en-us/wdsi/submission/90ed38b7-6df9-44fa-aa9f-387b2eb1b7c0) found it clean
-  - Submission ID: 90ed38b7-6df9-44fa-aa9f-387b2eb1b7c0
-  - Analyst comments: At this time, the submitted files do not meet our criteria for malware or potentially unwanted applications. The detection has been removed. Please follow the steps below to clear cached detections and obtain the latest malware definitions.
+| Tested antiviruses                                                     | Result                   |
+| ---------------------------------------------------------------------- | ------------------------ |
+| Avast, Avast One                                                       | :white_check_mark: safe  |
+| Kaspersky                                                              | :white_check_mark: safe  |
+| Malwarebytes                                                           | :white_check_mark: safe  |
+| SmadAV                                                                 | :white_check_mark: safe  |
+| BitDefender                                                            | :white_check_mark: safe  |
+| Windows Security                                                       | :white_check_mark: safe  |
+| Windows Security after patching `imageres.dll` to change startup sound | :x: Win32/Execution.A!ml |
 
 - Sometimes, you may face that the program is infected with `IDP.Generic`, `SuspiciusBehavior` or something else. If so, open your Antivirus `>` Updates `>` Update Definitions and then reopen WinPaletter after restoring it from quarantine
 
-- In Windows Security (formerly Windows Defender), you may need to do extra steps:
+- If it still infected, create a new issue with descriptions in it and I will send this app for antivirus (that has the problem) developers for a deep analysis
+
+***
+
+## 3. Causes of Windows Security (formerly Windows Defender) detection:
+
+1. Registry key modification:
+  
+  `HKCU@S-1-5-21-957280099-1924274324-3775045331-1001\SOFTWARE\MICROSOFT\WINDOWS\CURRENTVERSION\UNINSTALL\WinPaletter`
+  
+2. Patching `imageres.dll` to change startup sound is considered as a malware action for Windows Security
+  
+- [Microsoft deep analysis](https://www.microsoft.com/en-us/wdsi/submission/90ed38b7-6df9-44fa-aa9f-387b2eb1b7c0) found it clean
+  - Submission ID: 90ed38b7-6df9-44fa-aa9f-387b2eb1b7c0
+  - Analyst comments: At this time, the submitted files do not meet our criteria for malware or potentially unwanted applications. The detection has been removed.
+- Even if Windows Security found WinPaletter clean, a `Win32/Execution.A!ml` detection will popup when you patch `imageres.dll` to change startup sound
+
+- In Windows Security, you may need to do extra steps:
 
    1. Run Command Prompt as administrator and enter the following lines
 
@@ -41,10 +53,8 @@
 
    2. Update your Windows from Settings
 
-- If it still infected, create a new issue with descriptions in it and I will send this app for antivirus (that has the problem) developers for a deep analysis
-
 ***
 
-## 3. Browsers download issue
+## 4. Browsers download issue
 
 - Some browsers like Edge and Firefox will prompt you that the program may harm the computer. It is a false positive and you can download it anyway.
