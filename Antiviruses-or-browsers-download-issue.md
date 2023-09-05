@@ -21,8 +21,7 @@
 | BitDefender                                                            | :white_check_mark: safe  |
 | Windows Security                                                       | :white_check_mark: safe  |
 | Windows Security after patching `imageres.dll` to change startup sound | :x: Win32/Execution.A!ml |
-
-- [VirusTotal scan](https://www.virustotal.com/gui/file/c300f8055165b6bfc74883f2a3ca155562ef6e17e71ec45ab77029fcab9e64bf?nocache=1): `2` detections from `71` total antiviruses
+|  [VirusTotal scan](https://www.virustotal.com/gui/file/c300f8055165b6bfc74883f2a3ca155562ef6e17e71ec45ab77029fcab9e64bf?nocache=1) | `2` detections from `71` total antiviruses |
 
 - Sometimes, you may face that the program is infected with `IDP.Generic`, `SuspiciusBehavior` or something else. If so, open your Antivirus `>` Updates `>` Update Definitions and then reopen WinPaletter after restoring it from quarantine
 
