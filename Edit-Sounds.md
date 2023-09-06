@@ -58,8 +58,8 @@ with labels only. When you run a `sfc /SCANFILE=%windir%\System32\imageres.dll` 
 > **Note**
 >
 > This bug will be fixed in WinPaletter 1.0.8.1
-
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Sounds/imageres.dll_bug.png?raw=true)
+>
+> ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Sounds/imageres.dll_bug.png?raw=true)
 
 - Shutdown, Logoff and Logon sounds in Windows 8 and later are changed by creating tasks in Windows Task Scheduler, so your
 experience with these sounds won't be perfect (Unlike Windows 7 and below).
