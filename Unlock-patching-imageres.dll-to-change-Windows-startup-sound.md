@@ -12,7 +12,7 @@
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Sounds/imageres.dll_bug.png?raw=true)
 
-- When you run a `SFC /scannow` in command prompt, it will find an error in this file and will repair it. When it is repaired, default Windows startup sound will be restored and this bug will be fixed after a Windows restart.
+- When you run a `sfc /SCANFILE=%windir%\System32\imageres.dll` in Command Prompt as administrator and restart your Windows, it will find an error in this file and will repair it. When it is repaired, default Windows startup sound will be restored and this bug will be fixed.
 
 - So this feature is blocked and can be unblocked in settings. 
 
