@@ -53,8 +53,7 @@ They are: `main events`, `dialogs`, `window & menus`, `devices`, `fax`, `explore
 - Startup sound in Windows Vista and later is changed by patching `imageres.dll` in system32 directory and requires running as Administrator too, so there are two entries for startup sounds.
 
 - Changing startup sound in `imageres.dll` will change this file integrity and might cause a bug that make Windows Explorer icons blank
-with labels only. When you run a `SFC /scannow` in command prompt, it will find an error in this file and will repair it. When it is repaired,
-default Windows startup sound will be restored and this bug will be fixed after a Windows restart.
+with labels only. When you run a `sfc /SCANFILE=%windir%\System32\imageres.dll` in Command Prompt as administrator and restart your Windows, it will find an error in this file and will repair it. When it is repaired, default Windows startup sound will be restored.
 
 > **Note**
 >
