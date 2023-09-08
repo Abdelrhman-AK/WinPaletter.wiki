@@ -17,7 +17,7 @@ winget install Abdelrhman-AK.WinPaletter -l "UnzipPath"
 ```
 winget install Abdelrhman-AK.WinPaletter -l "D:\My Apps\WinPaletter"
 ```
-   - To uninstall it, type in Command Prompt:
+   - You may need to uninstall it first if you used WinPaletter before, type in Command Prompt:
 ```
 winget uninstall Abdelrhman-AK.WinPaletter
 ```
@@ -25,4 +25,20 @@ winget uninstall Abdelrhman-AK.WinPaletter
 ***
 
 ### 3. Chocolatey
-   - Coming soon (pending verification)
+   - To install WinPaletter via Chocolatey, type this command:
+```
+choco install WinPaletter --version <versionID>
+```
+   - It is still in `pending verification` state, so you should mention version in your command.
+
+   - For example:
+
+```
+choco install WinPaletter --version 1.0.8
+```
+
+   - To uninstall WinPaletter, type this command:
+
+```
+choco uninstall WinPaletter
+```
