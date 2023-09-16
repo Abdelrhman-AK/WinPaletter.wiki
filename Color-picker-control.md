@@ -68,8 +68,17 @@ Each item has a default color, to pick it you should drag from the small circle 
 
 https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/1a2301bc-96f4-4022-9ee4-517fbd5a9489
 
-
 https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/3d685fac-c35e-48f0-a29a-48b1fea83416
+
+### 8. Navigate through different items in different pages
+
+- It can be done by dragging and hovering like these videos
+
+https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/3c7bac07-c1ed-4fc9-992a-2d912db13866
+
+https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/5cfcdf9c-88b3-4cbe-864d-50ffc826c391
+
+https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/3aa01c85-1e23-4883-b563-ff375b86add8
 
 ***
 
