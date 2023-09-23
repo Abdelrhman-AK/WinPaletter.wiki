@@ -94,4 +94,6 @@
 
 - You can save by save button into current open file, or cancel without doing modifications to current open file
 
-## 8. [Upload Your Language File to GitHub](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-upload)
+## 8. Upload Your Language File to GitHub
+
+- [Click here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-upload) to learn about language file upload
