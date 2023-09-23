@@ -19,10 +19,11 @@
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_3.png?raw=true) |Open WinPaletter theme file|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_4.png?raw=true) |Save current preferences to a WinPaletter theme file|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_5.png?raw=true) |Save current preferences as a WinPaletter theme file (Save as ...)|
-|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_6.png?raw=true) |[Convert between old and new formats of WinPaletter themes files](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Convert-WinPaletter-themes-between-old-and-new-formats)|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_16.png?raw=true)|Palette generator|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_7.png?raw=true) |Reload previous theme (similar to undo)|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_8.png?raw=true) |Reload first theme|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_9.png?raw=true) |[Edit theme info](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-theme-info)|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_6.png?raw=true) |[Convert between old and new formats of WinPaletter themes files](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Convert-WinPaletter-themes-between-old-and-new-formats)|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_10.png?raw=true)|WinPaletter settings|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_11.png?raw=true)|WinPaletter updates|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_12.png?raw=true)|[WinPaletter Store for themes](https://github.com/Abdelrhman-AK/WinPaletter/wiki/WinPaletter-Store-basics)|
