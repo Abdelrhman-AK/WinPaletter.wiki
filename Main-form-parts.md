@@ -19,7 +19,7 @@
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_3.png?raw=true) |Open WinPaletter theme file|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_4.png?raw=true) |Save current preferences to a WinPaletter theme file|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_5.png?raw=true) |Save current preferences as a WinPaletter theme file (Save as ...)|
-|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_16.png?raw=true)|Palette generator|
+|![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_16.png?raw=true)|[Palette generator](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Palette-generator)|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_7.png?raw=true) |Reload previous theme (similar to undo)|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_8.png?raw=true) |Reload first theme|
 |![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/MainFormParts/2_9.png?raw=true) |[Edit theme info](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Edit-theme-info)|
