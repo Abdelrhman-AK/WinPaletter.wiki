@@ -9,6 +9,7 @@
 
 - [Main form parts](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Main-form-parts)
 - [Color picker](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Color-picker-control)
+- [Palette generator](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Palette-generator)
 - [Skeleton of a feature modification](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Skeleton-of-a-feature-modification)
 - [How to design and apply a theme](https://github.com/Abdelrhman-AK/WinPaletter/wiki/How-to-design-and-apply-a-theme)
 
