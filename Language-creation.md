@@ -1,3 +1,7 @@
+> **Note**
+>
+> If you are looking for old methods of language file creation/modification, open [this link](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Language-creation-(old-methods))
+
 ## 1. Start language creation
 
 - Open Settings > Language > Language development tools
