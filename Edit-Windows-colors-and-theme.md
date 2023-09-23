@@ -5,7 +5,10 @@ Change it to Windows 11 or 10
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/11.png?raw=true)
 
-## 2. Parts
+## 2. `Optional` Generate a palette
+[Click here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Palette-generator) to learn more about it
+
+## 3. Parts
 There are main three areas in which you can customize these aspects
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WindowsColors/mainformparts.png?raw=true)
@@ -28,7 +31,10 @@ Change it to Windows 8.1
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/81.png?raw=true)
 
-## 2. Parts
+## 2. `Optional` Generate a palette
+[Click here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Palette-generator) to learn more about it
+
+## 3. Parts
 There are main two areas in which you can customize these aspects
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WindowsColors/mainformparts_81.png?raw=true)
@@ -64,7 +70,10 @@ Change it to Windows 7
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/7.png?raw=true)
 
-## 2. Parts
+## 2. `Optional` Generate a palette
+[Click here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Palette-generator) to learn more about it
+
+## 3. Parts
 There are main three areas in which you can customize these aspects
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WindowsColors/mainformparts_7.png?raw=true)
@@ -92,7 +101,10 @@ Change it to Windows Vista
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/OSPreview/Vista.png?raw=true)
 
-## 2. Parts
+## 2. `Optional` Generate a palette
+[Click here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Palette-generator) to learn more about it
+
+## 3. Parts
 There are main three areas in which you can customize these aspects
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/WindowsColors/mainformparts_vista.png?raw=true)
