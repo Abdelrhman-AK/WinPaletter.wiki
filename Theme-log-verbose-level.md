@@ -1,6 +1,6 @@
 ## Settings
 
-- Open Settings `>` Theme logging `>`
+- Open Settings `>` Theme logging
 
 - Check one choice as you want:
 
