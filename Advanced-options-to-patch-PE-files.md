@@ -10,7 +10,7 @@
 
 ## Settings
 
-- Open Settings `>` Theme applying behavior `>` PE patching`
+- Open Settings `>` Theme applying behavior `>` PE patching
 
 - Checking this option will disable the alert dialog before, and will modify/not modify according to your selection here without showing alert dialog
 
