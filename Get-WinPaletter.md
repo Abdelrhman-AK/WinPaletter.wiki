@@ -36,8 +36,10 @@ choco install WinPaletter --version <versionID>
    - For example:
 
 ```
-choco install WinPaletter --version 1.0.81
+choco install WinPaletter --version 1.0.8
 ```
+
+   - Version `1.0.8.1` will be written as `1.0.81`, but it has not been released in Chocolatey yet.
 
    - To uninstall WinPaletter, type this command:
 
