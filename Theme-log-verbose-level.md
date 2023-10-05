@@ -22,7 +22,7 @@
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/ThemeLog_2.png?raw=true)
 
-- If you choose this options, theme log will include even skipped registry keys (skipped keys means that they already exists with the same value)
+- If you choose this options, theme log will include even skipped registry keys (skipped keys means that they already exist with the same value)
 
 ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Settings/ThemeLog_3_0.png?raw=true)
 
