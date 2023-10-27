@@ -46,20 +46,7 @@ They are: `main events`, `dialogs`, `window & menus`, `devices`, `fax`, `explore
 
 #### 1. Main events
 
-- This category includes events of: Startup (imageres.dll), Startup (registry), Shutdown, Logoff, Logon, Unlock and Theme change
-
-- Changing startup sound is blocked in Settings by defaults. You can unblock it in Settings > Theme applying behavior > Patch imageres.dll to change Windows startup sound (use it on your own risk)
-
-- Startup sound in Windows Vista and later is changed by patching `imageres.dll` in system32 directory and requires running as Administrator too, so there are two entries for startup sounds.
-
-- Changing startup sound in `imageres.dll` will change this file integrity and might cause a bug that make Windows Explorer icons blank
-with labels only. When you run a `sfc /SCANFILE=%windir%\System32\imageres.dll` in Command Prompt as administrator and restart your Windows, it will find an error in this file and will repair it. When it is repaired, default Windows startup sound will be restored.
-
-> **Note**
->
-> This bug will be fixed in WinPaletter 1.0.8.1
->
-> ![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/Sounds/imageres.dll_bug.png?raw=true)
+- This category includes events of: Startup (imageres.dll), Startup (registry), Shutdown, Logoff, Logon, Unlock and Theme change.
 
 - Shutdown, Logoff and Logon sounds in Windows 8 and later are changed by creating tasks in Windows Task Scheduler, so your
 experience with these sounds won't be perfect (Unlike Windows 7 and below).
