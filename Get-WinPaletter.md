@@ -41,9 +41,10 @@ choco install WinPaletter --version 1.0.83
 
 | Version   | Version in Chocolatey format | Status                                                            |     |
 | --------- | ---------------------------- | ----------------------------------------------------------------- | --- |
-| `1.0.8.1` | `1.0.8`                      | Approved                                                          | ✅  |
+| `1.0.8.1` | `1.0.8`                      | Submitted                                                         | ✅  |
 | `1.0.8.2` | `1.0.82`                     | Not uploaded                                                      | ❌  |
-| `1.0.8.3` | `1.0.83`                     | Pending verification by Chocolatey moderators, and you can get it | 🟦  |
+| `1.0.8.3` | `1.0.83`                     | Submitted                                                         | ✅  |
+| `1.0.8.4` | `1.0.84`                     | Submitted                                                         | ✅  |
 
    - To uninstall WinPaletter, type this command:
 
