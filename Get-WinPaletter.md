@@ -29,7 +29,7 @@ winget uninstall Abdelrhman-AK.WinPaletter
 ```
 choco install WinPaletter --version <versionID>
 ```
-   - `<versionID>` has a different format. Supposing that WinPaletter version is `x.x.x.x`, Chocolatey's `<versionID>` will be `x.x.xx` (dismiss latest dot)
+   - `<versionID>` has a different format. Supposing that WinPaletter version is `x.x.x.x`, Chocolatey's `<versionID>` will be `x.x.xx` (dismiss last dot)
 
    - For example:
 
