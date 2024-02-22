@@ -29,8 +29,6 @@ winget uninstall Abdelrhman-AK.WinPaletter
 ```
 choco install WinPaletter --version <versionID>
 ```
-   - It is still in `pending verification` state, so you should mention version in your command.
-
    - `<versionID>` has a different format. Supposing that WinPaletter version is `x.x.x.x`, Chocolatey's `<versionID>` will be `x.x.xx` (dismiss latest dot)
 
    - For example:
