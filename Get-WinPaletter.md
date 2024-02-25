@@ -34,11 +34,12 @@ choco install WinPaletter --version <versionID>
    - For example:
 
 ```
-choco install WinPaletter --version 1.0.85
+choco install WinPaletter --version 1.0.86
 ```
 
 | Version   | Version in Chocolatey format | Status                                                            |     |
 | --------- | ---------------------------- | ----------------------------------------------------------------- | --- |
+| `1.0.8.6` | `1.0.86`                     | Pending verification                                              | ⌛  |
 | `1.0.8.5` | `1.0.85`                     | Pending verification                                              | ⌛  |
 | `1.0.8.4` | `1.0.84`                     | Submitted                                                         | ✅  |
 | `1.0.8.3` | `1.0.83`                     | Submitted                                                         | ✅  |
