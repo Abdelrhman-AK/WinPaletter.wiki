@@ -27,6 +27,12 @@ winget uninstall Abdelrhman-AK.WinPaletter
 ### 3. Chocolatey
    - To install WinPaletter via Chocolatey, type this command:
 ```
+choco install WinPaletter
+```
+
+or specify a version
+
+```
 choco install WinPaletter --version <versionID>
 ```
    - `<versionID>` has a different format. Supposing that WinPaletter version is `x.x.x.x`, Chocolatey's `<versionID>` will be `x.x.xx` (dismiss last dot)
@@ -34,13 +40,13 @@ choco install WinPaletter --version <versionID>
    - For example:
 
 ```
-choco install WinPaletter --version 1.0.85
+choco install WinPaletter --version 1.0.87
 ```
 
 | Version   | Version in Chocolatey format | Status                                                            |     |
 | --------- | ---------------------------- | ----------------------------------------------------------------- | --- |
-| `1.0.8.7` | `1.0.87`                     | Pending verification                                              | ⌛  |
-| `1.0.8.6` | `1.0.86`                     | Pending verification                                              | ⌛  |
+| `1.0.8.7` | `1.0.87`                     | Submitted                                                         | ✅  |
+| `1.0.8.6` | `1.0.86`                     | Submitted                                                         | ✅  |
 | `1.0.8.5` | `1.0.85`                     | Submitted                                                         | ✅  |
 | `1.0.8.4` | `1.0.84`                     | Submitted                                                         | ✅  |
 | `1.0.8.3` | `1.0.83`                     | Submitted                                                         | ✅  |
