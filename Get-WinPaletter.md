@@ -40,7 +40,7 @@ choco install WinPaletter --version <versionID>
    - For example:
 
 ```
-choco install WinPaletter --version 1.0.87
+choco install WinPaletter --version 1.0.90
 ```
 
 | Version   | Version in Chocolatey format | Status                                                            |     |
