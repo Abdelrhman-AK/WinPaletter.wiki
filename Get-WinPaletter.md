@@ -45,7 +45,7 @@ choco install WinPaletter --version 1.0.90
 
 | Version   | Version in Chocolatey format | Status                                                            |     |
 | --------- | ---------------------------- | ----------------------------------------------------------------- | --- |
-| `1.0.9.0` | `1.0.90`                     | Pending verification                                              | ⌛  |
+| `1.0.9.0` | `1.0.90`                     | Submitted                                                         | ✅  |
 | `1.0.8.9` | `1.0.89`                     | Submitted                                                         | ✅  |
 | `1.0.8.8` | `1.0.88`                     | Submitted                                                         | ✅  |
 | `1.0.8.7` | `1.0.87`                     | Submitted                                                         | ✅  |
