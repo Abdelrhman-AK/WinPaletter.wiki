@@ -1,242 +1,221 @@
-## 1. Color control shape
+## 1. Color Control Shape
 
-This is the shape of a color control by default
+This is what a default color control looks like:
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/0.png?raw=true)
+![Color Control](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/0.png?raw=true)
 
-***
+---
 
-## 2. Contents of a color control shape
+## 2. Color Control Components
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/shape.png?raw=true)
+![Color Control Parts](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/shape.png?raw=true)
 
-### 1. Item's color visually
+### 1. Color Display
 
-### 2. Color code
+Shows the current color visually.
 
-It is in HEX by default (it can be controlled in WinPaletter settings)
+### 2. Color Code
 
-### 3. Default color indicator
+Displayed in HEX by default. You can change this format in WinPaletter settings.
 
-You can restore into default color by a right-click then choosing the default color
+### 3. Default Color Indicator
 
-***
+Right-click and choose "Default Color" to restore it.
 
-## 3. Drag and drop
+---
 
-You can drag a color into another color to make it easier and quicker to change colors
+## 3. Drag and Drop
 
-### 1. Copy a color into another item
+You can drag one color and drop it onto another to quickly copy or modify colors.
 
-- `Left mouse click`
+### 1. Copy Color to Another
 
-https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/9d082727-720b-473c-8827-80c6f2f8c8d9
+* **Left-click**
 
-### 2. Swap between two colors 
-                              
-- `Right mouse click`   
-              
-https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/429966e3-3852-477b-bbda-ff1b2af95348
+[https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/9d082727-720b-473c-8827-80c6f2f8c8d9](https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/9d082727-720b-473c-8827-80c6f2f8c8d9)
 
-### 3. Copy a color into another item but inverted
+### 2. Swap Two Colors
 
-- `Left mouse click` + `Alt`
+* **Right-click**
 
-https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/1de9073c-438a-448f-9e88-65b0a0a6f33f
+[https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/429966e3-3852-477b-bbda-ff1b2af95348](https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/429966e3-3852-477b-bbda-ff1b2af95348)
 
-### 4. Copy a color into another item but with a darker tone
+### 3. Invert Copy
 
-- `Left mouse click` + `Ctrl`
+* **Left-click + Alt**
 
-https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/57e3547e-e317-4f1b-9c22-2c1f9a785e1b
+[https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/1de9073c-438a-448f-9e88-65b0a0a6f33f](https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/1de9073c-438a-448f-9e88-65b0a0a6f33f)
 
-### 5. Copy a color into another item but with a lighter tone 
+### 4. Copy with Darker Tone
 
-- `Left mouse click` + `Shift`  
- 
-https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/75d9fbc4-6798-4995-afa8-438567eaca3e
+* **Left-click + Ctrl**
 
-### 6. Mix two colors
+[https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/57e3547e-e317-4f1b-9c22-2c1f9a785e1b](https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/57e3547e-e317-4f1b-9c22-2c1f9a785e1b)
 
-`Left mouse click` + `Ctrl` + `Alt`
+### 5. Copy with Lighter Tone
 
-https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/58addb66-b713-43c9-80e2-7dd94a1c964d
+* **Left-click + Shift**
 
-### 7. Change color from default color
+[https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/75d9fbc4-6798-4995-afa8-438567eaca3e](https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/75d9fbc4-6798-4995-afa8-438567eaca3e)
 
-Each item has a default color, to pick it you should drag from the small circle that refers to the default color and drop it as you learned before
+### 6. Mix Two Colors
 
-https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/1a2301bc-96f4-4022-9ee4-517fbd5a9489
+* **Left-click + Ctrl + Alt**
 
-https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/3d685fac-c35e-48f0-a29a-48b1fea83416
+[https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/58addb66-b713-43c9-80e2-7dd94a1c964d](https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/58addb66-b713-43c9-80e2-7dd94a1c964d)
 
-### 8. Navigate through different items in different pages
+### 7. Drag Default Color
 
-- It can be done by dragging and hovering like these videos
+Each item has a default color. Drag the small default color circle to apply it elsewhere.
 
-https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/3c7bac07-c1ed-4fc9-992a-2d912db13866
+[https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/1a2301bc-96f4-4022-9ee4-517fbd5a9489](https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/1a2301bc-96f4-4022-9ee4-517fbd5a9489)
 
-https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/5cfcdf9c-88b3-4cbe-864d-50ffc826c391
+[https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/3d685fac-c35e-48f0-a29a-48b1fea83416](https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/3d685fac-c35e-48f0-a29a-48b1fea83416)
 
-https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/3aa01c85-1e23-4883-b563-ff375b86add8
+### 8. Cross-Page Dragging
 
-***
+Drag and hover to navigate and move colors between different pages.
 
-## 4. Left click
+[https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/3c7bac07-c1ed-4fc9-992a-2d912db13866](https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/3c7bac07-c1ed-4fc9-992a-2d912db13866)
 
-- This will open WinPaletter color picker
+[https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/5cfcdf9c-88b3-4cbe-864d-50ffc826c391](https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/5cfcdf9c-88b3-4cbe-864d-50ffc826c391)
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/1.png?raw=true)
+[https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/3aa01c85-1e23-4883-b563-ff375b86add8](https://github.com/Abdelrhman-AK/WinPaletter/assets/59510211/3aa01c85-1e23-4883-b563-ff375b86add8)
 
-- There are 7 types of pickers, you can pick a color from one you like
+---
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/2.png?raw=true)
+## 4. Left Click — Color Picker
 
-### 1. RGB/HEX picker
+* Left-clicking a color opens the WinPaletter color picker:
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/3.png?raw=true)
+![Color Picker](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/1.png?raw=true)
 
-### 2. Color grid
+* Choose from 7 different picker types:
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/4.png?raw=true)
+![Picker Types](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/2.png?raw=true)
 
-- Pressing on this button will import palette from a selected file. It can be from Adobe PhotoShop Color Swatch (.aco), Adobe Color Table (.act), Paint.NET (.txt), GIMP (.gpl), Deluxe Paint (.bbm), Deluxe Paint (.lbm), JASC (.pal), Raw RGB Triplets (.pal)
+### 1. RGB/HEX Picker
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/5.png?raw=true)
+![RGB/HEX Picker](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/3.png?raw=true)
 
-### 3. Color circle
+### 2. Color Grid
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/6.png?raw=true)
+![Color Grid](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/4.png?raw=true)
 
-### 4. Previous colors (like undo or colors history)
+* Import palettes from various formats (ACO, ACT, TXT, GPL, BBM, LBM, PAL):
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/6_1.png?raw=true)
+![Import Button](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/5.png?raw=true)
 
-### 5. Palette extraction from image
+### 3. Color Circle
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/7_0.png?raw=true)
+![Color Circle](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/6.png?raw=true)
 
-#### 1. Select the source
+### 4. Previous Colors
 
-It is either from current wallpaper or an image on your device
+![History](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/6_1.png?raw=true)
 
-#### 2. Open file 
+### 5. Extract From Image
 
-Do this if you selected `image` as a source
+* Choose from wallpaper or custom image
+* Set color count, quality, ignore white, use acceleration
+* Click "Result" → "Extract" → pick a color
 
-#### 3. Choose maximum colors number
+![Extract Settings](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/7_1.png?raw=true)
 
-#### 4. Choose quality
+### 6. Extract From Windows Theme or Presets
 
-#### 5. Decide if extraction will ignore white colors or not
+* Load from `.theme` or `.msstyles`
 
-#### 6. Check palette extraction acceleration 
+![From Theme](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/8_0.png?raw=true)
 
-This will convert the image into a small image, so it will speed up the process but it may lose colors
+* Or use built-in presets:
 
-#### 7. Start extraction
+![Presets](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/8_1.png?raw=true)
 
-Press on `Result`, then on `Extract` and when the process ends, press on a color
+* Click to apply extracted color:
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/7_1.png?raw=true)
+![Pick Color](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/8_2.png?raw=true)
 
-### 6. Palette extraction from a Windows theme (*.theme/*.msstyles) or from native Windows presets
+### 7. Extract From WinPaletter Themes
 
-- You can extract from a theme file (*.theme/*.msstyles)
+* Choose from current or built-in themes (XP to 11)
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/8_0.png?raw=true)
+![From Theme](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/9_0.png?raw=true)
 
-- Or you can extract from native Windows presets, open this menu and select a preset
+* Click to select color:
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/8_1.png?raw=true)
+![Pick Color](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/9_1.png?raw=true)
 
-- Then press on a color from extraction process
+### 8. Screen Pixel Picker
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/8_2.png?raw=true)
+1. Hold the picker button
+2. Move your mouse to desired pixel
+3. Release to select color
 
-### 7. Palette extraction from a WinPaletter theme
+![Pixel Picker](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/10_0.png?raw=true)
 
-- You can extract colors from current WinPaletter theme or default WinPaletter themes for Windows XP up to 11
+![Pixel Picker](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/10_1.png?raw=true)
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/9_0.png?raw=true)
+![Pixel Picker](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/10_2.png?raw=true)
 
-- Then press on a color from extraction process
+### Tip: Use Classic Picker
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/9_1.png?raw=true)
+Enable classic Windows color picker via: **Settings > Color Item Info > Use Classic Picker**
 
-### 8. Screen pixel color picker
+![Classic Picker](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/classic.png?raw=true)
 
-1. Press on this area and keep your mouse button pressed
+---
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/10_0.png?raw=true)
+## 5. Right Click — Context Menu
 
-2. Move your mouse and stop on the pixel you like
+* Right-click a color control to open the context menu:
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/10_1.png?raw=true)
+![Context Menu](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/11.png?raw=true)
 
-1. Release your finger from the mouse, this pixel color will be picked up
+### 1. Cut, Copy, Paste, Undo
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/10_2.png?raw=true)
+![Clipboard Actions](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/12.png?raw=true)
 
+### 2. Current Color
 
-### Tip. Classic color picker
+Displays the current color with a slider to adjust brightness.
 
-It can be enabled in WinPaletter settings `>` color item info `>` Use classic color picker instead of WinPaletter's default one on pressing on a color palette item
+![Current Color](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/13_0.png?raw=true)
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/classic.png?raw=true)
+### 3. Default Color
 
-***
+Shows the default color for the item with brightness control.
 
-## 5. Right click
+![Default Color](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/13_1.png?raw=true)
 
-This is the context menu of a color control
+### 4. Previous Color
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/11.png?raw=true)
+The last used color with a brightness slider.
 
-### 1. Cut, copy, paste and undo
+![Previous Color](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/13_2.png?raw=true)
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/12.png?raw=true)
+### 5. Inverted Color
 
-### 2. Current color
+Automatically generated opposite color with a brightness slider.
 
-This is the color from which this context menu is opened, with a track bar to control color degrees (from dark to light)
+![Inverted Color](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/13_3.png?raw=true)
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/13_0.png?raw=true)
+### 6. Color Selection
 
-### 3. Default color
+Click a color to apply it.
 
-This is the default color for current item, with a track bar to control color degrees (from dark to light)
+![Select Color](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/13_4.png?raw=true)
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/13_1.png?raw=true)
+### 7. Color History
 
-### 4. Previous color (like undo)
+Track color changes for the item.
 
-This is the previous color for current item, with a track bar to control color degrees (from dark to light)
+![Color History](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/14.png?raw=true)
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/13_2.png?raw=true)
+---
 
-### 5. Inverted color
+## 6. Settings
 
-This is the inverted color degree from which this context menu is opened, with a track bar to control color degrees (from dark to light)
+You can customize how the color control looks and behaves in settings:
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/13_3.png?raw=true)
-
-### 5. Selection
-
-Pressing on one color from these will select this color
-
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/13_4.png?raw=true)
-
-### 6. Color history
-
-- It contains history for colors changes for current item
-
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/14.png?raw=true)
-
-***
-
-## 5. Settings
-
-You can change style of WinPaletter color control in settings
-
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/settings.png?raw=true)
+![Settings](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/ColorControlShape/settings.png?raw=true)
