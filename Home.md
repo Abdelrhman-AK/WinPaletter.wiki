@@ -1,5 +1,5 @@
-# Welcome to the WinPaletter wiki!
+# Welcome to the WinPaletter Wiki!
 
-- This wiki will help you use WinPaletter correctly
-- Please read all items in order in the sidebar if it is the first time you use WinPaletter
-- Read items you want in the sidebar if you used WinPaletter before
+- This wiki will guide you on how to use WinPaletter.
+- If this is your first time using WinPaletter, please read all the sections in the sidebar in order.
+- If you've used WinPaletter before, feel free to read only the sections you need.
