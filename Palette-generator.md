@@ -1,101 +1,99 @@
-## Intro
+## Introduction
 
-- If you are confused with colors for your Windows colors, WinPaletter now can generate a palette from one color or from an image.
-
-- It is applicable for main Windows colors in main form
+If you're unsure about which colors to use for your Windows theme, WinPaletter can help by generating a color palette from a single color or from an image.
 
 ---
 
-## 1. Palette generator from image
+## 1. Generate a Palette from an Image
 
-### 1. Press here in main form toolbar
+### 1. Click the Toolbar Button
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/0.png?raw=true)
+![Toolbar Button](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/0.png?raw=true)
 
-### 2. Press on Generate a palette from an image
+### 2. Select "Generate a palette from an image"
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/1_0.png?raw=true)
+![Generate from Image](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/1_0.png?raw=true)
 
-### 3. Choose image source
+### 3. Choose Image Source
 
-It can be current wallpaper or another image in your device
+You can use your current wallpaper or pick any image from your device.
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_0.png?raw=true)
+![Choose Image](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_0.png?raw=true)
 
-### 4. Options
+### 4. Adjust Options
 
-You can control maximum colors, quality and ignore white colors
+Customize the maximum number of colors, quality, and whether to ignore white colors.
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_1.png?raw=true)
+![Options](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_1.png?raw=true)
 
-### 5. Colors degrees
+### 5. Tune Color Degrees
 
-You can control colors degrees if there is an issue with current palette accessibility with current Windows appearance
+Adjust color degrees if you need to improve accessibility with your current Windows appearance.
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_2.png?raw=true)
+![Color Degrees](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_2.png?raw=true)
 
-### 6. Palette result
+### 6. View the Generated Palette
 
-You can see here the generated palette
+See the palette created from your selected image.
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_3.png?raw=true)
+![Palette Result](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_3.png?raw=true)
 
-### 7. Distribute this palette
+### 7. Apply the Palette
 
-You can distribute the generated palette randomly through current Windows colors, like this screenshot
+You can randomly assign the generated palette to your Windows colors, as shown below:
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_4.png?raw=true)
+![Distribute Palette](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_4.png?raw=true)
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_6.png?raw=true)
+![Distribute Palette Example](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_6.png?raw=true)
 
-### 8. Action buttons
+### 8. Action Buttons
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_5.png?raw=true)
+![Action Buttons](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_5.png?raw=true)
 
-- **Done**: it will close this form with current distributed palette
- 
-- **Cancel**: it will close this form with restoring previous palette
+- **Done**: Close the window and keep the new palette.
+- **Cancel**: Close the window and restore your previous palette.
 
 ---
 
-## 2. Palette generator from a color
+## 2. Generate a Palette from a Color
 
-### 1. Press here in main form toolbar
+### 1. Click the Toolbar Button
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/0.png?raw=true)
+![Toolbar Button](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/0.png?raw=true)
 
-### 2. Press on Generate a palette from a color
+### 2. Select "Generate a palette from a color"
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/1_1.png?raw=true)
+![Generate from Color](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/1_1.png?raw=true)
 
-### 3. Choose your color, minimum number of palette colors and choose if you want to include inverted degrees of selected color (to increase palette colors variety)
+### 3. Choose Your Color and Settings
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/3_0.png?raw=true)
+Pick your base color, set the minimum number of colors, and choose whether to include inverted shades for more variety.
 
-### 4. Colors degrees
+![Choose Color](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/3_0.png?raw=true)
 
-You can control colors degrees if there is an issue with current palette accessibility with current Windows appearance
+### 4. Tune Color Degrees
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/3_1.png?raw=true)
+Adjust color degrees if you need to improve accessibility with your current Windows appearance.
 
-### 5. Palette result
+![Color Degrees](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/3_1.png?raw=true)
 
-You can see here the generated palette
+### 5. View the Generated Palette
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/3_2.png?raw=true)
+See the palette created from your selected color.
 
-### 6. Distribute this palette
+![Palette Result](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/3_2.png?raw=true)
 
-You can distribute the generated palette randomly through current Windows colors, like this screenshot
+### 6. Apply the Palette
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/3_3.png?raw=true)
+You can randomly assign the generated palette to your Windows colors, as shown below:
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/3_4.png?raw=true)
+![Distribute Palette](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/3_3.png?raw=true)
 
-### 7. Action buttons
+![Distribute Palette Example](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/3_4.png?raw=true)
 
-![alt text](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_5.png?raw=true)
+### 7. Action Buttons
 
-- **Done**: it will close this form with current distributed palette
- 
-- **Cancel**: it will close this form with restoring previous palette
+![Action Buttons](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/Media/Wiki/PaletteGenerator/2_5.png?raw=true)
+
+- **Done**: Close the window and keep the new palette.
+- **Cancel**: Close the window and restore your previous palette.
