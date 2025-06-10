@@ -59,6 +59,7 @@
 
 - [Getting Windows XP and Vista ready to make them can launch WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Getting-Windows-XP-and-Vista-ready-to-make-them-can-launch-WinPaletter)
 - [Build .NET framework 4.8 for legacy operation systems (Windows XP, Vista)](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Build-.NET-Framework-4.8-for-legacy-operation-systems-(Windows-XP,-Vista))
+- [Install .NET Framework 4.8 on Windows 8 Build 9200](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Install-.NET-Framework-4.8-on-Windows-8-Build-9200)
 
 ## Important notes/issues
 
