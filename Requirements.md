@@ -1,7 +1,9 @@
-| Operation System                                       | WinPaletter version starting from ... and higher             | Frameworks                                      |                                                               
-| ------------------------------------------------------ | ---------------------------------|-------------------------------------------------------|
-| **Windows 11, 10**                                     |  `Any version`                   |  You might need to [update .NET framework](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48) in outdated Windows 10 or build less than 1709                             |                                                     |
-| **Windows 8.1, 7**                                     | `1.0.5.0`                        | [.NET Framework 4.7, or 4.8](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48) & reboot after this first setup `Necessary`|
-| **Windows 8**                                          | `Not supported` :x:              | Not supported as .NET framework 4.7 or 4.8 can't be installed at all | 
-| **Windows Vista**                                      | `1.0.7.1`                        | .NET Framework 4.8 Repacked. Read [Windows Vista's documentation](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Getting-Windows-XP-and-Vista-ready-to-make-them-can-launch-WinPaletter#2-windows-vista)|
-| **Windows XP**                                         | `1.0.7.1`                        | OneCoreAPI + .NET Framework 4.8 Repacked. You must read its [documentation](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Getting-Windows-XP-and-Vista-ready-to-make-them-can-launch-WinPaletter)|
+| **Windows Version** | **Supported WinPaletter Version** | **.NET Framework 4.8 Requirement** |
+|---------------------|-----------------------------------|------------------------------------|
+| **11**              | `Any version`                     | Pre-installed                      |
+| **10**              | `Any version`                     | Might require [manual update](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48) if build is less than `1709` |
+| **8.1**             | `1.0.5.0+`                        | Install from [Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48) |
+| **8**               | `1.0.9.5+`                        | Install via [custom method](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Install-.NET-Framework-4.8-on-Windows-8-Build-9200) |
+| **7**               | `1.0.5.0+`                        | Install from [Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48) |
+| **Vista**           | `1.0.7.1+`                        | Requires repacked version — [see guide](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Getting-Windows-XP-and-Vista-ready-to-make-them-can-launch-WinPaletter#2-windows-vista) |
+| **XP**              | `1.0.7.1+`                        | Requires OneCoreAPI + repacked version — [see guide](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Getting-Windows-XP-and-Vista-ready-to-make-them-can-launch-WinPaletter) |
