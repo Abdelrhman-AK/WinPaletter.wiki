@@ -31,12 +31,41 @@
 
 # 2. Windows Vista
 
-You won't need as many steps as Windows XP. First, install [.NET Framework 4.0](https://www.microsoft.com/en-us/download/details.aspx?id=17718) and restart your Windows. Then, follow the documentation [here](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Build-.NET-Framework-4.8-for-legacy-operation-systems-(Windows-XP,-Vista)) to install .NET Framework 4.8 on Windows Vista.
+Windows Vista requires fewer steps than Windows XP.
+
+First, install **.NET Framework 4.0**, then restart your system.  
+After that, follow the documentation here to install **.NET Framework 4.8 for legacy operating systems (Windows XP, Vista)**:
+
+[Build .NET Framework 4.8 for legacy operating systems (Windows XP, Vista)](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Build-.NET-Framework-4.8-for-legacy-operation-systems-(Windows-XP,-Vista))
+
+---
 
 > **Important note for Windows Vista:**
 >
-> When you run WinPaletter, you might face a `KERNEL32.DLL` error. If so, download a modified `CLR.dll` from either the `Framework` or `Framework64` folder [at this link](https://github.com/Abdelrhman-AK/WinPaletter/tree/master/References/NETFX48Fix). Copy `CLR.dll` to `%windir%\Microsoft.NET\Framework\v4.0.30319\Framework` or `%windir%\Microsoft.NET\Framework\v4.0.30319\Framework64` and replace it. If you find both `Framework` and `Framework64`, download two `CLR.dll` files and move them to their corresponding folders. Finally, restart the target Windows.
+> Modern builds of WinPaletter rely on Windows APIs that do not exist in the original Vista kernel.  
+> To run WinPaletter successfully, you must install the **Windows Vista Extended Kernel**.
 
-> **Known issues:**
->
-> 1. Updates by WinPaletter itself won't work as TLS 1.2 protocol isn't enabled in Windows Vista.
+---
+
+## Installing Windows Vista Extended Kernel
+
+The Extended Kernel project backports newer Windows 7 APIs to Windows Vista, allowing modern applications (including WinPaletter) to launch correctly.
+
+### Steps:
+
+1. Make sure you are running:
+   - Windows Vista **Service Pack 2**
+   - Fully updated Platform Update (recommended but not mandatory)
+
+2. Download the latest **Vista Extended Kernel** package from its official project repository.
+
+3. Carefully read the project’s documentation before installation.
+
+4. Run the installer included in the Extended Kernel package.
+
+5. Restart your system after installation completes.
+
+> [!Warning]
+> It is strongly recommended to create a full system backup or snapshot before installing the Extended Kernel, as it modifies core system components.
+
+After installing the Extended Kernel and .NET Framework 4.8, WinPaletter should launch normally on Windows Vista.
