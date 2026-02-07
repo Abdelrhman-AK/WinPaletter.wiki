@@ -31,8 +31,6 @@
 
 # 2. Windows Vista
 
-Windows Vista requires fewer steps than Windows XP.
-
 First, install **.NET Framework 4.0**, then restart your system.  
 After that, follow the documentation here to install **.NET Framework 4.8 for legacy operating systems (Windows XP, Vista)**:
 
