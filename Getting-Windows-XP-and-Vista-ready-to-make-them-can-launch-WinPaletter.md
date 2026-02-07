@@ -36,13 +36,9 @@ After that, follow the documentation here to install **.NET Framework 4.8 for le
 
 [Build .NET Framework 4.8 for legacy operating systems (Windows XP, Vista)](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Build-.NET-Framework-4.8-for-legacy-operation-systems-(Windows-XP,-Vista))
 
----
-
 > [!Important]
 > Modern builds of WinPaletter rely on Windows APIs that do not exist in the original Vista kernel.  
 > To run WinPaletter successfully, you must install the **Windows Vista Extended Kernel**.
-
----
 
 ## Installing Windows Vista Extended Kernel
 
