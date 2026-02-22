@@ -14,18 +14,10 @@
 
 7. Try to launch WinPaletter now.
 
-> **Notes:**
->
+> [!Important]
 > 1. WinPaletter is not stable with Windows XP at all; try it first on a virtual machine.
 > 2. You might face unexplainable crashes on starting, during using, or during closing WinPaletter.
-> 3. WinPaletter might not start correctly from the first time; always try again until it opens successfully.
-> 4. Sometimes, for an unknown reason, WinPaletter remains open even if you close it. Always check in `Task Manager` > `Processes` if WinPaletter is running or not.
-> 5. If the classic theme is enabled and you open WinPaletter, the preview won't work for other themes due to some limitations in Visual Styles Previewer. Apply another theme first, then reopen WinPaletter.
-> 6. External Theme/Visual Styles require a UX-Theme-Patched Windows.
-
-> **Known issues:**
->
-> 1. Updates by WinPaletter itself won't work as TLS 1.2 protocol isn't enabled in Windows XP.
+> 3. If the classic theme is enabled and you open WinPaletter, the preview won't work for other themes due to some limitations in Visual Styles Previewer. Apply another theme first, then reopen WinPaletter.
 
 ---
 
