@@ -38,7 +38,7 @@ WinPaletter has been tested across several popular antiviruses:
 | SmadAV                                 | ✅ Safe                  |
 | BitDefender                           | ✅ Safe                  |
 | Windows Security (Defender)           | ✅ Safe                  |
-| [VirusTotal scan](https://www.virustotal.com/gui/file/a903562206d556144aad9481831a66de0f2619e7b6144434aff563f868bbd8cc/detection) | 2 detections / 71 AV engines |
+| [VirusTotal scan](https://www.virustotal.com/gui/file/a903562206d556144aad9481831a66de0f2619e7b6144434aff563f868bbd8cc/detection) | 2 detections / 72 AV engines |
 
 > [!note]
 > - Ensure your antivirus definitions are up to date before running WinPaletter.  
