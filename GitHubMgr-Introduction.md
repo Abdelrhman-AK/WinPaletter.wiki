@@ -40,7 +40,7 @@ Previously, publishing themes required:
 
 - Manual repository setup
 - Specific folder structures
-- Manual metadata editing
+- Manual themes uploading
 - Complex submission steps
 
 GitHub Manager eliminates these manual steps.
