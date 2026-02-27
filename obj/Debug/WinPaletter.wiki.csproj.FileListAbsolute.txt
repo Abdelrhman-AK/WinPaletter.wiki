@@ -1,0 +1,6 @@
+D:\My Projects\WinPaletter\WinPaletter.Wiki\bin\Debug\WinPaletter.Wiki.dll
+D:\My Projects\WinPaletter\WinPaletter.Wiki\bin\Debug\WinPaletter.Wiki.pdb
+D:\My Projects\WinPaletter\WinPaletter.Wiki\obj\Debug\WinPaletter.wiki.csproj.AssemblyReference.cache
+D:\My Projects\WinPaletter\WinPaletter.Wiki\obj\Debug\WinPaletter.wiki.csproj.CoreCompileInputs.cache
+D:\My Projects\WinPaletter\WinPaletter.Wiki\obj\Debug\WinPaletter.Wiki.dll
+D:\My Projects\WinPaletter\WinPaletter.Wiki\obj\Debug\WinPaletter.Wiki.pdb
