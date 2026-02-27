@@ -1,5 +1,3 @@
-﻿# GitHub Manager - Introduction
-
 The **GitHub Manager** is a built-in feature in WinPaletter that allows you to manage **your own themes** directly from your GitHub account.
 
 It replaces the older, complex theme publishing workflow and makes managing and publishing themes significantly easier.
@@ -10,7 +8,7 @@ It replaces the older, complex theme publishing workflow and makes managing and 
 
 GitHub Manager is designed for:
 
-- Managing **your personal theme repositories**
+- Managing **your personal theme repository**
 - Uploading and updating your themes
 - Organizing your theme files
 - Publishing themes for public access
@@ -40,7 +38,7 @@ Previously, publishing themes required:
 
 - Manual repository setup
 - Specific folder structures
-- Manual metadata editing
+- Manual themes uploading
 - Complex submission steps
 
 GitHub Manager eliminates these manual steps.
