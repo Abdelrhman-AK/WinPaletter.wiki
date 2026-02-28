@@ -1,4 +1,4 @@
-﻿# Sign in with GitHub
+﻿# Sign up with GitHub
 
 WinPaletter allows you to connect your GitHub account to unlock advanced store and theme management features. This page explains why GitHub sign-in is required, what permissions are requested, and how your data is handled.
 
@@ -6,7 +6,7 @@ WinPaletter allows you to connect your GitHub account to unlock advanced store a
 
 ## Overview
 
-By signing in with GitHub, WinPaletter can:
+By signing up with GitHub, WinPaletter can:
 
 - Create and manage your personal fork of the WinPaletter Store repository.
 - Upload, update, and manage your custom themes.
@@ -15,7 +15,12 @@ By signing in with GitHub, WinPaletter can:
 
 ---
 
-## Why Sign In Is Required
+> [!TIP]
+> **Already know why sign up is required?** Jump directly to [How to Sign Up with GitHub to Use WinPaletter’s GitHub Manager](#how-to-sign-up-with-github-to-use-winpaletters-github-manager)
+
+---
+
+## Why Sign Up Is Required
 
 GitHub authentication is necessary to enable the following features:
 
@@ -30,7 +35,7 @@ You can:
 - Manage your theme repository directly from WinPaletter
 
 ### 3. Contribute to the Community (Optional)
-- Send themes publication request (pull requests) -> Share your themes publicly
+- Send themes publication request (pull requests) → Share your themes publicly
 
 ---
 
@@ -89,37 +94,13 @@ If you prefer separation from your main GitHub account:
 
 ---
 
-## What Happens After Signing In
-
-After successful authentication:
-
-1. WinPaletter verifies your GitHub identity.
-2. The official store repository is forked to your account (if not already).
-3. Your local WinPaletter instance is linked to your fork.
-4. You can immediately begin uploading or managing themes.
-
----
-
-## Troubleshooting
-
-### Sign-in Fails
-- Ensure your browser is not blocking pop-ups.
-- Confirm you granted full `repo` permissions.
-- Check that GitHub is not experiencing service issues.
-
-### Fork Not Created
-- Verify that you have permission to create repositories.
-- Ensure your GitHub account has not reached repository limits.
-
----
-
-## How to Sign In with GitHub to Use WinPaletter’s GitHub Manager
+## How to Sign Up with GitHub to Use WinPaletter’s GitHub Manager
 
 Follow these steps to connect your GitHub account and enable theme upload and publishing.
 
 ---
 
-### 1. Start the Sign-In Process
+### 1. Start the Sign-Up Process
 
 You can begin using one of the following methods:
 
