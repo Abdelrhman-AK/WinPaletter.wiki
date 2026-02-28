@@ -126,7 +126,7 @@ You can begin using one of the following methods:
 | Method 1 | Method 2 |
 |----------|----------|
 | Click the **Users** button on the main form to open the user dashboard. | Open **WinPaletter Store**, then click the **Users** button to open the user dashboard. |
-| ![Main](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter.Wiki/Assets/GitHub_SignUp/MainForm_User.png?raw=true) ![UsersDashboard](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter.Wiki/Assets/GitHub_SignUp/Users_Dashboard.png?raw=true) | ![Store](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter.Wiki/Assets/GitHub_SignUp/Store_UsersDashboard.png?raw=true) |
+| ![Main](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter/Wiki/Assets/GitHub_SignUp/MainForm_User.png?raw=true) ![UsersDashboard](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter/Wiki/Assets/GitHub_SignUp/Users_Dashboard.png?raw=true) | ![Store](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter/Wiki/Assets/GitHub_SignUp/Store_UsersDashboard.png?raw=true) |
 
 ---
 
@@ -141,7 +141,7 @@ You can begin using one of the following methods:
 
 A browser window will automatically open for GitHub authentication.
 
-![Wait](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter.Wiki/Assets/GitHub_SignUp/SignUp_Wait.png?raw=true)
+![Wait](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter/Wiki/Assets/GitHub_SignUp/SignUp_Wait.png?raw=true)
 
 ---
 
@@ -149,7 +149,7 @@ A browser window will automatically open for GitHub authentication.
 
 Select the GitHub account you want to connect.
 
-![SelectAccount](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter.Wiki/Assets/GitHub_SignUp/Browser_ChooseAccount.png?raw=true)
+![SelectAccount](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter/Wiki/Assets/GitHub_SignUp/Browser_ChooseAccount.png?raw=true)
 
 ---
 
@@ -160,7 +160,7 @@ GitHub will request a verification code.
 - Copy the code provided by WinPaletter using the button shown below.
 - Paste it into the browser page.
 
-![AuthCode](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter.Wiki/Assets/GitHub_SignUp/SignUp_AuthCode.png?raw=true)
+![AuthCode](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter/Wiki/Assets/GitHub_SignUp/SignUp_AuthCode.png?raw=true)
 
 ---
 
@@ -169,7 +169,7 @@ GitHub will request a verification code.
 - Review the requested permissions.
 - Click **Continue** to approve.
 
-![Terms](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter.Wiki/Assets/GitHub_SignUp/Browser_Auth.png?raw=true)
+![Terms](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter/Wiki/Assets/GitHub_SignUp/Browser_Auth.png?raw=true)
 
 ---
 
@@ -180,7 +180,7 @@ If your GitHub account uses 2FA:
 - Enter your authentication code.
 - Continue to complete the process.
 
-![2FA](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter.Wiki/Assets/GitHub_SignUp/Browser_2FA.png?raw=true)
+![2FA](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter/Wiki/Assets/GitHub_SignUp/Browser_2FA.png?raw=true)
 
 ---
 
@@ -191,8 +191,8 @@ Once authentication is complete:
 - The browser will confirm successful connection.
 - WinPaletter will also display a success message.
 
-![Success](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter.Wiki/Assets/GitHub_SignUp/Browser_Success.png?raw=true)  
-![Success](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter.Wiki/Assets/GitHub_SignUp/SignUp_Success.png?raw=true)
+![Success](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter/Wiki/Assets/GitHub_SignUp/Browser_Success.png?raw=true)  
+![Success](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter/Wiki/Assets/GitHub_SignUp/SignUp_Success.png?raw=true)
 
 ---
 
@@ -200,7 +200,7 @@ Once authentication is complete:
 
 Your username and avatar will appear on the main form, confirming that you are signed in.
 
-![MainFormAvatar](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter.Wiki/Assets/GitHub_SignUp/MainForm_LoggedIn.png?raw=true)
+![MainFormAvatar](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter/Wiki/Assets/GitHub_SignUp/MainForm_LoggedIn.png?raw=true)
 
 ---
 
@@ -223,7 +223,7 @@ You can sign out using one of the following methods:
 | Method 1 | Method 2 |
 |----------|----------|
 | Click the **Users** button on the main form and choose sign out. | Open **WinPaletter Store**, then click the **Users** button and choose sign out. |
-| ![MainFormAvatar](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter.Wiki/Assets/GitHub_SignUp/MainForm_LoggedIn.png?raw=true) ![UsersDashboard](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter.Wiki/Assets/GitHub_SignUp/Users_Dashboard_SignOut.png?raw=true) | ![Store](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter.Wiki/Assets/GitHub_SignUp/Store_UsersDashboard_SignOut.png?raw=true) |
+| ![MainFormAvatar](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter/Wiki/Assets/GitHub_SignUp/MainForm_LoggedIn.png?raw=true) ![UsersDashboard](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter/Wiki/Assets/GitHub_SignUp/Users_Dashboard_SignOut.png?raw=true) | ![Store](https://github.com/Abdelrhman-AK/WinPaletter/blob/master/WinPaletter/Wiki/Assets/GitHub_SignUp/Store_UsersDashboard_SignOut.png?raw=true) |
 
 ---
 
