@@ -10,6 +10,16 @@
 >
 > These guides explain the setup process and authentication requirements before you proceed.
 
+> [!WARNING]
+> The GitHub Manager feature is highly experimental.
+>
+> You may encounter bugs, unexpected behavior, or errors during usage.
+>
+> If you experience any issues, please report them here:
+> https://github.com/Abdelrhman-AK/WinPaletter/issues/new/choose
+>
+> Your feedback helps improve stability and functionality.
+
 ---
 
 ## Introduction

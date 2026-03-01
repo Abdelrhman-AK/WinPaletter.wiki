@@ -4,6 +4,18 @@ It replaces the older, complex theme publishing workflow and makes managing and 
 
 ---
 
+> [!WARNING]
+> The GitHub Manager feature is highly experimental.
+>
+> You may encounter bugs, unexpected behavior, or errors during usage.
+>
+> If you experience any issues, please report them here:
+> https://github.com/Abdelrhman-AK/WinPaletter/issues/new/choose
+>
+> Your feedback helps improve stability and functionality.
+
+---
+
 ## What It Does
 
 GitHub Manager is designed for:
