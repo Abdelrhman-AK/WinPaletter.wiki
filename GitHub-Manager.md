@@ -1,184 +1,417 @@
-﻿## 1. Start the GitHub Manager
+﻿# GitHub Manager Guide
 
-You can begin using one of the following methods:
+---
+
+> [!IMPORTANT]
+> Before using the WinPaletter GitHub Manager for the first time, you must read the following documentation if you have not already reviewed the introduction and sign-in guide:
+>
+> - [GitHub Manager – Introduction](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager-Introduction)  
+> - [Sign in / Sign out with GitHub using WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Sign-Up-GitHub)
+>
+> These guides explain the setup process and authentication requirements before you proceed.
+
+---
+
+## Introduction
+
+The WinPaletter GitHub Manager is an integrated tool that connects WinPaletter with GitHub to manage, organize, and publish theme files through a structured branch-based workflow.
+
+It allows users to:
+
+- Connect securely using GitHub authentication.
+- Fork and manage a personal copy of the WinPaletter Store repository.
+- Create and manage branches for theme development.
+- Upload, modify, and organize theme files inside an Explorer-style interface.
+- Submit themes for review through automated Pull Requests, to be available for everyone using WinPaletter.
+
+---
+
+## Index
+
+1. [Start the GitHub Manager](#1-start-the-github-manager)  
+2. [Wait for Account Data to Load](#2-wait-for-account-data-to-load)  
+3. [Account Overview](#3-account-overview)  
+4. [Open My Themes and Manage Branches](#4-open-my-themes-and-manage-branches)  
+5. [Branches Toolbar Buttons](#5-branches-toolbar-buttons)
+6. [Branches Legends](#6-branches-legends)  
+7. [Open a Branch (Explorer Mode)](#6-open-a-branch-explorer-mode)  
+8. [Explorer Toolbar Buttons](#7-explorer-toolbar-buttons)  
+9. [Keyboard Shortcuts](#8-keyboard-shortcuts)  
+10. [Context Menus](#9-context-menus)  
+11. [Folder Options](#10-folder-options)  
+12. [Linked Files](#11-linked-files)  
+13. [Item Properties](#12-item-properties)  
+14. [Download Items](#13-download-items)  
+15. [Sync a Branch](#14-sync-a-branch)  
+16. [Upload a Theme](#15-upload-a-theme)  
+17. [Close Your Session](#16-close-your-session)  
+18. [Send a Publication Request](#17-send-a-publication-request)  
+19. [After Approval](#18-after-approval)  
+20. [Continue Working on a Pending PR](#19-continue-working-on-a-pending-pr)  
+
+---
+
+## 1. Start the GitHub Manager
+
+You can start the GitHub Manager using one of the following methods:
 
 | Method 1 | Method 2 |
 |----------|----------|
-| Click the **Users** button on the main form and start the manager. | Open **WinPaletter Store**, then click the **Users** button and start the manager. |
+| Click the **Users** button on the main form to open the manager. | Open **WinPaletter Store**, then click the **Users** button to open the manager. |
 | ![MainFormAvatar](Assets/GitHub_SignUp/MainForm_LoggedIn.png) ![UsersDashboard](Assets/GitHubMgr/UsersDashboard.png) | ![Store](Assets/GitHubMgr/StoreDashboard.png) |
 
-## 2. Please wait until WinPaletter loads your account data
+---
+
+## 2. Wait for Account Data to Load
+
+After launching the manager, wait until your account data is fully loaded.
 
 ![Loading](Assets/GitHubMgr/Loading.png)
 
-## 3. An account overview will be shown (an indication of sign in success)
+---
 
-![Loading](Assets/GitHubMgr/AccountOverview.png)
+## 3. Account Overview
 
-## 4. Open my themes tab, read the instructions until WinPaletter loads your personal themes repository and branches.
-- If the repository is not forked, press on `Fork` button and wait until the repository is forked and branches are loaded.
+Once loading is complete, an account overview page will appear. This confirms that you are successfully signed in.
 
-![Instructions](Assets/GitHubMgr/Instructions.png)
+![AccountOverview](Assets/GitHubMgr/AccountOverview.png)
 
-- When loading finishes (in case you have already a forked repository and branches, this page will be switched directly to branches page.
+---
+
+## 4. Open My Themes and Manage Branches
+
+Open the **My Themes** tab and read the instructions while WinPaletter loads your personal themes repository and its branches.
+
+### Repository Setup
+
+If the repository has not been forked yet:
+
+- Click the **Fork** button to create your own copy of the WinPaletter Store repository on GitHub.
+- Wait until the forking process completes and the branches are loaded.
+
+![Instructions](Assets/GitHubMgr/Instructions.png)  
+
+### What the Instructions Screen Means
+
+The instructions screen explains the initial setup process:
+
+- WinPaletter must load your forked repository before you can manage themes.
+- If no fork exists, a **Fork** button will appear to create one automatically.
+- After forking, the application retrieves branch information from your repository.
+- If a fork already exists, loading skips the fork step and proceeds directly to branch management.
 
 ![Fork](Assets/GitHubMgr/Fork.png)
 
-- By defaults, the main branch is hidden. It is the primary source from which the new branches are created and updated. `Main` branch is updated everytime you open GitHub Manager, and used for sync function.
-- Press on **`+`** button to create a new branch.
+Once loading finishes — either after forking or if a fork already exists — the page automatically switches to the branches view.
 
 ![Branches](Assets/GitHubMgr/Branches.png)
 
-## 5. Toolbar buttons functions
+> [!IMPORTANT]
+> - By default, the `main` branch is hidden.
+> - The `main` branch acts as the primary source for creating and updating branches.
+> - It is refreshed each time GitHub Manager opens and is used for synchronization.
+> - Click the **`+`** button to create a new branch.
+	
+---
+
+## 5. Branches Toolbar Buttons
 
 | Button | Function on the selected branch |
-| ------ | -------- |
-| ![Button](Assets/GitHubMgr/BranchesButtons/Add.png) | Create a new branch |
-| ![Button](Assets/GitHubMgr/BranchesButtons/Clone.png) | Clone |
-| ![Button](Assets/GitHubMgr/BranchesButtons/Delete.png) | Delete |
-| ![Button](Assets/GitHubMgr/BranchesButtons/Rename.png) | Rename |
-| ![Button](Assets/GitHubMgr/BranchesButtons/Protect.png) | Toggle Protection/Unprotection * |
-| ![Button](Assets/GitHubMgr/BranchesButtons/Sync.png) | Sync with main branch * |
+|--------|---------------------------------|
+| ![Add](Assets/GitHubMgr/BranchesButtons/Add.png) | Create a new branch |
+| ![Clone](Assets/GitHubMgr/BranchesButtons/Clone.png) | Clone the selected branch |
+| ![Delete](Assets/GitHubMgr/BranchesButtons/Delete.png) | Delete the selected branch |
+| ![Rename](Assets/GitHubMgr/BranchesButtons/Rename.png) | Rename the selected branch |
+| ![Protect](Assets/GitHubMgr/BranchesButtons/Protect.png) | Toggle protection/unprotection |
+| ![Sync](Assets/GitHubMgr/BranchesButtons/Sync.png) | Sync with the main branch * |
+
+> [!IMPORTANT]
+> - Synchronizing a branch with the main branch discards all changes made in that branch.
+
+## 6. Branches Legends
+
+| Legend | Description |
+|--------|------------|
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Protected_Updated.png) | Protected branch that is synchronized with or ahead of `main` |
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Protected_Unupdated.png) | Protected branch where `main` is ahead |
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Verified_Protected_Updated.png) | Verified by GitHub, protected, and synchronized with or ahead of `main` |
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Verified_Protected_Unupdated.png) | Verified by GitHub, protected, but not synchronized (`main` is ahead) |
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Unprotected_Updated.png) | Unprotected branch that is synchronized with or ahead of `main` |
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Unprotected_Unupdated.png) | Unprotected branch where `main` is ahead |
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Verified_Unprotected_Updated.png) | Verified by GitHub, unprotected, and synchronized with or ahead of `main` |
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Verified_Unprotected_Unupdated.png) | Verified by GitHub, unprotected, but not synchronized (`main` is ahead) |
+
+> [!IMPORTANT]
+> - Protected branches prevent force pushes and deletion, and can enforce pull request reviews.  
+> - Unprotecting a branch removes these restrictions.  
+> - Only unprotected branches are accessible for editing. Protected branches act as backups.  
 
 > [!TIP]
-> - Protected branches help prevent force pushes and deletion, and can enforce pull request reviews.
-> - Unprotecting a branch will remove restrictions such as preventing force pushes, deletions, and mandatory pull request reviews.
-> - The accessible branches are the unprotected ones. Protected ones used as a backup for accidental actions. You cannot navigate through a protected branch.
-> - Syncing a branch with the main branch will discard all changes made in this branch. This can be used to update it or revert previous changes.
+> - A branch is **at `main`** when it contains the same commits as `main` (fully synchronized).
+> - A branch is **ahead of `main`** when it has new commits that are not yet merged into `main`.
+> - `main` is **ahead of a branch** when it contains commits that the branch does not yet include.
+> - A branch is considered **updated** when it is at or ahead of `main`.
+> - It is considered **not updated** when `main` contains newer commits than the branch.
+	
+> [!WARNING]
+> You cannot open protected branches.  
+> Protected branches include:
+> - ![L](Assets/GitHubMgr/BranchesLegends/Branch_Protected_Updated.png)  
+> - ![L](Assets/GitHubMgr/BranchesLegends/Branch_Protected_Unupdated.png)  
+> - ![L](Assets/GitHubMgr/BranchesLegends/Branch_Verified_Protected_Updated.png)  
+> - ![L](Assets/GitHubMgr/BranchesLegends/Branch_Verified_Protected_Unupdated.png)  
+> All other branches can be opened normally.
 
-## 6. Double click a branch to open it.
+---
+
+## 7. Open a Branch (Explorer Mode)
+
+Double-click a branch to open it.
 
 ![ExplorerLoading](Assets/GitHubMgr/ExplorerLoading.png)
 
-- Wait until loading the branch data is finished.
-- A Explorer-Style manager is loaded. You can do basic functions like what you do with your files and folders in your Explorer.
+Wait until the branch data finishes loading. An Explorer-style manager will then appear, allowing you to perform standard file and folder operations.
 
 ![Explorer](Assets/GitHubMgr/Explorer.png)
 
-## 5. Toolbar buttons functions
+---
+
+## 8. Explorer Toolbar Buttons
 
 | Button | Function |
-| ------ | -------- |
-| ![Button](Assets/GitHubMgr/ToolbarButtons/UploadTheme.png) | Upload new theme/s |
-| ![Button](Assets/GitHubMgr/ToolbarButtons/Download.png) | Download selected items |
-| ![Button](Assets/GitHubMgr/ToolbarButtons/Cut.png) | Cut selected items |
-| ![Button](Assets/GitHubMgr/ToolbarButtons/Copy.png) | Copy selected items |
-| ![Button](Assets/GitHubMgr/ToolbarButtons/Paste.png) | Paste into current directory |
-| ![Button](Assets/GitHubMgr/ToolbarButtons/Rename.png) | Rename selected item |
-| ![Button](Assets/GitHubMgr/ToolbarButtons/Delete.png) | Delete selected items |
-| ![Button](Assets/GitHubMgr/ToolbarButtons/Sync.png) | Sync open branch with main branch * |
-| ![Button](Assets/GitHubMgr/ToolbarButtons/View.png) | Toggle current view and open menu of views |
-| ![Button](Assets/GitHubMgr/ToolbarButtons/Settings.png) | Folder options |
-| ![Button](Assets/GitHubMgr/ToolbarButtons/Back.png) | Navigate backward |
-| ![Button](Assets/GitHubMgr/ToolbarButtons/Forward.png) | Navigate forward |
-| ![Button](Assets/GitHubMgr/ToolbarButtons/Up.png) | Navigate up |
-| ![Button](Assets/GitHubMgr/ToolbarButtons/Refresh.png) | Refresh current directory |
-| ![Button](Assets/GitHubMgr/ToolbarButtons/Search.png) | Search |
+|--------|----------|
+| ![UploadTheme](Assets/GitHubMgr/ToolbarButtons/UploadTheme.png) | Upload new theme(s) |
+| ![Download](Assets/GitHubMgr/ToolbarButtons/Download.png) | Download selected items |
+| ![Cut](Assets/GitHubMgr/ToolbarButtons/Cut.png) | Cut selected items |
+| ![Copy](Assets/GitHubMgr/ToolbarButtons/Copy.png) | Copy selected items |
+| ![Paste](Assets/GitHubMgr/ToolbarButtons/Paste.png) | Paste into the current directory |
+| ![Rename](Assets/GitHubMgr/ToolbarButtons/Rename.png) | Rename selected item |
+| ![Delete](Assets/GitHubMgr/ToolbarButtons/Delete.png) | Delete selected items |
+| ![Sync](Assets/GitHubMgr/ToolbarButtons/Sync.png) | Sync the open branch with the main branch * |
+| ![View](Assets/GitHubMgr/ToolbarButtons/View.png) | Toggle and manage view options |
+| ![Settings](Assets/GitHubMgr/ToolbarButtons/Settings.png) | Folder options |
+| ![Back](Assets/GitHubMgr/ToolbarButtons/Back.png) | Navigate backward |
+| ![Forward](Assets/GitHubMgr/ToolbarButtons/Forward.png) | Navigate forward |
+| ![Up](Assets/GitHubMgr/ToolbarButtons/Up.png) | Navigate up |
+| ![Refresh](Assets/GitHubMgr/ToolbarButtons/Refresh.png) | Refresh the current directory |
+| ![Search](Assets/GitHubMgr/ToolbarButtons/Search.png) | Search |
 
-## 6. Keyboard shortcuts
+---
 
-| Key\Keys combination | Function |
-| -------------------- | -------- |
-| `Enter`			   | Opens the selected directory |
-| `ALT`+`Enter`		   | Opens properties of selected items |
-| `F2` or `CTRL`+`R`   | Rename the selected item |
-| `Backspace` or `ALT`+`←`   | Navigate backward |
-| `ALT`+`→`			   | Navigate forward |
-| `F5`			       | Refresh current directory |
-| `CTRL`+`A`		   | Select all |
-| `CTRL`+`N`		   | Create a new directory |
-| `CTRL`+`C`		   | Copy selected item/s |
-| `CTRL`+`X`		   | Cut selected item/s |
-| `CTRL`+`V`		   | Paste into current directory |
-| `Delete`			   | Delete selected item/s |
+## 9. Keyboard Shortcuts
 
-## 7. Context menus
+| Shortcut | Function |
+|----------|----------|
+| `Enter` | Open selected directory |
+| `ALT` + `Enter` | Open properties |
+| `F2` or `CTRL` + `R` | Rename selected item |
+| `Backspace` or `ALT` + `←` | Navigate backward |
+| `ALT` + `→` | Navigate forward |
+| `F5` | Refresh |
+| `CTRL` + `A` | Select all |
+| `CTRL` + `N` | Create a new directory |
+| `CTRL` + `C` | Copy |
+| `CTRL` + `X` | Cut |
+| `CTRL` + `V` | Paste |
+| `Delete` | Delete selected item(s) |
 
-| Context menu preview | Function |
-| -------------------- | -------- |
-| ![CM](Assets/GitHubMgr/Explorer_EntryContextMenu.png) | Context menu of an item |
-| ![CM](Assets/GitHubMgr/Explorer_New_ContextMenu.png) | Context menu of current directory, to add a new folder or a theme\themes |
-| ![CM](Assets/GitHubMgr/Explorer_Views_ContextMenu.png) | Context menu for current views |
-| ![CM](Assets/GitHubMgr/Explorer_Views_Toolbar.png) | Context menu for current views, but in toolbar |
+---
 
-## 8. Folder options
+## 10. Context Menus
 
-![ExplorerLoading](Assets/GitHubMgr/Explorer_FolderOptions.png)
+| Preview | Function |
+|----------|----------|
+| ![EntryContextMenu](Assets/GitHubMgr/Explorer_EntryContextMenu.png) | Item context menu |
+| ![NewContextMenu](Assets/GitHubMgr/Explorer_New_ContextMenu.png) | New folder or theme options |
+| ![ViewsContextMenu](Assets/GitHubMgr/Explorer_Views_ContextMenu.png) | View options menu |
+| ![ViewsToolbar](Assets/GitHubMgr/Explorer_Views_Toolbar.png) | View options from toolbar |
 
-- It has an option to show/hide hidden files.
-- It has another option for current view.
-- There is an important options for linked files operations; either confirm by a dialog, or do the same operation or do nothing like what a regular explorer does.
+---
 
-## 9. What is a linked-file?
+## 11. Folder Options
 
-- WinPaletter theme files (`*.wpth`) may have an optional theme resources pack (`*.wptp`).
-- To be linked correctly, both files must have the exact same name, in the same folder.
-- If a `*.wptp` file has a different name or is not present in the same directory as the `*.wpth` file, it will not be loaded automatically when opening the theme.
-- So it is recommended to perform the same operation on the linked file to preserve consistency.
-- If you want to operate on a single file, disable this option in the GitHub Explorer Folder Options.
+![FolderOptions](Assets/GitHubMgr/Explorer_FolderOptions.png)
 
-- ![LinkedFileOperation](Assets/GitHubMgr/LinkedFileOperation.png)
+Folder Options control how the Explorer behaves inside the GitHub Manager.
 
-## 10. Item properties
+Available settings:
 
-- Either press on `ALT`+`Enter` on the selected item\s or `Right click` → `Properties`
+- **Show or hide hidden files** — Toggle visibility of hidden items inside the branch.
+- **Change the current view mode** — Switch between different layout styles for browsing files and folders.
+- **Linked-file behavior** — Define how the system handles theme files that are connected to resource packs:
+  - **Ask for confirmation** — When an operation affects a theme file (`*.wpth`) that has a linked resource pack (`*.wptp`), the system prompts you to confirm applying the same operation to the linked file.
+  - **Perform the same operation** — Any action applied to the theme file is automatically applied to its linked resource pack without asking.
+  - **Do nothing** — Operations affect only the selected file, and linked files are ignored (behaves like a standard file explorer).
 
- ![Properties](Assets/GitHubMgr/Explorer_Properties0.png) ![Properties](Assets/GitHubMgr/Explorer_Properties1.png)
+---
 
-## 11. Download item\s
+## 12. Linked Files
 
-- Either `Right click` → `Download` or press on download button in the toolbar (![Button](Assets/GitHubMgr/ToolbarButtons/Download.png))
-- Select the folder in which the new files will be saved.
-- This downloader form will open up.
+![LinkedFileOperation](Assets/GitHubMgr/LinkedFileOperation.png)
 
-- ![Explorer_Downloader](Assets/GitHubMgr/Explorer_Downloader.png)
+Linked files describe the relationship between a theme file and its optional resource pack.
 
-## 12. Sync the branch (Reset all of your changes, make it synchronized with latest approved WinPaletter Store themes.
-- Use it in case of you changed your mind and want to go back.
-- Press on Sync button on toolbar (![Button](Assets/GitHubMgr/ToolbarButtons/Sync.png)) or sync it in branches form.
- 
-> [!TIP]
-> - Syncing a branch with the main branch will discard all changes made in this branch. This can be used to update it or revert previous changes.
+- A theme file (`*.wpth`) may have an optional companion resource pack (`*.wptp`).
+- Both files must:
+  - Share the **exact same file name**
+  - Be located in the **same directory**
+- If the resource pack file is missing or renamed, it will not automatically load with the theme.
 
-## 12. Upload a theme
-- Create a new directory for your new theme\s.
-- Press on this toolbar button (![Button](Assets/GitHubMgr/ToolbarButtons/UploadTheme.png)) or `Right click` → `New` → `WinPaletter theme file`
+Because these two files function as a pair:
 
-![CM](Assets/GitHubMgr/Explorer_New_ContextMenu.png)
+- File operations such as rename, move, copy, or delete should ideally apply to both.
+- Linked-file behavior is controlled from **Folder Options**.
+- If you need to manage only the theme file without affecting its resource pack, disable linked-file synchronization from the settings.
 
-1. Upload one theme from you device: Check it and select a single theme file.
-2. Upload multiple themes inside a folder: Check it, select a folder for batch upload. You can include subfolders too.
-3. Use the theme currently loaded in WinPaletter.
-4. Use the applied theme.
+## 13. Item Properties
+
+Open properties using:
+
+- `ALT` + `Enter`, or  
+- Right-click → **Properties**
+
+![Properties0](Assets/GitHubMgr/Explorer_Properties0.png)  
+![Properties1](Assets/GitHubMgr/Explorer_Properties1.png)
+
+---
+
+## 14. Download Items
+
+To download:
+
+- Right-click → **Download**, or  
+- Click the **Download** button in the toolbar.
+
+Select the destination folder. The downloader window will appear:
+
+![Downloader](Assets/GitHubMgr/Explorer_Downloader.png)
+
+---
+
+## 15. Sync a Branch
+
+This resets all changes and synchronizes the branch with the latest approved store themes.
+
+- Click **Sync** in the toolbar or from the branches view.
+
+> [!WARNING]
+> Synchronizing a branch with the main branch permanently discards all changes made in that branch.
+
+---
+
+## 16. Upload a Theme
+
+Uploading themes allows you to publish theme files to your branch in the repository.
+
+### Steps to Upload
+
+1. Create a new directory for your theme(s).
+2. Start the upload process using one of the following methods:
+   - Click the **Upload Theme** button in the toolbar.
+   - Or right-click → **New** → **WinPaletter theme file**.
+
+![NewContextMenu](Assets/GitHubMgr/Explorer_New_ContextMenu.png)
+
+### Upload Options
+
+When the uploader window opens, you can choose one of the following sources:
+
+1. Upload a single theme file from your device.  
+2. Upload multiple theme files from a selected folder (including subfolders for batch uploads).  
+3. Use the theme currently loaded inside WinPaletter.  
+4. Use the theme currently applied on your system.
 
 ![Uploader](Assets/GitHubMgr/Uploader.png)
 
-- Finally press on `Upload theme`
+After selecting the source, click **Upload Theme** to begin uploading.
 
 > [!WARNING]
-> Unfortuantely, GitHub API provider for `C#` by Octokit doesn't support upload progress. You will see a marquee progress in the address bar.
-> ![Explorer_Marquee](Assets/GitHubMgr/Explorer_Marquee.png)
+> The GitHub API library used (Octokit for `C#`) does not provide upload progress tracking.
+> During upload, a marquee progress animation appears in the address bar to indicate activity.
+>
+> ![Marquee](Assets/GitHubMgr/Explorer_Marquee.png)
 
-## 13. Close your session.
+---
 
-- Click on this button. It doesn't forget changes. Everything you make (copy/cut/new/...) are commited automatically.
+## 17. Close Your Session
 
-![Explorer_CloseSession](Assets/GitHubMgr/Explorer_CloseSession.png)
+Click the close button to end your session.
 
-- You can re-open GitHub Manager and resume this branch session.
+![CloseSession](Assets/GitHubMgr/Explorer_CloseSession.png)
 
-## 14. Send themes publication request
+> [!IMPORTANT]
+> All operations (copy, cut, create, delete, etc.) are committed automatically. Closing the session does not discard changes.
 
-- Press on this green button.
+You can reopen GitHub Manager later and resume the branch session.
 
-![Explorer_PR](Assets/GitHubMgr/Explorer_PR.png)
+## 18. Send a Publication Request
 
-- A confirmation dialog will show up with tips. Read it and choose what you want to do.
+To publish your themes and request approval:
 
-![PR](Assets/GitHubMgr/PR.png)
+- Click the green **Send themes publication request** / **Pull Request** button in the bottom toolbar.
 
-- When you press on `Continue`, a Pull Request will be sent to `Abdelrhman-AK`\\`WinPaletter-Store` automatically and its URL will be opened in your browser automatically. Do nothing to it, it is just a reference. When Abdelrhman-AK approves it, your theme will be publically available for everyone.
+![ExplorerPR](Assets/GitHubMgr/Explorer_PR.png)
 
-## 15. When your session is approved, delete the approved branch. When you want to start a new themes uploading session, create a new branch.
+A **Confirm Pull Request** dialog will appear containing important notes and guidelines.
 
-## 16. If your PR has not been approved yet, you can open its branch in WinPaletter GitHub manager and resume themes upload/removal.
+![PRDialog](Assets/GitHubMgr/PR.png)
+
+### Approval Requirements
+
+- Every Pull Request must be reviewed and approved by **Abdelrhman-AK** before it can be merged into the main branch and made public.
+- Approval may take time depending on availability.
+
+### Working on the Pull Request
+
+- You can continue updating your branch until it is approved.
+- Any fixes, improvements, or adjustments must be committed to the **same branch** that generated the PR.
+- Avoid creating multiple PRs for the same upload session unless necessary.
+- Review your changes inside GitHub Explorer before submission to ensure no unintended files are included.
+
+### Branch Handling
+
+- After the PR is approved and merged, **delete the approved branch**.
+- Always create a fresh branch for new uploads or new sessions.
+- Do not reuse old branches for new submissions to prevent conflicts.
+
+### Best Practices
+
+- Keep each PR focused — ideally one theme or one upload session per PR.
+- You are responsible for copyrights of all included media (e.g., wallpapers, sounds, icons, screensavers) if a resource pack is included.
+- Sync your branch with the `main` branch before submitting the PR to reduce merge conflicts.
+
+After reviewing the confirmation dialog, click **Continue** to automatically create and submit the Pull Request.  
+The PR page will open in your browser for tracking.
+
+---
+
+## 19. After Approval
+
+Once your Pull Request is approved:
+
+- Delete the approved branch.
+- Create a new branch for your next upload session.
+
+---
+
+## 20. Continue Working on a Pending Pull Request
+
+If your Pull Request has not yet been approved:
+
+- Reopen its branch in GitHub Manager.
+- Continue uploading, modifying, or removing themes as needed.
+- Commit updates to the same branch so they are reflected in the existing Pull Request.
+
+---
+
+## Summary
+
+GitHub Manager provides a controlled workflow for theme publication:
+
+1. Sign in and fork the store repository.
+2. Create a branch for each upload session.
+3. Manage theme files using the integrated Explorer interface.
+4. Configure file behavior, including linked theme resource handling.
+5. Upload themes and organize content inside your branch.
+6. Submit a Pull Request for approval.
+7. After approval, delete the branch and start a new session for future uploads.
