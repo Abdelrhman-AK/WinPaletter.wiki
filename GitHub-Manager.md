@@ -270,8 +270,7 @@ Open properties using:
 - `ALT` + `Enter`, or  
 - Right-click → **Properties**
 
-![Properties0](Assets/GitHubMgr/Explorer_Properties0.png)  
-![Properties1](Assets/GitHubMgr/Explorer_Properties1.png)
+![Properties0](Assets/GitHubMgr/Explorer_Properties0.png) ![Properties1](Assets/GitHubMgr/Explorer_Properties1.png)
 
 ---
 
@@ -307,7 +306,7 @@ Uploading themes allows you to publish theme files to your branch in the reposit
 
 1. Create a new directory for your theme(s).
 2. Start the upload process using one of the following methods:
-   - Click the **Upload Theme** button in the toolbar.
+   - Click the **Upload Theme** button in the toolbar (![UploadTheme](Assets/GitHubMgr/ToolbarButtons/UploadTheme.png)).
    - Or right-click → **New** → **WinPaletter theme file**.
 
 ![NewContextMenu](Assets/GitHubMgr/Explorer_New_ContextMenu.png)
