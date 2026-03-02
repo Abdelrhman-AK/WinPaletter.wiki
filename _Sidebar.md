@@ -34,7 +34,7 @@
 
 - [Basics](https://github.com/Abdelrhman-AK/WinPaletter/wiki/WinPaletter-Store-basics)
 - [Design themes to be uploaded to servers\GitHub repositories](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Designing-themes-rules)
-- [Use GitHub manager to manage and upload themes](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager)
+- [Use GitHub manager to upload and publish themes](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager)
 - [For Developers](https://github.com/Abdelrhman-AK/WinPaletter/wiki/WinPaletter-Store-Developers)
 
 ## GitHub Manager (Within WinPaletter)

@@ -1,130 +1,228 @@
+# WinPaletter Store for Themes — New Experience
+
+The **WinPaletter Store** has been redesigned with a cleaner interface, improved navigation, and seamless integration with the built-in GitHub workflow.
+
+You can now upload and publish themes directly using the **GitHub Manager**, eliminating the previous complex manual process.
+
+GitHub Manager documentation:  
+https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager
+
+---
+
+# Getting Started with WinPaletter Store
+
 ## 1. Open WinPaletter Store
 
-![alt text](Assets/Store/0.png?raw=true)
+From the main window, click the **Store** button:
 
-***
+![Open Store](Assets/Store/0.png)
 
-## 2. WinPaletter Store parts
+---
 
-- After loading themes from internet, themes will be listed here
+## 2. First-Time Setup and Introduction
 
-![alt text](Assets/Store/1.png?raw=true)
+When opening the Store for the first time, a short introduction will guide you through the initial configuration.  
+During this process, you can choose how WinPaletter retrieves themes.
 
-- To search for a theme by its name, author, tags or description, type it here and press on this button
+There are three available modes:
 
-![alt text](Assets/Store/2_0.png?raw=true)
+### Online Mode
+Themes are loaded from repository URLs configured in Settings.  
+This mode allows you to browse and download themes directly from online sources.
 
-- To edit search filter, press here
+### Offline Mode
+Themes are loaded only from a local folder on your device.  
+This is useful if you prefer working without an internet connection or managing a private collection.
 
-![alt text](Assets/Store/2_1.png?raw=true)
+### Hybrid Mode
+Hybrid Mode combines both online and offline sources.  
+You can browse and apply themes from the web while keeping your local themes accessible, allowing you to preview and manage everything in one place.
 
-![alt text](Assets/Store/2_2.png?raw=true)
+![Setup Sources](Assets/Store/Setup_Sources.png)
 
-***
+## 3. Store Layout Overview
 
-## 3. Theme card (info)
+Once themes finish loading from the internet, they appear in the main list:
 
-- Click on it to open the theme
+![Store List](Assets/Store/1.png)
 
-![alt text](Assets/Store/3.png?raw=true)
+### Search for Themes
 
-1. Theme name
+You can search by:
+- Theme name  
+- Author  
+- Tags  
+- Description  
 
-2. Theme author
+Type your search query here and click the search button:
 
-3. Supported operation systems
+![Search Box](Assets/Store/2_0.png)
 
-4. Theme version
+### Edit Search Filters
 
-5. Two descriptive colors (they should give the user a figure/ an idea about this theme)
+To refine results (such as filtering by OS support or other criteria), click the filter button:
 
-***
+![Filter Button](Assets/Store/2_1.png)
 
-## 4. Theme page
+Filter settings window:
 
-![alt text](Assets/Store/4_0.png?raw=true)
+![Filter Settings](Assets/Store/2_2.png)
 
-- Back button
+---
 
-![alt text](Assets/Store/4_1.png?raw=true)
+## 4. Understanding Theme Cards
 
-- Theme card (info)
+Each theme appears as a card in the store.
 
-![alt text](Assets/Store/4_2.png?raw=true)
+Click any card to open its detailed page:
 
-- Apply this theme
+![Theme Card](Assets/Store/3.png)
 
-![alt text](Assets/Store/4_3.png?raw=true)
+Each card displays:
 
-- Edit this theme
+1. Theme Name  
+2. Author  
+3. Two representative colors  
+   These provide a quick visual impression of the theme’s style.  
+4. Supported Operating Systems  
+5. Background pattern (decorative preview)  
+6. Theme version  
 
-![alt text](Assets/Store/4_4.png?raw=true)
+- Right-click any theme card to generate a preview thumbnail for that theme.
 
-- Save this theme as ...
+![ThumbPreview](Assets/Store/ThumbPreview.png)
 
-![alt text](Assets/Store/4_5.png?raw=true)
+This layout helps you quickly compare themes before opening them.
 
-- Restart Explorer
+---
 
-![alt text](Assets/Store/4_6.png?raw=true)
+## 5. Theme Page
 
-- Theme size and resources pack size
+When you open a theme, you will see its full details:
 
-- If there is no resources pack, its size will be written as `0 B`
+![Theme Page](Assets/Store/4_0.png)
 
-![alt text](Assets/Store/4_7.png?raw=true)
+### Back Button
 
-- Theme description
+Return to the store list:
 
-![alt text](Assets/Store/4_8.png?raw=true)
+![Back Button](Assets/Store/4_1.png)
 
-- Theme file MD5
+---
 
-![alt text](Assets/Store/4_9.png?raw=true)
+### Theme Information Panel
 
-- Theme previews (you can navigate through all edited aspects with this scroll bar)
+![Theme Info](Assets/Store/ThemeInfo.png)
 
-![alt text](Assets/Store/4_10.png?raw=true)
+This section includes:
 
-- Supported operation systems
+1. Theme name  
+2. Author and version  
+   - If the theme is local (not downloaded from the store), its local file path will also appear.  
+3. Theme file size and Resources pack size  
+4. Supported operating systems and enabled editable aspects  
 
-![alt text](Assets/Store/4_11.png?raw=true)
+> [!Tip]  
+>
+> Hover over icons in the 4th row to see detailed hints.
+>
+> Supported OS hint example:  
+> ![Hover OS](Assets/Store/Hover_OS.png)
+>
+> Enabled aspect hint example:  
+> ![Hover Aspect](Assets/Store/Hover_Aspect.png)
 
-## 5. Theme license
+---
 
-- If opened theme has a license/credits written, it will appear here
+### Theme Description
 
-- You should read it and accept/reject as you want
+Detailed description provided by the author:
 
-![alt text](Assets/Store/5.png?raw=true)
+![Description](Assets/Store/4_8.png)
 
-## 6. Themes aspects review
+---
 
-- To prevent accidental actions, a window with all edited aspects in this theme will be listed
+### Theme Previews
 
-![alt text](Assets/Store/6_0.png?raw=true)
+Preview images of edited aspects can be browsed using the scroll bar:
 
-- Pressing on this will proceed theme applying with all selections you made
+![Previews](Assets/Store/4_10.png)
 
-![alt text](Assets/Store/6_1.png?raw=true)
+---
 
-- Pressing on this will proceed theme applying with all selections are checked whatever you have chosen
+### Apply the Theme
 
-![alt text](Assets/Store/6_2.png?raw=true)
+Click the **Apply** button:
 
-## 7. Resources pack download
+![Apply Button](Assets/Store/Apply.png)
 
-- If this theme has a resources pack, this window will appear with information about this download process
+---
 
-- After it completes, theme will be applied automatically
+### Additional Actions (Context Menu)
 
-- Resources pack includes files (images (wallpapers), sounds and screensaver) that were stored in author's devices and these files are mainly not on your device, to help WinPaletter apply the theme correctly
+Right-click the theme page to open the context menu:
 
-![alt text](Assets/Store/7.png?raw=true)
+![Context Menu](Assets/Store/ContextMenu.png)
 
-## See also
+Available options:
 
-- [Design themes to be uploaded to servers\GitHub repositories](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Designing-themes-rules)
-- [Upload themes to WinPaletter Store repository to be public to everyone](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Upload-themes-to-WinPaletter-Store-repository)
-- [`Optional` Create your own server\GitHub repository for hosting themes](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Create-an-online-WinPaletter-Store-source-(server%5CGitHub-repository)-for-hosting-WinPaletter-themes)
-- [`Optional` Add new themes sources to your current WinPaletter setup](https://github.com/Abdelrhman-AK/WinPaletter/wiki/WinPaletter-Sources-extension)
+- **Edit** — Open the theme in editor without applying it.  
+- **Save as…** — Save the theme file locally without applying it.  
+
+---
+
+## 6. Theme License
+
+If the theme includes a license or credits, this window will appear:
+
+![License](Assets/Store/5.png)
+
+You can:
+- Read the license terms  
+- Accept or reject the license  
+
+The theme will not proceed unless the license is accepted.
+
+---
+
+## 7. Theme Aspects Review
+
+Before applying a theme, WinPaletter shows a summary of all edited aspects to prevent accidental changes:
+
+![Aspects Review](Assets/Store/6_0.png)
+
+This helps you verify exactly what will be modified.
+
+---
+
+## 8. Resources Pack Download
+
+If the theme includes a **Resources Pack**, a download window will appear:
+
+![Resources Download](Assets/GitHubMgr/Explorer_Downloader.png)
+
+### What is a Resources Pack?
+
+It may contain:
+- Wallpapers  
+- Sounds  
+- Screensavers  
+- Other media assets  
+
+These files are usually stored on the author’s device and are not included directly in the theme file.
+
+After the download completes:
+- The theme will be applied automatically.
+
+---
+
+# See Also
+
+- Designing themes for upload:  
+  https://github.com/Abdelrhman-AK/WinPaletter/wiki/Designing-themes-rules
+
+- Using GitHub Manager to upload and publish themes:  
+  https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager
+
+- Developer documentation:  
+  https://github.com/Abdelrhman-AK/WinPaletter/wiki/WinPaletter-Store-Developers
