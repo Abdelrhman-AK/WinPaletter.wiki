@@ -1,241 +1,311 @@
-## WinPaletter Palette Generator got updated in the new version `1.0.9.8`, with better methods and effects!
+# WinPaletter Palette Generator
 
-## Index
-1. [Palette generator with versions `1.0.9.8+`](#Palette-generator-with-versions-`1.0.9.8+`)
-2. [Palette generator for older versions `obsolete`](#Palette-generator-for-older-versions-`obsolete`)
-
-## Introduction
-
-If you're unsure about which colors to use for your Windows theme, WinPaletter can help by generating a color palette from a color\s, from an image or by using your current palette.
+The Palette Generator has been significantly improved starting from version `1.0.9.8`, introducing smarter distribution, multi-color support, and a powerful effects system.
 
 ---
 
-# Palette generator with versions `1.0.9.8+`
+# Index
 
-## Differences between `1.0.9.8+` and older versions
+1. [Palette Generator (Versions `1.0.9.8+`)](#palette-generator-versions-1098)
+2. [Palette Generator (Older Versions – Obsolete)](#palette-generator-older-versions--obsolete)
 
-| Point | `1.0.9.8+` | `Older versions` |
-| ----- | ---------- | ---------------- |
-| **Method of applying (distribution) of the generated a palette** | Approximating with the palette used in the open aspect | Random distribution |
-| **Colors number used for palette generation if its mode is checked** | You can input one or more | One only, with an option with a second color that is first color inversion |
-| **Manipulating the palette by various visual effects** | ✅ | ❌ |
-| **Have history list for random palette generations** | ❌ | ✅ (So that you can review random generations) |
-| **Controlling maximum colors, quality and brightness of the generated palette** | ❌ (As the generated palette is approximated to the palette used in the open aspect, so there is no need to this feature) | ✅ |
+---
 
-## Colors effects
+# Palette Generator (Versions `1.0.9.8+`)
 
-- You can manipulate current palette or generated palette by various effects.
-- It is an optional option, you will see it here and in [WallStudio](https://github.com/Abdelrhman-AK/WinPaletter/wiki/WallStudio) (complete theme generator from an image)
-- This is a list of effects used, with their explanation:
+## What Changed in `1.0.9.8+`?
 
-| Effect | Explanation |
-| ------ | ----------- |
-| **macOS Semantic** | Applies macOS Semantic palette quantization |
-| **Material Design Expressive 3** | Applies Android Material Design Expressive 3 (2025) palette quantization |
-| **Material Design** | Applies Android Material Design palette quantization |
-| **2016** | Applies a vintage 2016-style photo filter |
-| **Metro** | Applies Metro UI palette quantization |
-| **Frutiger Aero** | Applies Frutiger Aero palette quantization |
-| **256 Colors** | Reduces palette to 256-color palette |
-| **Web Safe** | Maps palette to nearest web-safe color |
-| **Monochrome** | Pure black and white without gradients |
-| **Posterize** | Reduces color palette for stylized look |
-| **Hard Light** | Strong, high-contrast blending simulation |
-| **Soft Light** | Applies a soft-light blending simulation |
-| **Vibrance** | Enhances muted colors without oversaturating vivid ones |
-| **Highlight Tint** | Colorizes bright areas selectively |
-| **Shadow Tint** | Colorizes dark areas selectively |
-| **Blend** | Blends palette colors with a specified color |
-| **Glow Boost** | Brighter and more luminous highlights |
-| **X-Ray** | Cool bluish glow with inverted details |
-| **Infrared** | Red-green inversion for infrared look |
-| **Thermal Vision** | Maps brightness to heat colors (blue→red→white) |
-| **Underwater** | Applies blue-green filter and reduced contrast |
-| **Fog (Haze)** | Simulates fog by blending with white |
-| **Matte** | Flat, soft contrast for cinematic matte tone |
-| **Faded** | Faded look by lowering contrast |
-| **Pop Art** | Vivid colors and extreme contrast |
-| **Pastel** | Soft, light, and low contrast tones |
-| **Noir** | High contrast black and white look |
-| **Vintage (Retro)** | Sepia blend with faded contrast |
-| **Filmic (Cinematic Tone)** | Balancing cool shadows and warm highlights for cinematic depth |
-| **Night (Moonlight)** | Adds bluish desaturated moonlight tone |
-| **Sunset (Golden Hour)** | Adds warm orange glow for sunset effect |
-| **Hot** | Adds a warm red tint |
-| **Cool** | Adds a cool blue tint |
-| **Saturate** | Boosts or reduces saturation |
-| **Hue Rotation** | Rotates hue angle on the color wheel |
-| **Sepia** | Applies a warm brown vintage tone |
-| **Grayscale** | Converts to grayscale tones |
-| **Invert** | Inverts RGB channels |
-| **Lighten** | Lightens the palette |
-| **Darken** | Darkens the palette |
-| **Brightness** | Adjusts overall brightness |
-| **Reverse** | Reverses RGB order (swaps channels RGB ↔ BGR) |
+| Feature | `1.0.9.8+` | Older Versions |
+|----------|------------|----------------|
+| **Palette distribution method** | Intelligent approximation based on the currently opened aspect | Random distribution |
+| **Number of base colors allowed** | One or multiple colors | One color (optional inverted second color) |
+| **Visual effects support** | Yes | No |
+| **Random generation history** | No | Yes |
+| **Control over max colors, quality, brightness** | Not needed (palette adapts to current aspect) | Available |
 
-## How to generate a palette
+### Key Improvement
 
-### 1. In main form, open an aspect that has colors. Aspects without colors like Sounds do not have palette generator. We will use "Classic Colors" as an example.
+Instead of randomly assigning generated colors, the new version intelligently adapts the palette to the currently opened aspect. This produces more balanced and visually coherent results.
 
-### 2. Adjust the colors as you want.
+---
+
+# Effects System
+
+You can apply effects to:
+- The current palette  
+- A newly generated palette  
+
+This feature is also available in WallStudio:
+https://github.com/Abdelrhman-AK/WinPaletter/wiki/WallStudio
+
+## Supported Effects
+
+| Effect | Description |
+|--------|-------------|
+| **macOS Semantic** | Reorganizes and quantizes the palette to follow macOS-style semantic color grouping (background, accent, control, warning, etc.), producing a clean and system-consistent look. |
+| **Material Design Expressive 3** | Applies the 2025 expressive variant of Material Design 3, generating dynamic, tone-balanced accent sets with richer contrast and adaptive color relationships. |
+| **Material Design** | Maps the palette to Android Material Design principles, creating structured primary, secondary, and surface tones with balanced light/dark harmony. |
+| **2016** | Simulates a nostalgic mid-2010s photo filter with slightly boosted contrast and subtle tonal warmth. |
+| **Metro** | Quantizes the palette to match the flat, bold, high-contrast Metro UI style. |
+| **Frutiger Aero** | Applies glossy, soft-gradient-inspired tones associated with early Windows Vista/7 aesthetics. |
+| **256 Colors** | Reduces the palette to a classic 256-color limit for a retro or constrained-color appearance. |
+| **Web Safe** | Snaps each color to the nearest web-safe value for improved compatibility across limited color environments. |
+| **Monochrome** | Converts the palette strictly to pure black and white without gradients. |
+| **Posterize** | Reduces color depth into distinct tonal blocks for a stylized, graphic-art effect. |
+| **Hard Light** | Simulates strong contrast blending, increasing intensity between highlights and shadows. |
+| **Soft Light** | Applies gentle blending that smooths transitions and reduces harsh contrast. |
+| **Vibrance** | Boosts muted colors while protecting already saturated tones. |
+| **Highlight Tint** | Adds a selected tint primarily to bright areas. |
+| **Shadow Tint** | Applies color emphasis to darker regions. |
+| **Blend** | Mixes the entire palette with a specified color for controlled color biasing. |
+| **Glow Boost** | Enhances luminosity in bright regions for a more radiant look. |
+| **X-Ray** | Produces a cool bluish glow with partial inversion for a futuristic appearance. |
+| **Infrared** | Swaps red and green tonal relationships to mimic infrared-style imagery. |
+| **Thermal Vision** | Remaps brightness values to heat-map colors (blue → red → white). |
+| **Underwater** | Applies a blue-green overlay with softened contrast. |
+| **Fog (Haze)** | Blends the palette with white to simulate misty lighting. |
+| **Matte** | Flattens contrast and reduces shine for a cinematic matte appearance. |
+| **Faded** | Lowers contrast and slightly desaturates colors for an aged look. |
+| **Pop Art** | Intensifies saturation and contrast for bold, eye-catching visuals. |
+| **Pastel** | Softens saturation and increases lightness for gentle, airy tones. |
+| **Noir** | Converts to high-contrast black and white with deep shadows. |
+| **Vintage (Retro)** | Applies sepia-like warmth with reduced contrast to simulate aged film. |
+| **Filmic (Cinematic Tone)** | Balances cool shadows with warm highlights for cinematic color grading. |
+| **Night (Moonlight)** | Adds a cool, slightly desaturated blue tone to mimic nighttime lighting. |
+| **Sunset (Golden Hour)** | Introduces warm orange and amber tones resembling late afternoon sunlight. |
+| **Hot** | Shifts the palette toward warmer red and orange hues. |
+| **Cool** | Shifts the palette toward cooler blue tones. |
+| **Saturate** | Adjusts overall color intensity while preserving hue relationships. |
+| **Hue Rotation** | Rotates all hues along the color wheel while maintaining tonal balance. |
+| **Sepia** | Applies a warm brown vintage tint across the palette. |
+| **Grayscale** | Removes color information while preserving luminance. |
+| **Invert** | Reverses RGB values to produce complementary colors. |
+| **Lighten** | Raises overall brightness while preserving color relationships. |
+| **Darken** | Lowers overall brightness for a deeper theme. |
+| **Brightness** | Adjusts global luminance without significantly altering hue or saturation. |
+| **Reverse** | Swaps RGB channel order (RGB ↔ BGR), resulting in alternative color mapping. |
+
+---
+
+# How to Generate a Palette (1.0.9.8+)
+
+## 1. Open a Color-Based Aspect
+
+Open any aspect that contains colors.  
+For example, open **Classic Colors**.
+
+Aspects like Sounds do not support palette generation.
+
+---
+
+## 2. Adjust Base Colors (Optional)
+
+Modify the current colors as desired.
 
 ![Starting](Assets/PaletteGenerator/Starting.png)
 
-### 3. Press on `Generate a palette`
+---
+
+## 3. Click “Generate a palette”
 
 ![GenButton](Assets/PaletteGenerator/GenButton.png)
 
-### 4. You will find 3 ways to generate a palette, choose one of them
+---
+
+## 4. Choose a Generation Mode
+
+You will see three available modes:
 
 ![3Modes](Assets/PaletteGenerator/3Modes.png)
 
-#### 1. Current preferences:
-- The generated palette is exactly your palette in the open aspect (for current example, the palette is the open classic colors palette)
-- You can manipulate it by effects (will be discussed later on)
+---
+
+### Mode 1 — Current Preferences
 
 ![CurrentPreferences](Assets/PaletteGenerator/CurrentPreferences.png)
 
-#### 2. Colors:
-
-- Press on **`+`** button to add a color
-
-![Colors_Add](Assets/PaletteGenerator/Colors_Add.png)
-
-- You can right click a color to remove it.
-- Click on a color to edit it.
-- You can see here adding one color only created a variation of colors inside the generated palette.
-- You can manipulate it by effects (will be discussed later on)
-
-![Colors_Generated](Assets/PaletteGenerator/Colors_Generated.png)
-
-#### 3. Image:
-
-![Image_Generated](Assets/PaletteGenerator/Image_Generated.png)
-
-- You can use an image from your choice, current wallpaper or the wallpaper used in current theme.
-- You can manipulate it by effects (will be discussed later on)
-
-### 5. Apply an effect to your palette (Optional)
-
-1. Enable the toggle
-
-![Effects_Enable](Assets/PaletteGenerator/Effects_Enable.png)
-
-2. Enable an effect, or multiple effects at the same time.
-   - This is an example of 2016-effect and how it did manipulate classic colors palette
-   -  | Before | After |
-	  | ------ | ----- |
-	  | ![Starting](Assets/PaletteGenerator/Starting.png) | ![Effects_2016](Assets/PaletteGenerator/Effects_2016.png) |
-   - In case you want to uncheck all effect and start from init, press on `Uncheck all effects` button.
-
-	
-### 6. Review your palette (Optional)
-- Check `Show me the generated palette` option
-
-![ShowPalette](Assets/PaletteGenerator/ShowPalette.png)
-
-### 7. Finalizing
-
-- Press `OK` if you want the generated palette
-- Press `Cancel` if you do not want it and want to revert back to previous palette.
-
-![Finalizing](Assets/PaletteGenerator/Finalizing.png)
+- Uses the current palette of the opened aspect.
+- Useful if you want to refine or enhance your existing setup.
+- Effects can be applied afterward.
 
 ---
 
+### Mode 2 — Colors
 
-# Palette generator for older WinPaletter versions `obsolete`
+Generate a palette from one or multiple custom colors.
 
-## 1. Generate a Palette from an Image
+#### Add Colors
 
-### 1. Click the Toolbar Button
+Click the **`+`** button:
+
+![Colors_Add](Assets/PaletteGenerator/Colors_Add.png)
+
+- Right-click a color to remove it.
+- Click a color to edit it.
+- Even a single color can generate multiple harmonious shades automatically.
+
+Example result:
+
+![Colors_Generated](Assets/PaletteGenerator/Colors_Generated.png)
+
+Effects can be applied afterward.
+
+---
+
+### Mode 3 — Image
+
+Generate a palette from:
+- Any image
+- Your current wallpaper
+- The wallpaper used in the current theme
+
+![Image_Generated](Assets/PaletteGenerator/Image_Generated.png)
+
+The generator extracts dominant and complementary tones automatically.
+
+Effects can be applied afterward.
+
+---
+
+# Applying Effects (Optional)
+
+## 1. Enable Effects
+
+![Effects_Enable](Assets/PaletteGenerator/Effects_Enable.png)
+
+## 2. Select One or Multiple Effects
+
+You can stack multiple effects for advanced styling.
+
+Example using the **2016** effect:
+
+| Before | After |
+|--------|--------|
+| ![Starting](Assets/PaletteGenerator/Starting.png) | ![Effects_2016](Assets/PaletteGenerator/Effects_2016.png) |
+
+To reset everything, click **Uncheck all effects**.
+
+---
+
+# Reviewing the Palette (Optional)
+
+Enable **`Show me the generated palette`** to preview all colors:
+
+![ShowPalette](Assets/PaletteGenerator/ShowPalette.png)
+
+---
+
+# Finalizing
+
+![Finalizing](Assets/PaletteGenerator/Finalizing.png)
+
+- Click **`OK`** to apply the generated palette.
+- Click **`Cancel`** to revert to your previous palette.
+
+---
+
+# Palette Generator (Older Versions – Obsolete)
+
+The following section documents the legacy palette generator system used before version `1.0.9.8`.
+
+---
+
+# 1. Generate a Palette from an Image (Old Method)
+
+### Step 1 — Open the Toolbar
 
 ![Toolbar Button](Assets/PaletteGenerator/Old/0.png)
 
-### 2. Select "Generate a palette from an image"
+### Step 2 — Select “Generate a palette from an image”
 
 ![Generate from Image](Assets/PaletteGenerator/Old/1_0.png)
 
-### 3. Choose Image Source
+### Step 3 — Choose Image Source
 
-You can use your current wallpaper or pick any image from your device.
+Use:
+- Current wallpaper
+- Any image from your device
 
 ![Choose Image](Assets/PaletteGenerator/Old/2_0.png)
 
-### 4. Adjust Options
+### Step 4 — Adjust Options
 
-Customize the maximum number of colors, quality, and whether to ignore white colors.
+Control:
+- Maximum number of colors
+- Extraction quality
+- Whether to ignore white tones
 
 ![Options](Assets/PaletteGenerator/Old/2_1.png)
 
-### 5. Tune Color Degrees
+### Step 5 — Tune Color Degrees
 
-Adjust color degrees if you need to improve accessibility with your current Windows appearance.
+Adjust color strength to improve readability or accessibility.
 
 ![Color Degrees](Assets/PaletteGenerator/Old/2_2.png)
 
-### 6. View the Generated Palette
-
-See the palette created from your selected image.
+### Step 6 — View Generated Palette
 
 ![Palette Result](Assets/PaletteGenerator/Old/2_3.png)
 
-### 7. Apply the Palette
+### Step 7 — Distribute Palette (Randomly)
 
-You can randomly assign the generated palette to your Windows colors, as shown below:
+Older versions randomly assigned colors:
 
 ![Distribute Palette](Assets/PaletteGenerator/Old/2_4.png)
 
 ![Distribute Palette Example](Assets/PaletteGenerator/Old/2_6.png)
 
-### 8. Action Buttons
+### Step 8 — Confirm
 
 ![Action Buttons](Assets/PaletteGenerator/Old/2_5.png)
 
-- **Done**: Close the window and keep the new palette.
-- **Cancel**: Close the window and restore your previous palette.
+- **`Done`** keeps the new palette.
+- **`Cancel`** restores the previous palette.
 
 ---
 
-## 2. Generate a Palette from a Color
+# 2. Generate a Palette from a Color (Old Method)
 
-### 1. Click the Toolbar Button
+### Step 1 — Open Toolbar
 
 ![Toolbar Button](Assets/PaletteGenerator/Old/0.png)
 
-### 2. Select "Generate a palette from a color"
+### Step 2 — Select “Generate a palette from a color”
 
 ![Generate from Color](Assets/PaletteGenerator/Old/1_1.png)
 
-### 3. Choose Your Color and Settings
+### Step 3 — Choose Base Color
 
-Pick your base color, set the minimum number of colors, and choose whether to include inverted shades for more variety.
+Select:
+- A main color
+- Minimum number of generated colors
+- Optional inverted shades
 
 ![Choose Color](Assets/PaletteGenerator/Old/3_0.png)
 
-### 4. Tune Color Degrees
+### Step 4 — Tune Color Degrees
 
-Adjust color degrees if you need to improve accessibility with your current Windows appearance.
+Adjust intensity for better balance.
 
 ![Color Degrees](Assets/PaletteGenerator/Old/3_1.png)
 
-### 5. View the Generated Palette
-
-See the palette created from your selected color.
+### Step 5 — View Result
 
 ![Palette Result](Assets/PaletteGenerator/Old/3_2.png)
 
-### 6. Apply the Palette
-
-You can randomly assign the generated palette to your Windows colors, as shown below:
+### Step 6 — Random Distribution
 
 ![Distribute Palette](Assets/PaletteGenerator/Old/3_3.png)
 
 ![Distribute Palette Example](Assets/PaletteGenerator/Old/3_4.png)
 
-### 7. Action Buttons
+### Step 7 — Confirm
 
 ![Action Buttons](Assets/PaletteGenerator/Old/2_5.png)
 
-- **Done**: Close the window and keep the new palette.
-- **Cancel**: Close the window and restore your previous palette.
+- **`Done`** keeps changes.
+- **`Cancel`** restores previous colors.
+
+---
+
+The new Palette Generator provides more intelligent color distribution, multi-source input flexibility, and a powerful effects engine, making it significantly more consistent and predictable than older versions.

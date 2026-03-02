@@ -1,146 +1,208 @@
-﻿## WinPaletter WallStudio
+﻿# WinPaletter WallStudio
 
-### It is a feature that generates a whole WinPaletter theme from an image from your choice.
+## Overview
 
-Elevate your desktop experience by personalizing it with a theme based on your most cherished image.  Using your wallpaper - whether a photo, art, or favorite image - WallStudio analyzes the image and extracts colors form it to create a full Windows theme. 
-  
-How do you do it? 
-- Choose your image - simply choose a wallpaper or an image that inspires you 
-- Preview your colors - see how WallStudio interprets the tones in your selected image 
-- Let WallStudio create your new desktop style automatically
+**WallStudio** is a built-in feature that creates a complete WinPaletter theme from any image you choose.
 
-Entirely Offline - Everything happens on your machine. WallStudio does not use the internet or rely on cloud services, or AI for everything it uses is on your machine. Everything runs quickly, efficiently, and under your control. 
- 
-With WallStudio, your wallpaper is more than your desktop's background - it's the foundation for how your desktop will look and feel.
+Select a wallpaper, photo, or artwork, and WallStudio will analyze it, extract dominant and complementary colors, then generate a full Windows theme based on that palette.
 
-## 1. Starting
+Everything runs locally on your machine. No internet connection, cloud services, or external AI are used. The entire process is offline, fast, and fully under your control.
 
-- Press on this button in main form
+With WallStudio, your wallpaper becomes the foundation of your entire desktop appearance.
+
+---
+
+# 1. Starting
+
+Click the WallStudio button from the main window:
 
 ![MainFormButton](Assets/WallStudio/MainFormButton.png)
 
-- You will find these two options:
+You will see two starting options:
 
 ![ThemeBase](Assets/WallStudio/ThemeBase.png)
 
-- Start from scratch is recommended; the generated theme will be manipulated from a base that is the default Windows theme.
-- Start will current theme; it will take the current theme as a base, but you might need to adjust the theme before starting for variant shades (if you need so).
+### Start from scratch (Recommended)
+Uses the default Windows theme as the base.  
+This ensures a clean and predictable foundation.
 
-- Click on `Next →`
+### Start from current theme
+Uses your current theme as the base.  
+If you choose this option, you may want to fine-tune your existing theme first, especially if you need specific shade variations.
 
-## 2. Preferences
+Click **`Next →`** to continue.
+
+---
+
+# 2. Preferences
 
 ![Preferences](Assets/WallStudio/Preferences.png)
 
-- You can choose either an image, current wallpaper or the default Windows Wallaper.
-- There are advanced options to tune the generated palette.
-	- Change lock screen image, and there is an option to include its colors in the generated palette
-	- You can also choose either an image, current wallpaper or the default Windows Wallaper.
-	
-	![LockScreen](Assets/WallStudio/LockScreen.png)
+### Image Source
 
-	- You can rely on a single accent color if the image has multiple colors varieties and you want WallStudio to base all accent colors on the most dominant color from your image. It's a harmonious, minimalist look. Leave it unchecked for a full palette of complementary colors for a richer, more varied theme.
+Choose one of the following:
+- A custom image  
+- Your current wallpaper  
+- The default Windows wallpaper  
 
-	![SingleAccent](Assets/WallStudio/SingleAccent.png)
+### Advanced Options
 
-	- You can change how WallStudio generates a palette. WinPaletter WallStudio can use another method for nearing the palette generated to the base theme (in case you do not like current colors nearing.)
+#### Lock Screen Integration
 
-	![AltNearing](Assets/WallStudio/AltNearing.png)
+You can:
+- Change the lock screen image  
+- Include its colors in the generated palette  
 
-- Finally, click on `Next →` and wait until WallStudio generates the palette.
+![LockScreen](Assets/WallStudio/LockScreen.png)
 
-## 3. Generated Palette
+#### Single Accent Mode
 
-- It is a preview only for the generated palette
+If your image contains many color variations but you prefer a minimal, harmonious style, enable this option.
+
+WallStudio will:
+- Extract the most dominant color  
+- Generate all accent shades from that single color  
+
+If disabled, a broader complementary palette will be generated.
+
+![SingleAccent](Assets/WallStudio/SingleAccent.png)
+
+#### Alternative Palette Nearing
+
+WallStudio can use an alternative method to adjust the generated palette toward the selected base theme.  
+This is useful if you are not satisfied with how colors are blended or adapted.
+
+![AltNearing](Assets/WallStudio/AltNearing.png)
+
+After configuring your preferences, click **`Next →`** and wait while the palette is generated.
+
+---
+
+# 3. Generated Palette
+
+This screen displays a preview of the generated color palette.
 
 ![GeneratedPalette](Assets/WallStudio/GeneratedPalette.png)
 
-## 4. Preview
+This is a preview only. No changes are applied yet.
 
-- It will show you an approximate preview to how the generated palette is neared and applied to base theme.
+---
 
-![Preview](Assets/WallStudio/Preview0.png) ![Preview](Assets/WallStudio/Preview1.png) ![Preview](Assets/WallStudio/Preview2.png) ![Preview](Assets/WallStudio/Preview3.png)
+# 4. Preview
 
-## 5. Effects (Optional)
+Here you can see an approximate preview of how the generated palette is adapted and applied to the base theme.
 
-- You can manipulate the generated palette by various effects.
-- It is an optional option, you will see it here and in [Palette Generator](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Palette-generator)
-- This is a list of effects used, with their explanation:
+![Preview](Assets/WallStudio/Preview0.png)  
+![Preview](Assets/WallStudio/Preview1.png)  
+![Preview](Assets/WallStudio/Preview2.png)  
+![Preview](Assets/WallStudio/Preview3.png)
 
-| Effect | Explanation |
-| ------ | ----------- |
-| **macOS Semantic** | Applies macOS Semantic palette quantization |
-| **Material Design Expressive 3** | Applies Android Material Design Expressive 3 (2025) palette quantization |
-| **Material Design** | Applies Android Material Design palette quantization |
-| **2016** | Applies a vintage 2016-style photo filter |
-| **Metro** | Applies Metro UI palette quantization |
-| **Frutiger Aero** | Applies Frutiger Aero palette quantization |
-| **256 Colors** | Reduces palette to 256-color palette |
-| **Web Safe** | Maps palette to nearest web-safe color |
-| **Monochrome** | Pure black and white without gradients |
-| **Posterize** | Reduces color palette for stylized look |
-| **Hard Light** | Strong, high-contrast blending simulation |
-| **Soft Light** | Applies a soft-light blending simulation |
-| **Vibrance** | Enhances muted colors without oversaturating vivid ones |
-| **Highlight Tint** | Colorizes bright areas selectively |
-| **Shadow Tint** | Colorizes dark areas selectively |
-| **Blend** | Blends palette colors with a specified color |
-| **Glow Boost** | Brighter and more luminous highlights |
-| **X-Ray** | Cool bluish glow with inverted details |
-| **Infrared** | Red-green inversion for infrared look |
-| **Thermal Vision** | Maps brightness to heat colors (blue→red→white) |
-| **Underwater** | Applies blue-green filter and reduced contrast |
-| **Fog (Haze)** | Simulates fog by blending with white |
-| **Matte** | Flat, soft contrast for cinematic matte tone |
-| **Faded** | Faded look by lowering contrast |
-| **Pop Art** | Vivid colors and extreme contrast |
-| **Pastel** | Soft, light, and low contrast tones |
-| **Noir** | High contrast black and white look |
-| **Vintage (Retro)** | Sepia blend with faded contrast |
-| **Filmic (Cinematic Tone)** | Balancing cool shadows and warm highlights for cinematic depth |
-| **Night (Moonlight)** | Adds bluish desaturated moonlight tone |
-| **Sunset (Golden Hour)** | Adds warm orange glow for sunset effect |
-| **Hot** | Adds a warm red tint |
-| **Cool** | Adds a cool blue tint |
-| **Saturate** | Boosts or reduces saturation |
-| **Hue Rotation** | Rotates hue angle on the color wheel |
-| **Sepia** | Applies a warm brown vintage tone |
-| **Grayscale** | Converts to grayscale tones |
-| **Invert** | Inverts RGB channels |
-| **Lighten** | Lightens the palette |
-| **Darken** | Darkens the palette |
-| **Brightness** | Adjusts overall brightness |
-| **Reverse** | Reverses RGB order (swaps channels RGB ↔ BGR) |
+This helps you evaluate the overall look before proceeding.
 
-1. Enable the toggle
+---
+
+# 5. Effects (Optional)
+
+You can further modify the generated palette using visual effects.
+
+This section is optional and also available in the Palette Generator:  
+https://github.com/Abdelrhman-AK/WinPaletter/wiki/Palette-generator
+
+Below is a list of available effects:
+
+| Effect | Description |
+|--------|-------------|
+| **macOS Semantic** | Reorganizes and quantizes the palette to follow macOS-style semantic color grouping (background, accent, control, warning, etc.), producing a clean and system-consistent look similar to Apple environments. |
+| **Material Design Expressive 3** | Applies the 2025 expressive variant of Material Design 3, generating dynamic, tone-balanced accent sets with richer contrast and more vibrant adaptive color relationships. |
+| **Material Design** | Maps the palette to Android Material Design principles, creating structured primary, secondary, and surface tones with balanced light/dark harmony. |
+| **2016** | Simulates a nostalgic mid-2010s photo filter with slightly boosted contrast and subtle tonal warmth, reminiscent of older social media aesthetics. |
+| **Metro** | Quantizes the palette to match the flat, bold, high-contrast style of classic Metro UI, emphasizing clarity and strong accent colors. |
+| **Frutiger Aero** | Applies glossy, soft-gradient-inspired tones associated with early Windows Vista/7 aesthetics, favoring vibrant blues and luminous highlights. |
+| **256 Colors** | Reduces the palette to a classic 256-color limit, creating a retro or constrained-color appearance. Useful for stylistic minimalism or compatibility testing. |
+| **Web Safe** | Snaps each color to the nearest web-safe value to ensure better consistency across older displays and limited color environments. |
+| **Monochrome** | Converts the palette strictly to black and white tones without gradients, resulting in a high-clarity, accessibility-focused theme. |
+| **Posterize** | Reduces color depth into distinct blocks, producing a stylized, graphic-art effect with sharper tonal separation. |
+| **Hard Light** | Simulates strong contrast blending, increasing intensity between highlights and shadows for a dramatic, punchy appearance. |
+| **Soft Light** | Applies gentle blending that smooths transitions and reduces harsh contrast, creating a subtle and polished finish. |
+| **Vibrance** | Boosts muted colors while protecting already saturated tones, enhancing richness without oversaturation. |
+| **Highlight Tint** | Adds a selected tint primarily to bright areas, subtly shifting highlights without affecting shadows significantly. |
+| **Shadow Tint** | Applies color emphasis to darker regions, enriching depth and giving shadows a stylized tone. |
+| **Blend** | Mixes the entire palette with a specified color, allowing controlled color biasing toward warm, cool, or branded tones. |
+| **Glow Boost** | Enhances luminosity in bright regions, making the theme appear more radiant and vivid. |
+| **X-Ray** | Produces a cool, bluish glow with partial inversion, giving a futuristic diagnostic-like visual effect. |
+| **Infrared** | Swaps red and green tonal relationships to mimic infrared-style imagery with surreal color transitions. |
+| **Thermal Vision** | Remaps brightness values to heat-map colors (blue → red → white), creating a temperature-visualization style effect. |
+| **Underwater** | Applies a blue-green overlay with softened contrast to simulate submerged lighting conditions. |
+| **Fog (Haze)** | Blends the palette with white, reducing contrast and simulating misty or foggy environmental lighting. |
+| **Matte** | Flattens contrast and reduces shine for a cinematic matte appearance with soft tonal transitions. |
+| **Faded** | Lowers contrast and slightly desaturates colors to create an aged or washed-out visual style. |
+| **Pop Art** | Intensifies saturation and contrast dramatically for bold, eye-catching, graphic-style visuals. |
+| **Pastel** | Softens saturation and increases lightness, producing gentle, airy tones suitable for minimal and calming themes. |
+| **Noir** | Converts to high-contrast black and white with deep shadows and bright highlights for a dramatic monochrome effect. |
+| **Vintage (Retro)** | Applies sepia-like warmth with reduced contrast to simulate aged photographic film aesthetics. |
+| **Filmic (Cinematic Tone)** | Balances cool shadows with warm highlights to create depth and cinematic color grading similar to modern films. |
+| **Night (Moonlight)** | Adds a cool, slightly desaturated blue tone to mimic nighttime lighting conditions. |
+| **Sunset (Golden Hour)** | Introduces warm orange and amber tones resembling late afternoon sunlight. |
+| **Hot** | Shifts the palette toward warmer red and orange hues, increasing perceived warmth and intensity. |
+| **Cool** | Shifts the palette toward cooler blue tones, creating a calmer and more technical atmosphere. |
+| **Saturate** | Increases or decreases overall color intensity while preserving hue relationships. |
+| **Hue Rotation** | Rotates all hues along the color wheel, transforming the overall color identity while maintaining tonal balance. |
+| **Sepia** | Applies a brownish vintage tint across the palette, resembling aged paper or old photographs. |
+| **Grayscale** | Removes color information while preserving luminance, converting the theme into shades of gray. |
+| **Invert** | Reverses RGB values, producing complementary colors and a negative-image appearance. |
+| **Lighten** | Raises overall brightness while attempting to preserve color relationships. |
+| **Darken** | Lowers overall brightness to produce a deeper, more subdued theme. |
+| **Brightness** | Adjusts global luminance up or down without significantly altering hue or saturation. |
+| **Reverse** | Swaps RGB channel order (RGB ↔ BGR), resulting in unexpected but sometimes stylistically interesting color shifts. |
+
+### How to Use Effects
+
+1. Enable the effects toggle:
 
 ![EffectsChecked](Assets/WallStudio/EffectsChecked.png)
 
-2. Enable an effect, or multiple effects at the same time.
-   - This is an example of some effect and how it did manipulate the generated palette
-    
-	  | No effect | Hot effect | Cool effect | Both hot and cool effects |
-	  | --------- | ---------- | ----------- | ------------------------- |
-	  | ![Effect_No](Assets/WallStudio/Effect_No.png) | ![Hot](Assets/WallStudio/Effect_Hot.png) | ![Cool](Assets/WallStudio/Effect_Cool.png) | ![Both](Assets/WallStudio/Effect_HotCool.png) |
-   - In case you want to uncheck all effect and start from init, press on `Uncheck all effects` button.
+2. Select one or multiple effects.
 
-3. Click on `Next →`
+Example comparison:
 
-## 6. Revision
+| No effect | Hot | Cool | Hot + Cool |
+|-----------|-----|------|------------|
+| ![Effect_No](Assets/WallStudio/Effect_No.png) | ![Hot](Assets/WallStudio/Effect_Hot.png) | ![Cool](Assets/WallStudio/Effect_Cool.png) | ![Both](Assets/WallStudio/Effect_HotCool.png) |
 
-- Check\Uncheck what you want to apply\dismiss for the generated aspects, to avoid accidental actions
-- Click on `Next →`
+To reset everything, click **Uncheck all effects**.
+
+3. Click **`Next →`** to continue.
+
+---
+
+# 6. Revision
+
+Review all generated aspects before applying them.
+
+You can check or uncheck items to prevent unwanted changes.
 
 ![Review](Assets/WallStudio/Review.png)
 
-## 7. Finalizing
+Click **`Next →`** to proceed.
+
+---
+
+# 7. Finalizing
 
 ![Finalizing](Assets/WallStudio/Finalizing.png)
 
-- Check "Load this theme and apply it" for instant application when you click on `Finish →`
-- Check "Only load this theme" if you want to tune more colors when WallStudio closes, by opening aspects and continue modifications.
-- Check "Save this theme as a file" if you want just to save the file and open the theme later.
-- Finally, click on `Finish →` to do the choosen action.
+Choose one of the following options:
 
-> [!IMPORTANT]
-> After finishing, you may need to readjust the theme to improve appearance and accessibility.
+- **Load this theme and apply it**  
+  Applies the theme immediately after finishing.
+
+- **Only load this theme**  
+  Opens the theme in WinPaletter for further manual adjustments.
+
+- **Save this theme as a file**  
+  Saves the theme without loading or applying it.
+
+Click **`Finish →`** to complete the selected action.
+
+> [!Important]  
+> After generation, you may want to fine-tune certain elements to improve accessibility or visual balance.
