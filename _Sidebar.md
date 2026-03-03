@@ -39,8 +39,9 @@
 
 ## GitHub Manager (Within WinPaletter)
 - [Introduction](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager-Introduction)
-- [Sign in\out GitHub using WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Sign-Up-GitHub)
+- [Sign in\out GitHub using WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Sign-Up)
 - [Use GitHub manager to manage and upload themes](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager)
+- [GitHub Manager and security analysis](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager-And-Security)
 
 ## Important WinPaletter settings
 

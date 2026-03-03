@@ -6,9 +6,13 @@
 > Before using the WinPaletter GitHub Manager for the first time, you must read the following documentation if you have not already reviewed the introduction and sign-in guide:
 >
 > - [GitHub Manager – Introduction](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager-Introduction)  
-> - [Sign in / Sign out with GitHub using WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Sign-Up-GitHub)
+> - [Sign in / Sign out with GitHub using WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Sign-Up)
+> - [GitHub Manager and security analysis](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager-And-Security)
 >
 > These guides explain the setup process and authentication requirements before you proceed.
+
+> [!WARNING]
+> **Do not use unofficial builds.** Some "cracked" versions appear on GitHub. WinPaletter is completely **free** and does **not require a paid license**. With GitHub integration for uploading and managing themes directly in the app, always use the **official build** for your safety.
 
 > [!WARNING]
 > The GitHub Manager feature is highly experimental.
@@ -33,6 +37,31 @@ It allows users to:
 - Create and manage branches for theme development.
 - Upload, modify, and organize theme files inside an Explorer-style interface.
 - Submit themes for review through automated Pull Requests, to be available for everyone using WinPaletter.
+
+---
+
+## GitHub Manager – Technical Limitations
+
+> [!WARNING]
+> The GitHub integration uses the official C# client library (Octokit) to communicate with GitHub APIs. All operations depend on API requests, so they are subject to GitHub rate limiting rules.
+>
+> Rate limits vary based on authentication method, permissions, and the number of requests triggered during bulk operations such as sync, upload, delete, or repository scanning. These actions often generate multiple API calls, which can quickly exhaust the allowed quota and cause temporary throttling or request failures.
+>
+> This limitation comes from GitHub’s platform restrictions, not the application itself.
+>
+> When rate limits are reached, the application detects the restriction and clearly shows when it is safe to retry.
+
+---
+
+> [!WARNING]
+> Accurate progress tracking for file operations is difficult because:
+>
+> - Operations are executed through multiple API calls.
+> - Some processes complete asynchronously on GitHub’s side.
+> - The API does not always provide granular status updates.
+> - Batch tasks may partially complete before failing.
+>
+> As a result, progress indicators represent estimated progress rather than the exact backend state.
 
 ---
 
@@ -99,9 +128,9 @@ If the repository has not been forked yet:
 - Click the **Fork** button to create your own copy of the WinPaletter Store repository on GitHub.
 - Wait until the forking process completes and the branches are loaded.
 
-![Instructions](Assets/GitHubMgr/Instructions.png)  
-
 ### What the Instructions Screen Means
+
+![Instructions](Assets/GitHubMgr/Instructions.png)  
 
 The instructions screen explains the initial setup process:
 
@@ -109,6 +138,7 @@ The instructions screen explains the initial setup process:
 - If no fork exists, a **Fork** button will appear to create one automatically.
 - After forking, the application retrieves branch information from your repository.
 - If a fork already exists, loading skips the fork step and proceeds directly to branch management.
+- Technical Limitations: [discussed above](#github-manager--technical-limitations)
 
 ![Fork](Assets/GitHubMgr/Fork.png)
 

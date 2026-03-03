@@ -5,6 +5,9 @@ WinPaletter allows you to connect your GitHub account to unlock advanced store a
 ---
 
 > [!WARNING]
+> **Do not use unofficial builds.** Some "cracked" versions appear on GitHub. WinPaletter is completely **free** and does **not require a paid license**. With GitHub integration for uploading and managing themes directly in the app, always use the **official build** for your safety.
+
+> [!WARNING]
 > The GitHub Manager feature is highly experimental.
 >
 > You may encounter bugs, unexpected behavior, or errors during usage.

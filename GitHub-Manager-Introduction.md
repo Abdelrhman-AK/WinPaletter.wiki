@@ -5,6 +5,9 @@ It replaces the older, complex theme publishing workflow and makes managing and 
 ---
 
 > [!WARNING]
+> **Do not use unofficial builds.** Some "cracked" versions appear on GitHub. WinPaletter is completely **free** and does **not require a paid license**. With GitHub integration for uploading and managing themes directly in the app, always use the **official build** for your safety.
+
+> [!WARNING]
 > The GitHub Manager feature is highly experimental.
 >
 > You may encounter bugs, unexpected behavior, or errors during usage.
@@ -38,6 +41,7 @@ It focuses on giving you full control over your own theme collection.
 > - It does not access unrelated repositories or private data without your permission.
 > - If you have any concerns about this, consider using a separate, empty GitHub account specifically for managing your themes.
 > - WinPaletter is open-source, so developers can review the GitHub integration implementation and verify how authentication and repository operations are handled.
+> - See also: [GitHub Manager and security analysis](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager-And-Security)
 
 ---
 
