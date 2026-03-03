@@ -32,7 +32,7 @@ You can configure WinPaletter to **automate patching** or **restore defaults**.
 
 ![PE Patching Settings](Assets/Settings/PE_1.png?raw=true)
 
-> [!INFO]
+> [!IMPORTANT]
 > Use this setting **only if you are confident** in which PE files WinPaletter should patch automatically. Skipping confirmation may modify critical system files without warning.
 
 ---

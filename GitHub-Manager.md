@@ -43,15 +43,13 @@ It allows users to:
 ## GitHub Manager – Technical Limitations
 
 > [!WARNING]
-> The GitHub integration uses the official C# client library (Octokit) to communicate with GitHub APIs. All operations depend on API requests, so they are subject to GitHub rate limiting rules.
+> The GitHub integration uses the official `C#` client library (Octokit) to communicate with GitHub APIs. All operations depend on API requests, so they are subject to GitHub rate limiting rules.
 >
 > Rate limits vary based on authentication method, permissions, and the number of requests triggered during bulk operations such as sync, upload, delete, or repository scanning. These actions often generate multiple API calls, which can quickly exhaust the allowed quota and cause temporary throttling or request failures.
 >
 > This limitation comes from GitHub’s platform restrictions, not the application itself.
 >
 > When rate limits are reached, the application detects the restriction and clearly shows when it is safe to retry.
-
----
 
 > [!WARNING]
 > Accurate progress tracking for file operations is difficult because:
@@ -170,16 +168,16 @@ Once loading finishes — either after forking or if a fork already exists — t
 
 ## 6. Branches Legends
 
-| Legend | Description |
-|--------|------------|
-| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Protected_Updated.png) | Protected branch that is synchronized with or ahead of `main` |
-| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Protected_Unupdated.png) | Protected branch where `main` is ahead |
-| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Verified_Protected_Updated.png) | Verified by GitHub, protected, and synchronized with or ahead of `main` |
-| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Verified_Protected_Unupdated.png) | Verified by GitHub, protected, but not synchronized (`main` is ahead) |
-| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Unprotected_Updated.png) | Unprotected branch that is synchronized with or ahead of `main` |
-| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Unprotected_Unupdated.png) | Unprotected branch where `main` is ahead |
-| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Verified_Unprotected_Updated.png) | Verified by GitHub, unprotected, and synchronized with or ahead of `main` |
-| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Verified_Unprotected_Unupdated.png) | Verified by GitHub, unprotected, but not synchronized (`main` is ahead) |
+| Legend | Description | Accessibility |
+|--------|-------------| ------------- |
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Protected_Updated.png) | Protected branch that is synchronized with or ahead of `main` | Not accessible |
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Protected_Unupdated.png) | Protected branch where `main` is ahead | Not accessible |
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Verified_Protected_Updated.png) | Verified by GitHub, protected, and synchronized with or ahead of `main` | Not accessible |
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Verified_Protected_Unupdated.png) | Verified by GitHub, protected, but not synchronized (`main` is ahead) | Not accessible |
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Unprotected_Updated.png) | Unprotected branch that is synchronized with or ahead of `main` | Accessible by a `double-click` |
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Unprotected_Unupdated.png) | Unprotected branch where `main` is ahead | Accessible by a `double-click` |
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Verified_Unprotected_Updated.png) | Verified by GitHub, unprotected, and synchronized with or ahead of `main` | Accessible by a `double-click` |
+| ![L](Assets/GitHubMgr/BranchesLegends/Branch_Verified_Unprotected_Unupdated.png) | Verified by GitHub, unprotected, but not synchronized (`main` is ahead) | Accessible by a `double-click` |
 
 > [!IMPORTANT]
 > - Protected branches prevent force pushes and deletion, and can enforce pull request reviews.  
@@ -454,3 +452,11 @@ GitHub Manager provides a controlled workflow for theme publication:
 5. Upload themes and organize content inside your branch.
 6. Submit a Pull Request for approval.
 7. After approval, delete the branch and start a new session for future uploads.
+
+---
+
+## See Also
+
+- [Introduction](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager-Introduction)
+- [Sign in\out GitHub using WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Sign-Up)
+- [GitHub Manager and security analysis](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager-And-Security)

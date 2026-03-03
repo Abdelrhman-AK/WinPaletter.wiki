@@ -127,26 +127,7 @@ Full exception objects may still be logged where implemented.
 
 Security audit of `WinPaletter/GitHub/Core/` modules.
 
-
-## 1. Branch Module
-
-### Observations
-- Branch APIs:
-  - Create
-  - Delete
-  - Rename
-  - Protect
-- Branch names are inserted into API refs (`heads/{branchName}`)
-
-### Risk
-- Branch name input not always enforced at API boundaries
-
-### Recommendation
-Validate or sanitize branch names before sending to GitHub API.
-
----
-
-## 2. Cache Module
+## 1. Cache Module
 
 ### Security Status
 
@@ -163,7 +144,7 @@ No credential exposure detected.
 
 ---
 
-## 3. Entry Module
+## 2. Entry Module
 
 - Converts repository content into internal representation
 - No credential storage
@@ -173,7 +154,7 @@ Path values and metadata originate from API.
 
 ---
 
-## 4. Events Module
+## 3. Events Module
 
 - Token not passed to subscribers
 - Auth failure events expose only error messages
@@ -184,7 +165,7 @@ Security posture: safe regarding token exposure.
 
 ---
 
-## 5. FileSystem Module
+## 4. FileSystem Module
 
 ### Major Concern – Path Traversal
 
@@ -218,7 +199,7 @@ Applied to:
 
 ---
 
-## 6. GitHubAuth Module
+## 5. GitHubAuth Module
 
 Security measures confirmed:
 
@@ -227,11 +208,9 @@ Security measures confirmed:
 - Token not included in events
 - Logging excludes token
 
-Exception logging left unchanged intentionally.
-
 ---
 
-## 7. Helpers Module
+## 6. Helpers Module
 
 - Authorization exceptions only pass error message
 - Rate limit handling returns safe fallback values
@@ -239,7 +218,7 @@ Exception logging left unchanged intentionally.
 
 ---
 
-## 8. Navigation Module
+## 7. Navigation Module
 
 - Logs current path and search keywords
 - Uses safe name validation for rename
@@ -249,7 +228,7 @@ No token exposure detected.
 
 ---
 
-## 9. Repository Module
+## 8. Repository Module
 
 - Owner derived from authenticated user
 - Repository names logged
@@ -259,7 +238,7 @@ Security impact: Low.
 
 ---
 
-## 10. Virtual Repository Explorer
+## 9. Virtual Repository Explorer
 
 ### Path Handling
 
@@ -319,3 +298,11 @@ Mitigation:
 ---
 
 *Document reflects current implementation state after security review and fixes by Cursor IDE.*
+
+---
+
+## See Also
+
+- [Introduction](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager-Introduction)
+- [Sign in\out GitHub using WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Sign-Up)
+- [Use GitHub manager to manage and upload themes](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager)

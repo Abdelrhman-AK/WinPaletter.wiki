@@ -24,7 +24,7 @@
 
 ### 5. Install the Windows Updates Required for .NET Framework 4.8
 - For Windows 8 x64:
-```
+```cmd
 DISM /Online /Add-Package /PackagePath:Windows8-RT-KB4019990-x64.cab
 DISM /Online /Add-Package /PackagePath:x64-Windows8-RT-KB4486081-x64.cab
 ```
@@ -32,7 +32,7 @@ DISM /Online /Add-Package /PackagePath:x64-Windows8-RT-KB4486081-x64.cab
 > Restart your PC after running the above commands.
 
 - For Windows 8 x86:
-```
+```cmd
 DISM /Online /Add-Package /PackagePath:Windows8-RT-KB4019990-x86.cab
 DISM /Online /Add-Package /PackagePath:x86-Windows8-RT-KB4486081-x86.cab
 ```

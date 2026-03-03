@@ -65,7 +65,7 @@ WinPaletter has been tested across several popular antiviruses:
 1. **Unsigned Executable** – Windows Security treats any unsigned program as potentially untrusted.  
 
 2. **Registry Key Modifications** – WinPaletter writes to extensive registry paths. Defender may flag keys such as:
-```
+```reg
 HKCU@S-1-5-21-957280099-1924274324-3775045331-1001\SOFTWARE\MICROSOFT\WINDOWS\CURRENTVERSION\UNINSTALL\WinPaletter
 ```
 

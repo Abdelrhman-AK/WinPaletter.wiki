@@ -25,7 +25,6 @@ By signing up with GitHub, WinPaletter can:
 
 - Create and manage your personal fork of the WinPaletter Store repository.
 - Upload, update, and manage your custom themes.
-- Enable future GitHub-integrated features.
 - Optionally allow you to contribute your work to the community.
 
 ---
@@ -89,17 +88,14 @@ WinPaletter is focusing on protecting your privacy and ensuring security:
 ### Credential Storage
 - Your GitHub token and credentials are stored securely in **Windows Credential Manager**.
 - Your GitHub password is never directly stored by WinPaletter.
+- See also: [GitHub Manager and security analysis](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager-And-Security)
 
 ### Repository Access
 - Read/write access to public and private repositories is required for full functionality.
 - Access is limited to operations needed for theme and store management.
 
 ### Revoking Access
-You can revoke WinPaletter’s access at any time:
-
-1. Open GitHub.
-2. Go to **Settings → Applications → Authorized OAuth Apps**.
-3. Remove WinPaletter from the list.
+You can revoke WinPaletter’s access at any time, by [signing out](#-Sign-Out).
 
 Once revoked, WinPaletter will no longer have access to your repositories.
 
@@ -230,3 +226,11 @@ You can sign out using one of the following methods:
 - Revoke access manually from that page to fully disconnect.
 
 You are now signed out.
+
+---
+
+## See Also
+
+- [Introduction](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager-Introduction)
+- [Use GitHub manager to manage and upload themes](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager)
+- [GitHub Manager and security analysis](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager-And-Security)

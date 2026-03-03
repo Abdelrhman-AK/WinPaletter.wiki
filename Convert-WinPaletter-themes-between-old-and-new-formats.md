@@ -79,7 +79,7 @@ WinPaletter.exe /convert:"themefile_to_be_converted"|"themefile_to_be_exported"|
 "C:\Users\Username\Desktop\theme6.wpth"
 ```
 4. Save the text file (e.g., `themes_list.txt`) and run the following command in the folder containing `WinPaletter.exe`:
-```
+```cmd
 WinPaletter.exe /convert-list:"themes_list.txt"
 ```
 

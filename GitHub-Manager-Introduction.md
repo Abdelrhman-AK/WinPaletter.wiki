@@ -67,6 +67,8 @@ Everything can now be handled inside WinPaletter with a simple interface.
 
 GitHub Manager looks and behaves similarly to **Windows Explorer**, making it intuitive and easy to use.
 
+![Explorer](Assets/GitHubMgr/Explorer.png)
+
 You can:
 
 - Navigate folders
@@ -88,7 +90,7 @@ To use GitHub Manager, you only need:
 
 - A GitHub account
 - Internet connection
-- Using WinPaletter application itself (not GitHub within the browser)
+- Using WinPaletter `1.0.9.8+` application itself (not GitHub within the browser)
 
 That’s it.
 
@@ -122,3 +124,11 @@ GitHub Manager modernizes theme management in WinPaletter.
 It focuses on managing **your own themes**, while also making it easy to publish them for public access.
 
 The old Store Developer workflow is now obsolete and no longer required.
+
+---
+
+## See Also
+
+- [Sign in\out GitHub using WinPaletter](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Sign-Up)
+- [Use GitHub manager to manage and upload themes](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager)
+- [GitHub Manager and security analysis](https://github.com/Abdelrhman-AK/WinPaletter/wiki/GitHub-Manager-And-Security)

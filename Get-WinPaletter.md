@@ -18,7 +18,7 @@ You can download and install WinPaletter from one of the following official sour
 
 Run this command in **Command Prompt**:
 
-```powershell
+```cmd
 winget install Abdelrhman-AK.WinPaletter -l "UnzipPath"
 ```
 
@@ -26,11 +26,11 @@ winget install Abdelrhman-AK.WinPaletter -l "UnzipPath"
 > - You **must** use the `-l` or `--location` option because WinPaletter is a **portable app** (ZIP file), not a setup installer.  
 > - Use quotes `"` if the path contains spaces.  
 > - Example:  
-> ```powershell
+> ```cmd
 > winget install Abdelrhman-AK.WinPaletter -l "D:\My Apps\WinPaletter"
 > ```  
 > - If you have a previous installation, uninstall it first:  
-> ```powershell
+> ```cmd
 > winget uninstall Abdelrhman-AK.WinPaletter
 > ```
 
@@ -40,18 +40,18 @@ winget install Abdelrhman-AK.WinPaletter -l "UnzipPath"
 
 To install using Chocolatey, run:
 
-```powershell
+```cmd
 choco install WinPaletter
 ```
 To install a **specific version** using Chocolatey, run:
 
-```powershell
+```cmd
 choco install WinPaletter --version <versionID>
 ```
 > [!IMPORTANT]
 > - Chocolatey uses a slightly different version format: if WinPaletter's version is `x.x.x.x`, use `x.x.xx` (drop the last digit).  
 > - Example:  
-> ```powershell
+> ```cmd
 > choco install WinPaletter --version 1.0.95
 > ```  
 > - The first version available on Chocolatey is `1.0.81`. Version `1.0.82` is the only one in that range **not uploaded**.
