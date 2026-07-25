@@ -35,7 +35,7 @@ WinPaletter
 ```
 ---
 
-### 3. Chocolatey
+### 4. Chocolatey
 
 To install using Chocolatey, run:
 
