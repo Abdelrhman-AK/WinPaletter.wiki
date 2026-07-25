@@ -14,26 +14,25 @@ You can download and install WinPaletter from one of the following official sour
 
 ---
 
-### 2. Microsoft WinGet (Windows 10 and later)
+### 2. Softonic
+
+Visit [WinPaletter Page](https://winpaletter.en.softonic.com) at Softonic to download WinPaletter.
+
+---
+
+### 3. Microsoft WinGet (Windows 10 and later)
 
 Run this command in **Command Prompt**:
 
 ```cmd
-winget install Abdelrhman-AK.WinPaletter -l "UnzipPath"
+winget install Abdelrhman-AK.WinPaletter
 ```
 
-> [!IMPORTANT]
-> - You **must** use the `-l` or `--location` option because WinPaletter is a **portable app** (ZIP file), not a setup installer.  
-> - Use quotes `"` if the path contains spaces.  
-> - Example:  
-> ```cmd
-> winget install Abdelrhman-AK.WinPaletter -l "D:\My Apps\WinPaletter"
-> ```  
-> - If you have a previous installation, uninstall it first:  
-> ```cmd
-> winget uninstall Abdelrhman-AK.WinPaletter
-> ```
+And to run WinPaletter, run this command in Terminal
 
+```cmd
+WinPaletter
+```
 ---
 
 ### 3. Chocolatey
@@ -52,6 +51,6 @@ choco install WinPaletter --version <versionID>
 > - Chocolatey uses a slightly different version format: if WinPaletter's version is `x.x.x.x`, use `x.x.xx` (drop the last digit).  
 > - Example:  
 > ```cmd
-> choco install WinPaletter --version 1.0.95
+> choco install WinPaletter --version 1.0.99
 > ```  
 > - The first version available on Chocolatey is `1.0.81`. Version `1.0.82` is the only one in that range **not uploaded**.
