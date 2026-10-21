@@ -60,6 +60,7 @@
 
 ## Backward compatibility
 
+- [Extend compatibility for Windows 9x](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Compatibility-9x)
 - [Extend compatibility for Windows XP](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Compatibility-XP)
 - [Extend compatibility for Windows Vista](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Compatibility-Vista)
 - [Extend compatibility for Windows 8 Build 9200](https://github.com/Abdelrhman-AK/WinPaletter/wiki/Compatibility-8)
