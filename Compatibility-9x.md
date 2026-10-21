@@ -20,6 +20,7 @@ WinPaletter is a .NET Framework 4.8 application. Windows 98 SE can run .NET Fram
 
 | Item | Details |
 |---|---|
+| WinPaletter Version | `1.1.0.0` and higher |
 | OS | Windows 98 SE or Millenium Edition (in a VM). **Windows 95 is not tested.** |
 | Compatibility layer | KernelEx 4.5.2 or later (included in the dotnet48-win98 release, `third_party\kernelex-4.5.2`) |
 | CPU | SSE2-capable (set the VM's CPU accordingly) |
