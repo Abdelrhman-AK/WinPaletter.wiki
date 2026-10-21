@@ -76,7 +76,7 @@ WinPaletter is a .NET Framework 4.8 application. Windows 98 SE can run .NET Fram
 
 ### 5. Run WinPaletter
 
-1. Download a WinPaletter build that targets .NET Framework 4.8 from the [WinPaletter repository](https://github.com/Abdelrhman-AK/WinPaletter) and copy it into the VM.
+1. Download a WinPaletter release that has a version of `1.1.0.0` or higher within [WinPaletter repository](https://github.com/Abdelrhman-AK/WinPaletter) and copy it into the VM.
 2. Double-click `WinPaletter.exe`.
 3. If it does not start, set `NETSHIM_LOG=1` and run it again. Then check `NETSHIM_EXCEPTIONS.LOG` (next to `NETSHIM.DLL` in `C:\WINDOWS\Microsoft.NET\Framework\v4.0.30319`) for the original exception.
 
