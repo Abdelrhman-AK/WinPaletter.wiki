@@ -122,6 +122,7 @@ Windows 95 is not supported because none of the layers WinPaletter depends on ta
 - **Windows restore points do not work.** Your VM snapshot is the only safety net.
 - Application logging (Which is implemented by SeriLog) does not work.
 - Multiple users targeting.
+- Installing and running services (WinPaletter System Events Sounds Service).
 
 ### MS Sans Serif issue
 
