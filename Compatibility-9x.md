@@ -106,6 +106,8 @@ WinPaletter is a .NET Framework 4.8 application. Windows 98 SE can run .NET Fram
   - no GitHub manager
 - **Cannot log off or restart Explorer** from WinPaletter.
 - **Windows restore points do not work.** Your VM snapshot is the only safety net.
+- Application logging (Which is implemented by SeriLog) does not work.
+- Multiple users targeting.
 
 ### MS Sans Serif issue
 
