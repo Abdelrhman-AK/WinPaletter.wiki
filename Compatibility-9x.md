@@ -21,7 +21,7 @@ WinPaletter is a .NET Framework 4.8 application. Windows 98 SE can run .NET Fram
 | Item | Details |
 |---|---|
 | WinPaletter Version | `1.1.0.0` and higher |
-| OS | Windows 98 SE or Millenium Edition (in a VM). **Windows 95 is not tested.** |
+| OS | Windows 98 SE or Millenium Edition (in a VM). **Windows 95 is not supported.** |
 | Compatibility layer | KernelEx 4.5.2 or later (included in the dotnet48-win98 release, `third_party\kernelex-4.5.2`) |
 | CPU | SSE2-capable (set the VM's CPU accordingly) |
 | RAM | **512 MB minimum. 1 GB or more is recommended, together with the RAM patches.** |
@@ -30,6 +30,20 @@ WinPaletter is a .NET Framework 4.8 application. Windows 98 SE can run .NET Fram
 | GDI+ | `gdiplus_dnld.exe` (**mandatory**, see below) |
 | `mscoree.dll` | 32-bit .NET 4.x-era copy from a Windows 10/11 PC (`C:\Windows\SysWOW64\mscoree.dll`) |
 | Extraction tool | [7-Zip 9.20](https://www.7-zip.org/download.html), the last version that runs on Windows 98 |
+
+---
+
+# Why Windows 95 is not supported
+
+Windows 95 is not supported because none of the layers WinPaletter depends on target it, and running it there did not work in testing.
+
+- **dotnet48-win98** is built for Windows 98 SE only. Windows 95 is not in its requirements.
+- **KernelEx** targets Windows 98 and Millennium. Windows 95 is not among its listed targets.
+- **The compatibility shims are written around Windows 98 behavior** (version spoofing, `SEC_IMAGE` mapping, `VirtualAlloc` and TLS workarounds). Windows 95 is an older codebase and is missing `KERNEL32` functions that Windows 98 added.
+
+**Suggested wording for the guide:**
+
+> Windows 95 is not supported. dotnet48-win98 targets Windows 98 SE, KernelEx does not list Windows 95, and WinPaletter did not work on it in testing.
 
 ---
 
