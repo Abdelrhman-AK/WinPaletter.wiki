@@ -5,7 +5,7 @@
 
 WinPaletter is a .NET Framework 4.8 application. Windows 98 SE can run .NET Framework 4.8 programs through the community project [dotnet48-win98](https://github.com/11EJDE11/dotnet48-win98), which patches the CLR and wraps missing Win32 APIs (on top of KernelEx). This guide covers getting WinPaletter running on top of it, and the problems you should expect.
 
-![alt text](https://github.com/user-attachments/files/33791747/WP_Win9x.bmp)
+![alt text](https://github.com/user-attachments/assets/68b0cd8a-5a35-45ac-8be4-de02d6337d03)
 
 ---
 
